@@ -18,7 +18,6 @@ export default function Home() {
             <span className="block text-highlight text-8xl -mt-8">
               starts here
             </span>
-            º
           </h2>
           <p>
             We design software solutions to grow your business{" "}
