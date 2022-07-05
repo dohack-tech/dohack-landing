@@ -5,7 +5,14 @@ module.exports = {
     "./components/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        highlight: "#91EE75",
+      },
+      fontFamily: {
+        highlight: ["Neue Metana Next", "Georgia", "serif"],
+      },
+    },
   },
   plugins: [],
 };
