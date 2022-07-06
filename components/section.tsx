@@ -1,12 +1,18 @@
 export default function Section({
   main = false,
+  className = "",
   children,
 }: {
   main?: boolean;
+  className?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className={`max-w-xl p-6 ${main ? "h-[80vh]" : ""}`}>
+    <section
+      className={`p-12 pl-10 ${className} ${
+        main ? "h-[80vh] flex flex-col justify-center" : ""
+      }`}
+    >
       {children}
     </section>
   );

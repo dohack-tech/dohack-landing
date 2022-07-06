@@ -1,64 +1,105 @@
 import Head from "next/head";
+import Image from "next/image";
 import NavBar from "../components/navbar";
 import Section from "../components/section";
+import apolloStatueHead from "../public/apolloStatueHead.png";
 
 export default function Home() {
   return (
-    <div className="px-2 min-h-screen">
+    <div className="w-full">
       <Head>
         <title>dohack</title>
         <meta name="description" content="dohack" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <NavBar />
-      <main>
+      <main className="max-w-7xl m-auto">
         <Section main>
-          <h2 className="font-highlight">
-            <span className="block text-7xl">Your Journey to the future</span>
-            <span className="block text-highlight text-8xl -mt-8">
-              starts here
-            </span>
-          </h2>
-          <p>
-            We design software solutions to grow your business{" "}
-            <span className="text-highlight">robust</span>
-          </p>
+          <div className="relative z-10">
+            <h2 className="font-highlight">
+              <p className="text-7xl">Your Journey</p>
+              <p className="text-7xl">to the future</p>
+              <p className="text-highlight text-9xl -mt-7">starts</p>
+              <p className="text-highlight text-9xl -mt-7">here</p>
+            </h2>
+            <p>We design software solutions</p>
+            <p>
+              to grow your business{" "}
+              <span className="font-highlight text-highlight">robust</span>
+            </p>
+            <div className="absolute -z-10 bottom-0 left-48">
+              <Image
+                alt=""
+                layout="fixed"
+                objectFit="contain"
+                width={349}
+                height={349}
+                src={apolloStatueHead}
+              />
+            </div>
+          </div>
         </Section>
         <Section>
           <h2 className="font-highlight">
-            <span className="block text-7xl">Take a look at</span>
-            <span className="block text-highlight text-8xl -mt-8">
+            <p className="text-7xl">Take a look at</p>
+            <p className="text-highlight text-[9rem] leading-none -mt-12">
               our work
-            </span>
+            </p>
           </h2>
+          <p>The best way to tell what we do</p>
           <p>
-            The best way to tell what we do is through our{" "}
-            <span className="text-highlight">projects</span>
+            is through our{" "}
+            <span className="font-highlight text-highlight">projects</span>
           </p>
         </Section>
         <Section>
           <h2 className="font-highlight">
-            <span className="block text-7xl -mb-8">Blockchain</span>
+            <p className="text-7xl">Product</p>
+            <p className="text-highlight text-[7rem] leading-none -mt-8">
+              development
+            </p>
+            <p className="text-[6.2rem] -mt-14">process</p>
+          </h2>
+          <p>We are an awesome team</p>
+          <p>
+            for your{" "}
+            <span className="font-highlight text-highlight">
+              business dream
+            </span>
+          </p>
+        </Section>
+        <Section>
+          <h2 className="font-highlight">
+            <p className="text-7xl -mb-8">Blockchain</p>
             <span className="text-highlight text-8xl">{"&"}</span>
             <span className="text-7xl">Crypto</span>
           </h2>
+          <p className="font-highlight text-highlight">Blockchain offerings</p>
+          <p>Enterprise blockchain services</p>
           <p>
-            <span className="block font-highlight text-highlight">
-              Blockchain offerings
-            </span>
-            Enterprise blockchain services to build a better{" "}
+            to build a better{" "}
             <span className="font-highlight text-highlight">future</span>
           </p>
         </Section>
         <Section>
           <h2 className="font-highlight">
-            <span className="block text-7xl">We enjoy</span>
-            <span className="block text-highlight text-8xl -mt-7">Helping</span>
-            <span className="text-6xl">startups and industry leaders</span>
+            <p className="text-7xl">We enjoy</p>
+            <p className="text-highlight text-8xl -mt-7">Helping</p>
+            <p className="text-6xl max-w-sm">startups and industry leaders</p>
           </h2>
+          <p>to build products that are simple,</p>
+          <p>beautiful, and easy to use.</p>
+        </Section>
+        <Section>
+          <h2 className="font-highlight">
+            <p className="text-highlight text-6xl">do|hack|</p>
+            <p className="text-8xl">Academy</p>
+          </h2>
+          <p className="font-highlight text-highlight">Blockchain offerings</p>
+          <p>Enterprise blockchain services</p>
           <p>
-            The best way to tell what we do is through our{" "}
-            <span className="text-highlight">projects</span>
+            to build a better{" "}
+            <span className="font-highlight text-highlight">future</span>
           </p>
         </Section>
       </main>
