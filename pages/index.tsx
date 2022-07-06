@@ -1,8 +1,10 @@
 import Head from "next/head";
 import Image from "next/image";
 import NavBar from "../components/navbar";
+import PortfolioItem from "../components/portfolio-item";
 import Section from "../components/section";
 import apolloStatueHead from "../public/apolloStatueHead.png";
+import projectExample from "../public/projectExample.png";
 
 export default function Home() {
   return (
@@ -47,10 +49,44 @@ export default function Home() {
             </p>
           </h2>
           <p>The best way to tell what we do</p>
-          <p>
+          <p className="mb-24">
             is through our{" "}
             <span className="font-highlight text-highlight">projects</span>
           </p>
+          <div className="flex flex-col md:flex-row md:space-x-10">
+            <div className="flex flex-col space-y-10">
+              <PortfolioItem
+                image={projectExample}
+                imageClassName="bg-blue-400"
+                textClassName="bg-blue-700"
+                name="Project Name"
+                description="Long description about the project description about the project description about the project"
+              />
+              <PortfolioItem
+                image={projectExample}
+                imageClassName="bg-orange-400"
+                textClassName="bg-orange-700"
+                name="Project Name"
+                description="Long description about the project description about the project description about the project"
+              />
+            </div>
+            <div className="flex flex-col space-y-10 pt-10 md:pt-40">
+              <PortfolioItem
+                image={projectExample}
+                imageClassName="bg-emerald-400"
+                textClassName="bg-emerald-700"
+                name="Project Name"
+                description="Long description about the project description about the project description about the project"
+              />
+              <PortfolioItem
+                image={projectExample}
+                imageClassName="bg-indigo-400"
+                textClassName="bg-indigo-700"
+                name="Project Name"
+                description="Long description about the project description about the project description about the project"
+              />
+            </div>
+          </div>
         </Section>
         <Section>
           <h2 className="font-highlight">
