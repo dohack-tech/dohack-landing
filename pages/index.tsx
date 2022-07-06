@@ -1,9 +1,11 @@
 import Head from "next/head";
 import Image from "next/image";
+import GlitchedImage from "../components/glitched-image";
 import NavBar from "../components/navbar";
 import PortfolioItem from "../components/portfolio-item";
 import Section from "../components/section";
 import apolloStatueHead from "../public/apolloStatueHead.png";
+import apolloStatueFull from "../public/apolloStatueFull.png";
 import projectExample from "../public/projectExample.png";
 
 export default function Home() {
@@ -88,21 +90,26 @@ export default function Home() {
             </div>
           </div>
         </Section>
-        <Section>
-          <h2 className="font-highlight">
-            <p className="text-7xl">Product</p>
-            <p className="text-highlight text-[7rem] leading-none -mt-8">
-              development
+        <Section className="min-h-screen pt-96 pb-80">
+          <div className="relative z-0">
+            <div className="absolute -z-10 bg-black -top-96">
+              <GlitchedImage src={apolloStatueFull} />
+            </div>
+            <h2 className="font-highlight">
+              <p className="text-7xl">Product</p>
+              <p className="text-highlight text-[7rem] leading-none -mt-8">
+                development
+              </p>
+              <p className="text-[6.2rem] -mt-14">process</p>
+            </h2>
+            <p>We are an awesome team</p>
+            <p>
+              for your{" "}
+              <span className="font-highlight text-highlight">
+                business dream
+              </span>
             </p>
-            <p className="text-[6.2rem] -mt-14">process</p>
-          </h2>
-          <p>We are an awesome team</p>
-          <p>
-            for your{" "}
-            <span className="font-highlight text-highlight">
-              business dream
-            </span>
-          </p>
+          </div>
         </Section>
         <Section>
           <h2 className="font-highlight">
