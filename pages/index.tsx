@@ -7,6 +7,7 @@ import Section from "../components/section";
 import apolloStatueHead from "../public/apolloStatueHead.png";
 import apolloStatueFull from "../public/apolloStatueFull.png";
 import projectExample from "../public/projectExample.png";
+import ProcessStep from "../components/process-step";
 
 export default function Home() {
   return (
@@ -109,6 +110,33 @@ export default function Home() {
                 business dream
               </span>
             </p>
+            <div className="flex flex-row space-x-8 mt-32">
+              <ProcessStep
+                number={1}
+                title="Product Validation 💡​"
+                description="We design the value proposition and validate hypotheses"
+              />
+              <ProcessStep
+                number={2}
+                title="Product definition ⚙️​"
+                description="Research, strategy design Scope definition and UX analysis"
+              />
+              <ProcessStep
+                number={3}
+                title="Product Design ✏️​"
+                description="We design the value proposition and validate hypotheses"
+              />
+              <ProcessStep
+                number={4}
+                title="MVP Product Building 🛴"
+                description="Product development using agile methodologies"
+              />
+              <ProcessStep
+                number={5}
+                title="Product Iteration 🚀​​"
+                description="Product iteration with real data"
+              />
+            </div>
           </div>
         </Section>
         <Section>

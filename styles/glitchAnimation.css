@@ -1,0 +1,55 @@
+@keyframes flickerAnimationA {
+  53% {
+    opacity: 0.7;
+    filter: hue-rotate(0) saturate(0);
+  }
+  54% {
+    left: 0;
+    filter: hue-rotate(-60deg) saturate(100%) brightness(200%);
+  }
+  55% {
+    opacity: 0;
+    left: 10px;
+  }
+  56% {
+    left: 0;
+    filter: hue-rotate(-60deg) saturate(100%) brightness(200%);
+  }
+  57% {
+    opacity: 0.7;
+    filter: hue-rotate(0) saturate(0);
+  }
+}
+
+.animate-flicker-a {
+  opacity: 0.7;
+  animation: flickerAnimationA 8s infinite;
+}
+
+@keyframes flickerAnimationB {
+  53% {
+    opacity: 0.7;
+    filter: hue-rotate(0) saturate(0);
+  }
+  54% {
+    left: 0;
+    filter: hue-rotate(180deg) saturate(100%) brightness(150%);
+  }
+  55% {
+    left: -10px;
+    opacity: 0;
+  }
+  56% {
+    left: 0;
+    filter: hue-rotate(180deg) saturate(100%) brightness(150%);
+  }
+  57% {
+    opacity: 0.7;
+    filter: hue-rotate(0) saturate(0);
+  }
+}
+.animate-flicker-b {
+  opacity: 0.7;
+  animation-delay: 500ms;
+  animation: flickerAnimationB 8s infinite;
+}

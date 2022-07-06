@@ -8,6 +8,7 @@ module.exports = {
     extend: {
       colors: {
         highlight: "#91EE75",
+        "purple-dohack": "#7A73FF",
       },
       fontFamily: {
         highlight: ["Neue Metana Next", "Georgia", "serif"],
