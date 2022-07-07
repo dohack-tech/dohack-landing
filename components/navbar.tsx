@@ -15,7 +15,7 @@ export default function NavBar() {
         width="137px"
       />
       {ENABLE_LINKS && (
-        <ul className="flex flex-row space-x-16">
+        <ul className="hidden md:flex flex-row space-x-16">
           <NavLink>
             <a href="/about">Projects</a>
           </NavLink>

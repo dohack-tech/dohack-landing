@@ -9,7 +9,6 @@ import apolloStatueHead from "../public/apolloStatueHead.png";
 import apolloStatueFull from "../public/apolloStatueFull.png";
 import projectExample from "../public/projectExample.png";
 import ProcessStep from "../components/process-step";
-import Beams from "../components/beams";
 
 export default function Home() {
   return (
@@ -21,34 +20,32 @@ export default function Home() {
       </Head>
       <NavBar />
       <main className="max-w-7xl m-auto">
-        <Beams>
-          <Section main>
-            <div className="relative z-10">
-              <h2 className="font-highlight">
-                <p className="text-7xl">Your Journey</p>
-                <p className="text-7xl">to the future</p>
-                <p className="text-highlight text-9xl -mt-7">starts</p>
-                <p className="text-highlight text-9xl -mt-7">here</p>
-              </h2>
-              <p>We design software solutions</p>
-              <p>
-                to grow your business{" "}
-                <span className="font-highlight text-highlight">robust</span>
-              </p>
-              <div className="absolute -z-10 bottom-0 left-48">
-                <Image
-                  priority
-                  alt=""
-                  layout="fixed"
-                  objectFit="contain"
-                  width={349}
-                  height={349}
-                  src={apolloStatueHead}
-                />
-              </div>
+        <Section main>
+          <div className="relative z-10">
+            <h2 className="font-highlight">
+              <p className="text-7xl">Your Journey</p>
+              <p className="text-7xl">to the future</p>
+              <p className="text-highlight text-9xl -mt-7">starts</p>
+              <p className="text-highlight text-9xl -mt-7">here</p>
+            </h2>
+            <p>We design software solutions</p>
+            <p>
+              to grow your business{" "}
+              <span className="font-highlight text-highlight">robust</span>
+            </p>
+            <div className="absolute -z-10 bottom-0 left-48">
+              <Image
+                priority
+                alt=""
+                layout="fixed"
+                objectFit="contain"
+                width={349}
+                height={349}
+                src={apolloStatueHead}
+              />
             </div>
-          </Section>
-        </Beams>
+          </div>
+        </Section>
         <Section>
           <h2 className="font-highlight">
             <p className="text-7xl">Take a look at</p>
@@ -63,18 +60,34 @@ export default function Home() {
           </p>
           <div className="flex flex-col md:flex-row md:space-x-10">
             <div className="flex flex-col space-y-10">
-              <Parallax opacity={[0.3, 2]} translateX={["-100px", "20px"]}>
+              <Parallax opacity={[0.3, 2]} translateX={["-80px", "20px"]}>
                 <PortfolioItem
-                  image={projectExample}
+                  image={
+                    <Parallax
+                      translateY={["-100px", "100px"]}
+                      rotate={[-10, 10]}
+                    >
+                      <Image alt="" src={projectExample} />
+                    </Parallax>
+                  }
                   imageClassName="bg-blue-400"
                   textClassName="bg-blue-700"
                   name="Project Name"
                   description="Long description about the project description about the project description about the project"
                 />
               </Parallax>
-              <Parallax opacity={[0.3, 2]} translateX={["-100px", "20px"]}>
+              <Parallax opacity={[0.3, 2]} translateX={["-80px", "20px"]}>
                 <PortfolioItem
-                  image={projectExample}
+                  image={
+                    <div className="flex flex-row">
+                      <Parallax translateX={["-300px", "200px"]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>{" "}
+                      <Parallax translateX={["-400px", "300px"]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>
+                    </div>
+                  }
                   imageClassName="bg-orange-400"
                   textClassName="bg-orange-700"
                   name="Project Name"
@@ -83,18 +96,48 @@ export default function Home() {
               </Parallax>
             </div>
             <div className="flex flex-col space-y-10 pt-10 md:pt-40">
-              <Parallax opacity={[0.3, 2]} translateX={["100px", "-20px"]}>
+              <Parallax opacity={[0.3, 2]} translateX={["80px", "-20px"]}>
                 <PortfolioItem
-                  image={projectExample}
+                  image={
+                    <div className="flex flex-row overflow-hidden">
+                      <Parallax translateY={["-200px", "200px"]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>{" "}
+                      <Parallax
+                        className="-ml-32"
+                        translateY={["-300px", "300px"]}
+                      >
+                        <Image alt="" src={projectExample} />
+                      </Parallax>
+                      <Parallax
+                        className="-ml-32"
+                        translateY={["-400px", "400px"]}
+                      >
+                        <Image alt="" src={projectExample} />
+                      </Parallax>
+                    </div>
+                  }
                   imageClassName="bg-emerald-400"
                   textClassName="bg-emerald-700"
                   name="Project Name"
                   description="Long description about the project description about the project description about the project"
                 />
               </Parallax>
-              <Parallax opacity={[0.3, 2]} translateX={["100px", "-20px"]}>
+              <Parallax opacity={[0.3, 2]} translateX={["80px", "-20px"]}>
                 <PortfolioItem
-                  image={projectExample}
+                  image={
+                    <div className="flex flex-row overflow-hidden">
+                      <Parallax opacity={[-1, 5]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>{" "}
+                      <Parallax className="-ml-32" opacity={[-1.5, 5]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>
+                      <Parallax className="-ml-32" opacity={[-2, 5]}>
+                        <Image alt="" src={projectExample} />
+                      </Parallax>
+                    </div>
+                  }
                   imageClassName="bg-indigo-400"
                   textClassName="bg-indigo-700"
                   name="Project Name"
