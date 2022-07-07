@@ -1,10 +1,19 @@
 import Image from "next/image";
-import { MouseEventHandler, useState } from "react";
-import apolloStatue1 from "../public/apolloStatue1.png";
+import { MouseEventHandler, useRef, useState } from "react";
+// import apolloStatueHead from "../public/apolloStatueHead.png";
+
+const eyesPos = [
+  { x: 340, y: 340 },
+  { x: 405, y: 325 },
+];
+
+const WIDTH = 10;
+const SEPARATION = 20;
 
 export default function Beams({ children }) {
   const [trackingMouse, setTrackingMouse] = useState(false);
   const [mousePos, setMousePos] = useState(null);
+  const containerRef = useRef<HTMLDivElement | undefined>();
   const handleMouseLeave = () => {
     setTrackingMouse(false);
   };
@@ -14,8 +23,8 @@ export default function Beams({ children }) {
   const handleMouseMove: MouseEventHandler<HTMLDivElement> = (e) => {
     // TODO: we could animate this values
     setMousePos({
-      x: e.pageX,
-      y: e.pageY,
+      x: -containerRef.current?.offsetLeft + e.pageX,
+      y: -containerRef.current?.offsetTop + e.pageY,
     });
   };
 
@@ -25,26 +34,27 @@ export default function Beams({ children }) {
       onMouseMove={handleMouseMove}
       onMouseOver={handleMouseEnter}
       onMouseOut={handleMouseLeave}
+      ref={containerRef}
     >
-      <div className="absolute overflow-hidden -z-1 top-0 left-0 right-0 bottom-0">
-        <Image src={apolloStatue1} alt="" layout="fill" objectFit="cover" />
+      <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
+        {/* <Image src={apolloStatueHead} alt="" layout="fill" objectFit="cover" /> */}
         {trackingMouse && mousePos && (
           <svg className="w-full h-full">
-            <line
-              strokeLinecap="round"
-              x1="0"
-              y1="0"
-              x2={mousePos.x - 20}
-              y2={mousePos.y + 20}
-              style={{ stroke: "white", strokeWidth: 5 }}
+            <polygon
+              fill="white"
+              points={`${eyesPos[0].x},${eyesPos[0].y} ${
+                mousePos.x - WIDTH - SEPARATION
+              },${mousePos.y + WIDTH + SEPARATION} ${mousePos.x - SEPARATION},${
+                mousePos.y + SEPARATION
+              }`}
             />
-            <line
-              strokeLinecap="round"
-              x1="20"
-              y1="0"
-              x2={mousePos.x + 20}
-              y2={mousePos.y - 40}
-              style={{ stroke: "white", strokeWidth: 5 }}
+            <polygon
+              fill="white"
+              points={`${eyesPos[1].x},${eyesPos[1].y} ${
+                mousePos.x + WIDTH + SEPARATION
+              },${mousePos.y - WIDTH - SEPARATION} ${mousePos.x + SEPARATION},${
+                mousePos.y - SEPARATION
+              }`}
             />
           </svg>
         )}
