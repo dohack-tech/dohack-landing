@@ -1,5 +1,6 @@
 import Head from "next/head";
 import Image from "next/image";
+import { Parallax } from "react-scroll-parallax";
 import GlitchedImage from "../components/glitched-image";
 import NavBar from "../components/navbar";
 import PortfolioItem from "../components/portfolio-item";
@@ -34,6 +35,7 @@ export default function Home() {
             </p>
             <div className="absolute -z-10 bottom-0 left-48">
               <Image
+                priority
                 alt=""
                 layout="fixed"
                 objectFit="contain"
@@ -58,42 +60,50 @@ export default function Home() {
           </p>
           <div className="flex flex-col md:flex-row md:space-x-10">
             <div className="flex flex-col space-y-10">
-              <PortfolioItem
-                image={projectExample}
-                imageClassName="bg-blue-400"
-                textClassName="bg-blue-700"
-                name="Project Name"
-                description="Long description about the project description about the project description about the project"
-              />
-              <PortfolioItem
-                image={projectExample}
-                imageClassName="bg-orange-400"
-                textClassName="bg-orange-700"
-                name="Project Name"
-                description="Long description about the project description about the project description about the project"
-              />
+              <Parallax opacity={[0.3, 2]} translateX={["-100px", "20px"]}>
+                <PortfolioItem
+                  image={projectExample}
+                  imageClassName="bg-blue-400"
+                  textClassName="bg-blue-700"
+                  name="Project Name"
+                  description="Long description about the project description about the project description about the project"
+                />
+              </Parallax>
+              <Parallax opacity={[0.3, 2]} translateX={["-100px", "20px"]}>
+                <PortfolioItem
+                  image={projectExample}
+                  imageClassName="bg-orange-400"
+                  textClassName="bg-orange-700"
+                  name="Project Name"
+                  description="Long description about the project description about the project description about the project"
+                />
+              </Parallax>
             </div>
             <div className="flex flex-col space-y-10 pt-10 md:pt-40">
-              <PortfolioItem
-                image={projectExample}
-                imageClassName="bg-emerald-400"
-                textClassName="bg-emerald-700"
-                name="Project Name"
-                description="Long description about the project description about the project description about the project"
-              />
-              <PortfolioItem
-                image={projectExample}
-                imageClassName="bg-indigo-400"
-                textClassName="bg-indigo-700"
-                name="Project Name"
-                description="Long description about the project description about the project description about the project"
-              />
+              <Parallax opacity={[0.3, 2]} translateX={["100px", "-20px"]}>
+                <PortfolioItem
+                  image={projectExample}
+                  imageClassName="bg-emerald-400"
+                  textClassName="bg-emerald-700"
+                  name="Project Name"
+                  description="Long description about the project description about the project description about the project"
+                />
+              </Parallax>
+              <Parallax opacity={[0.3, 2]} translateX={["100px", "-20px"]}>
+                <PortfolioItem
+                  image={projectExample}
+                  imageClassName="bg-indigo-400"
+                  textClassName="bg-indigo-700"
+                  name="Project Name"
+                  description="Long description about the project description about the project description about the project"
+                />
+              </Parallax>
             </div>
           </div>
         </Section>
         <Section className="min-h-screen pt-96 pb-80">
           <div className="relative z-0">
-            <div className="absolute -z-10 bg-black -top-96">
+            <div className="absolute -z-10 bg-black -top-28 md:-top-96">
               <GlitchedImage src={apolloStatueFull} />
             </div>
             <h2 className="font-highlight">
