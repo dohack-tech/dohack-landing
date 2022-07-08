@@ -37,7 +37,7 @@ export default function Beams({ children }) {
       ref={containerRef}
     >
       <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
-        {/* <Image src={apolloStatueHead} alt="" layout="fill" objectFit="cover" /> */}
+        {/* <Image src={apolloStatueHead} alt="Statue of Apollo" layout="fill" objectFit="cover" /> */}
         {trackingMouse && mousePos && (
           <svg className="w-full h-full">
             <polygon

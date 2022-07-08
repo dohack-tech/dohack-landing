@@ -6,6 +6,7 @@ import ProcessSection from "../components/sections/process-section";
 import CryptoSection from "../components/sections/crypto-section";
 import HelpingSection from "../components/sections/helping-section";
 import AcademySection from "../components/sections/academy-section";
+import Footer from "../components/footer";
 
 export default function Home() {
   return (
@@ -24,7 +25,7 @@ export default function Home() {
         <HelpingSection />
         <AcademySection />
       </main>
-      <footer></footer>
+      <Footer />
     </div>
   );
 }
