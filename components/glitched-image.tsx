@@ -7,7 +7,7 @@ export default function GlitchedImage({
 }: Pick<ComponentProps<typeof Image>, "src">) {
   return (
     <div className="relative opacity-50 mix-blend-hard-light overflow-hidden">
-      <Parallax translateX={[-2, 2]} translateY={[1, -1]}>
+      <Parallax translateX={[4, -4]} translateY={[-2, 2]} rotateY={[-30, 30]}>
         <Image
           objectFit="cover"
           alt=""
@@ -16,7 +16,7 @@ export default function GlitchedImage({
         />
       </Parallax>
       <div className="absolute -top-1 -left-10">
-        <Parallax translateX={[4, -4]} translateY={[-2, 2]}>
+        <Parallax translateX={[4, -4]} translateY={[-2, 2]} rotateY={[30, -30]}>
           <Image
             objectFit="cover"
             alt=""
