@@ -1,12 +1,13 @@
 import Image from "next/image";
 import dohackLogoWhite from "../public/dohackLogoWhite.png";
+import ButtonLink from "./button-link";
 import NavLink from "./nav-link";
 
 const ENABLE_LINKS = true;
 
 export default function NavBar() {
   return (
-    <nav className="max-w-7xl m-auto px-20 flex flex-1 flex-row p-6 justify-between">
+    <nav className="max-w-7xl m-auto px-4 md:px-20 flex flex-1 flex-col md:flex-row p-6 justify-between">
       <Image
         src={dohackLogoWhite}
         alt="dohack"
@@ -15,21 +16,13 @@ export default function NavBar() {
         width="137px"
       />
       {ENABLE_LINKS && (
-        <ul className="hidden md:flex flex-row space-x-16">
-          <NavLink>
-            <a href="/about">Projects</a>
-          </NavLink>
-          <NavLink>
-            <a href="/about">Blockchain</a>
-          </NavLink>
-          <NavLink>
-            <a href="/contact">About Us</a>
-          </NavLink>
-          <NavLink>
-            <a href="/press">Academy</a>
-          </NavLink>
+        <ul className="mt-8 md:mt-0 flex flex-wrap flex-row space-x-16">
+          <NavLink href="/projects">Projects</NavLink>
+          <NavLink href="/blockchain">Blockchain</NavLink>
+          <NavLink href="/about">About Us</NavLink>
+          <NavLink href="/academy">Academy</NavLink>
           <li className="p-1">
-            <a href="/press">Contact Us 🖖 👽​ ​</a>
+            <ButtonLink href="/contact-us">Contact Us 🖖 👽​ ​</ButtonLink>
           </li>
         </ul>
       )}

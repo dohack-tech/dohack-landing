@@ -18,11 +18,12 @@ export default function ProcessStep({
   description: string;
 }) {
   return (
-    <div className="flex flex-col min-h-[300px] justify-end bg-purple-dohack p-7">
+    <div className="flex flex-1 flex-col min-h-[300px] justify-end bg-purple-dohack p-7">
       <svg
-        width="37"
+        className="mb-5"
+        width="39"
         height="42"
-        viewBox="0 0 37 42"
+        viewBox="0 0 39 42"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="group"
