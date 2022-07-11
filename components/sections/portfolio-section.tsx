@@ -42,7 +42,7 @@ export default function PortfolioSection() {
                 <div className="flex flex-row">
                   <Parallax translateX={["-300px", "200px"]}>
                     <Image alt="" src={projectExample} />
-                  </Parallax>{" "}
+                  </Parallax>
                   <Parallax translateX={["-400px", "300px"]}>
                     <Image alt="" src={projectExample} />
                   </Parallax>
@@ -62,7 +62,7 @@ export default function PortfolioSection() {
                 <div className="flex flex-row overflow-hidden">
                   <Parallax translateY={["-200px", "200px"]}>
                     <Image alt="" src={projectExample} />
-                  </Parallax>{" "}
+                  </Parallax>
                   <Parallax className="-ml-32" translateY={["-300px", "300px"]}>
                     <Image alt="" src={projectExample} />
                   </Parallax>
@@ -83,7 +83,7 @@ export default function PortfolioSection() {
                 <div className="flex flex-row overflow-hidden">
                   <Parallax opacity={[-1, 5]}>
                     <Image alt="" src={projectExample} />
-                  </Parallax>{" "}
+                  </Parallax>
                   <Parallax className="-ml-32" opacity={[-1.5, 5]}>
                     <Image alt="" src={projectExample} />
                   </Parallax>

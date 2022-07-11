@@ -15,7 +15,7 @@ export default function AcademySection() {
       </p>
       <p>{t("Enterprise blockchain services")}</p>
       <p>
-        {t('to build a better{" "}')}
+        {t("to build a better ")}
         <span className="font-highlight text-highlight">{t("future")}</span>
       </p>
     </Section>

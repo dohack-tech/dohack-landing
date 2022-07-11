@@ -3,6 +3,7 @@ import Section from "../section";
 import apolloStatueHead from "../../public/apolloStatueHead.png";
 import verticalArrow from "../../public/verticalArrow.png";
 import { useTranslation } from "react-i18next";
+import { Parallax } from "react-scroll-parallax";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
@@ -32,9 +33,9 @@ export default function StartSection() {
           />
         </div>
       </div>
-      <div className="pt-24 pb-24">
+      <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
         <Image src={verticalArrow} alt="" priority />
-      </div>
+      </Parallax>
     </Section>
   );
 }
