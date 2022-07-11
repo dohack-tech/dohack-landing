@@ -1,12 +1,13 @@
 import Image from "next/image";
 import Section from "../section";
 import apolloStatueHead from "../../public/apolloStatueHead.png";
+import verticalArrow from "../../public/verticalArrow.png";
 import { useTranslation } from "react-i18next";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
-    <Section main>
+    <Section>
       <div className="relative z-10">
         <h2 className="font-highlight">
           <p className="text-7xl">{t("Your Journey")}</p>
@@ -30,6 +31,9 @@ export default function StartSection() {
             src={apolloStatueHead}
           />
         </div>
+      </div>
+      <div className="pt-24 pb-24">
+        <Image src={verticalArrow} alt="" priority />
       </div>
     </Section>
   );
