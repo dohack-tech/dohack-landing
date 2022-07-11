@@ -7,6 +7,7 @@ import clientATM from "../../public/clientATM.png";
 import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
+import Sticker from "../sticker";
 
 const ITEMS = [
   {
