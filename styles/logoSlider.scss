@@ -4,9 +4,8 @@
 
   --image-size: #{$max-image-size};
 
-  padding: 20px;
   overflow: hidden;
-  max-width: 900px;
+  // max-width: 900px;
   width: 100%;
   margin: 0 auto;
   position: relative;
@@ -19,14 +18,8 @@
   .logo-slider-container {
     display: flex;
     position: relative;
-    animation: marquee 5s linear infinite;
+    animation: marquee 10s linear infinite;
     justify-content: space-around;
-
-    // Debug: This is just to help see where the loop happens
-    // &:nth-of-type(1) { &, .logo-slider-img { border:1px dashed red;  }}
-    // &:nth-of-type(2) { &, .logo-slider-img { border:1px dashed blue; }}
-
-    // You may need this if there are too few images for the banner width
     min-width: 100%;
   }
 

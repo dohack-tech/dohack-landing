@@ -5,6 +5,8 @@ import clientBID from "../../public/clientBID.png";
 import clientIncrease from "../../public/clientIncrease.png";
 import clientATM from "../../public/clientATM.png";
 import clientSUBE from "../../public/clientSUBE.png";
+import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
+import dohackSticker from "../../public/dohackSticker.png";
 
 const ITEMS = [
   {
@@ -31,7 +33,13 @@ const ITEMS = [
 
 export default function HelpingSection() {
   return (
-    <Section>
+    <Section className="z-10">
+      <div className="absolute -z-10 left-1/3 top-5">
+        <Image alt="" src={apolloStatueHeadClose} />
+        <div className="absolute -right-10 top-20">
+          <Image className="" alt="" src={dohackSticker} />
+        </div>
+      </div>
       <h2 className="font-highlight">
         <p className="text-7xl">We enjoy</p>
         <p className="text-highlight text-8xl -mt-7">Helping</p>
@@ -39,12 +47,12 @@ export default function HelpingSection() {
       </h2>
       <p>to build products that are simple,</p>
       <p>beautiful, and easy to use.</p>
-      <div className="logo-slider">
+      <div className="logo-slider py-16">
         <div className="logo-slider-container">
           {ITEMS.map((item) => (
             <Image
               key={item.alt}
-              className="logo-slider-img px-20"
+              className="logo-slider-img"
               width={200}
               objectFit="contain"
               src={item.src}
@@ -56,7 +64,7 @@ export default function HelpingSection() {
           {ITEMS.map((item) => (
             <Image
               key={item.alt}
-              className="logo-slider-img px-20"
+              className="logo-slider-img"
               width={200}
               objectFit="contain"
               src={item.src}
