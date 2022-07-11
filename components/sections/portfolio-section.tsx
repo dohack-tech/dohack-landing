@@ -4,6 +4,7 @@ import { Parallax } from "react-scroll-parallax";
 import PortfolioItem from "../../components/portfolio-item";
 import Section from "../../components/section";
 import projectExample from "../../public/projectExample.png";
+import Appear from "../appear";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
@@ -11,10 +12,14 @@ export default function PortfolioSection() {
   return (
     <Section>
       <h2 className="font-highlight">
-        <p className="text-7xl">{t("Take a look at")}</p>
-        <p className="text-highlight text-[9rem] leading-none -mt-12">
-          {t("our work")}
-        </p>
+        <Parallax translateY={[-20, 30]}>
+          <p className="text-7xl">{t("Take a look at")}</p>
+        </Parallax>
+        <Parallax translateY={[20, -30]}>
+          <p className="text-highlight text-[9rem] leading-none">
+            {t("our work")}
+          </p>
+        </Parallax>
       </h2>
       <p>{t("The best way to tell what we do")}</p>
       <p className="mb-24">

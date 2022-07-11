@@ -5,6 +5,7 @@ import verticalArrow from "../../public/verticalArrow.png";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 import Appear from "../appear";
+import Beams from "../beams";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
@@ -16,7 +17,7 @@ export default function StartSection() {
             <p className="text-7xl">{t("Your Journey")}</p>
             <p className="text-7xl">{t("to the future")}</p>
           </Appear>
-          <Appear from="right">
+          <Appear from="bottom">
             <p className="text-highlight text-9xl -mt-7">{t("starts")}</p>
             <p className="text-highlight text-9xl -mt-7">{t("here")}</p>
           </Appear>

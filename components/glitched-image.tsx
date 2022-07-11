@@ -2,12 +2,13 @@ import Image from "next/image";
 import { ComponentProps } from "react";
 import { Parallax } from "react-scroll-parallax";
 
+// Ajustar parallax, probar con una imagen más
 export default function GlitchedImage({
   src,
 }: Pick<ComponentProps<typeof Image>, "src">) {
   return (
     <div className="relative opacity-50 mix-blend-hard-light overflow-hidden">
-      <Parallax translateX={[4, -4]} translateY={[-2, 2]} rotateY={[-30, 30]}>
+      <Parallax translateX={[5, -5]} translateY={[-8, 8]} rotateY={[-5, 5]}>
         <Image
           objectFit="cover"
           alt=""
@@ -16,7 +17,7 @@ export default function GlitchedImage({
         />
       </Parallax>
       <div className="absolute -top-1 -left-10">
-        <Parallax translateX={[4, -4]} translateY={[-2, 2]} rotateY={[30, -30]}>
+        <Parallax translateX={[-5, 5]} translateY={[-8, 8]} rotateY={[5, -5]}>
           <Image
             objectFit="cover"
             alt=""

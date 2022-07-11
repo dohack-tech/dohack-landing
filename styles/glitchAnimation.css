@@ -1,3 +1,9 @@
+/*
+1. se ponen azul y rojo
+2. desaparecen
+3. Vuelven y quedan un toque azul y roja
+4. Vuelven a gris
+*/
 @keyframes flickerAnimationA {
   53% {
     opacity: 0.7;
