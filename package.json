@@ -10,6 +10,7 @@
     "prepare": "husky install"
   },
   "dependencies": {
+    "framer-motion": "^6.4.3",
     "i18next": "^21.8.13",
     "next": "12.2.0",
     "react": "18.2.0",
