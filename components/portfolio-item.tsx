@@ -1,3 +1,5 @@
+import ArrowPlaceholder from "./arrow-placeholder";
+
 export default function PortfolioItem({
   name,
   description,
@@ -15,8 +17,9 @@ export default function PortfolioItem({
     <div>
       <div className={`${imageClassName} overflow-hidden`}>{image}</div>
       <div className={`${textClassName} p-7`}>
-        <p className="font-highlight text-xl">{name}</p>
-        <p>{description}</p>
+        <p className="font-highlight text-xl mb-1">{name}</p>
+        <p className="text-sm mb-4">{description}</p>
+        <ArrowPlaceholder>Case coming soon</ArrowPlaceholder>
       </div>
     </div>
   );
