@@ -1,25 +1,54 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import apolloVector from "../public/apolloVector.png";
+import instagram from "../public/instagram.png";
+import facebook from "../public/facebook.png";
+import linkedin from "../public/linkedin.png";
+import youtube from "../public/youtube.png";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
 
 export default function Footer() {
   const { t } = useTranslation("footer");
   return (
-    <footer className="bg-highlight p-20">
-      <div className="font-highlight">
-        <Image alt="Apollo" src={apolloVector} />
-        <p className="text-black">{t("Your Journey")}</p>
-        <p className="text-black">{t("to the future")}</p>
-        <p className="text-purple-dohack">{t("starts")}</p>
-        <p className="text-purple-dohack">{t("here")}</p>
-        <p>{t("do|hack| ®")}</p>
+    <footer className="bg-highlight text-black p-20">
+      <div className="flex flex-row items-end justify-between mb-16">
+        <div className="flex flex-row items-end space-x-5">
+          <Image alt="Apollo" src={apolloVector} />
+          <div className="font-highlight">
+            <p className="text-5xl">{t("Your Journey")}</p>
+            <p className="text-5xl">{t("to the future")}</p>
+            <p className="text-purple-dohack text-7xl">{t("starts")}</p>
+            <p className="text-purple-dohack text-7xl">{t("here")}</p>
+            <p className="text-xl">{t("do|hack| ®")}</p>
+          </div>
+        </div>
+        <NavLinks className="flex-col items-end space-y-5" light />
       </div>
-      <NavLinks className="flex-col items-end space-y-5" light />
-      <ButtonLink light href="/contact-us">
-        {t("Contact Us 🖖 👽​")}​
-      </ButtonLink>
+      <div className="flex flex-row items-center justify-between mb-6">
+        <div className="flex flex-row space-x-16 font-numans uppercase">
+          <a href="">
+            <Image src={instagram} alt="Instagram" />
+          </a>
+          <a href="">
+            <Image src={facebook} alt="Facebook" />
+          </a>
+          <a href="">
+            <Image src={linkedin} alt="Linkedin" />
+          </a>
+          <a href="">
+            <Image src={youtube} alt="YouTube" />
+          </a>
+        </div>
+        <div className="flex flex-row space-x-10 font-numans uppercase">
+          <p>{t("Miami 🇺🇸")}​</p>
+          <p>{t("Buenos Aires 🇦🇷​")}</p>
+        </div>
+        <ButtonLink light href="/contact-us">
+          {t("Contact Us 🖖 👽​")}​
+        </ButtonLink>
+      </div>
+      <p className="text-xs">{t("Copyright © do|hack|® 2022")}</p>
     </footer>
   );
 }
