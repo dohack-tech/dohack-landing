@@ -1,22 +1,25 @@
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 import PortfolioItem from "../../components/portfolio-item";
 import Section from "../../components/section";
 import projectExample from "../../public/projectExample.png";
 
 export default function PortfolioSection() {
+  const { t } = useTranslation("portfolioSection");
+
   return (
     <Section>
       <h2 className="font-highlight">
-        <p className="text-7xl">Take a look at</p>
+        <p className="text-7xl">{t("Take a look at")}</p>
         <p className="text-highlight text-[9rem] leading-none -mt-12">
-          our work
+          {t("our work")}
         </p>
       </h2>
-      <p>The best way to tell what we do</p>
+      <p>{t("The best way to tell what we do")}</p>
       <p className="mb-24">
-        is through our{" "}
-        <span className="font-highlight text-highlight">projects</span>
+        {t("is through our ")}
+        <span className="font-highlight text-highlight">{t("projects")}</span>
       </p>
       <div className="flex flex-col md:flex-row md:space-x-10">
         <div className="flex flex-col space-y-10">

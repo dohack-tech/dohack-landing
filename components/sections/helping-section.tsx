@@ -8,6 +8,7 @@ import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import Sticker from "../sticker";
+import { useTranslation } from "react-i18next";
 
 const ITEMS = [
   {
@@ -33,6 +34,7 @@ const ITEMS = [
 ];
 
 export default function HelpingSection() {
+  const { t } = useTranslation("helpingSection");
   return (
     <Section className="z-10">
       <div className="absolute -z-10 left-1/3 top-5">
@@ -42,12 +44,14 @@ export default function HelpingSection() {
         </div>
       </div>
       <h2 className="font-highlight">
-        <p className="text-7xl">We enjoy</p>
-        <p className="text-highlight text-8xl -mt-7">Helping</p>
-        <p className="text-6xl max-w-sm">startups and industry leaders</p>
+        <p className="text-7xl">{t("We enjoy")}</p>
+        <p className="text-highlight text-8xl -mt-7">{t("Helping")}</p>
+        <p className="text-6xl max-w-sm">
+          {t("startups and industry leaders")}
+        </p>
       </h2>
-      <p>to build products that are simple,</p>
-      <p>beautiful, and easy to use.</p>
+      <p>{t("to build products that are simple,")}</p>
+      <p>{t("beautiful, and easy to use.")}</p>
       <div className="logo-slider py-16">
         <div className="logo-slider-container">
           {ITEMS.map((item) => (

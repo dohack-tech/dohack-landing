@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import ButtonLink from "./button-link";
 import NavLink from "./nav-link";
 
@@ -12,22 +13,23 @@ export default function NavLinks({
   className?: string;
   light?: boolean;
 }) {
+  const { t } = useTranslation("navbar");
   return (
     ENABLE_LINKS && (
       <ul
         className={`mt-8 md:mt-0 flex flex-wrap flex-row space-x-16 ${className}`}
       >
         <NavLink light={light} href="/projects">
-          Projects
+          {t("Projects")}
         </NavLink>
         <NavLink light={light} href="/blockchain">
-          Blockchain
+          {t("Blockchain")}
         </NavLink>
         <NavLink light={light} href="/about">
-          About Us
+          {t("About Us")}
         </NavLink>
         <NavLink light={light} href="/academy">
-          Academy
+          {t("Academy")}
         </NavLink>
         {children}
       </ul>

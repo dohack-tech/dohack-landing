@@ -1,9 +1,9 @@
+import { ParallaxProvider } from "react-scroll-parallax";
 import "../styles/globals.css";
 import "../styles/fonts.css";
 import "../styles/glitchAnimation.css";
 import "../styles/logoSlider.scss";
-import "react-responsive-carousel/lib/styles/carousel.min.css";
-import { ParallaxProvider } from "react-scroll-parallax";
+import "../config/i18n";
 
 function MyApp({ Component, pageProps }) {
   return (
