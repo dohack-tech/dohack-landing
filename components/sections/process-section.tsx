@@ -3,6 +3,7 @@ import Section from "../../components/section";
 import apolloStatueFull from "../../public/apolloStatueFull.png";
 import ProcessStep from "../../components/process-step";
 import { useTranslation } from "react-i18next";
+import { Parallax } from "react-scroll-parallax";
 
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");
@@ -13,11 +14,15 @@ export default function ProcessSection() {
           <GlitchedImage src={apolloStatueFull} />
         </div>
         <h2 className="font-highlight">
-          <p className="text-7xl">{t("Product")}</p>
-          <p className="text-highlight text-[7rem] leading-none -mt-8">
-            {t("development")}
-          </p>
-          <p className="text-[6.2rem] -mt-14">{t("process")}</p>
+          <Parallax translateY={[-10, 20]}>
+            <p className="text-7xl">{t("Product")}</p>
+          </Parallax>
+          <Parallax translateY={[10, -20]}>
+            <p className="text-highlight text-[7rem] leading-none">
+              {t("development")}
+            </p>
+            <p className="text-[6.2rem] -mt-14">{t("process")}</p>
+          </Parallax>
         </h2>
         <p>{t("We are an awesome team")}</p>
         <p>
