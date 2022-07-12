@@ -25,7 +25,7 @@ export default function AboutDialog() {
               </button>
             </div>
             <div className="p-7">
-              <Dialog.Title className="font-highlight mb-4">
+              <Dialog.Title className="font-highlight mb-4 text-xl">
                 {t("Dohack team vision​")}
               </Dialog.Title>
               <div className="space-y-4 mb-4">
@@ -37,7 +37,12 @@ export default function AboutDialog() {
                 <p>{t(`paragraph6`)}</p>
                 <p>{t(`paragraph7`)}</p>
               </div>
-              <button onClick={() => setIsOpen(false)}>
+              <button
+                className="inline-block font-highlight text-highlight text-sm uppercase
+                  origin-top-left transition-transform hover:scale-110
+                  after:text-[18px] after:content-['_X'] after:align-middle"
+                onClick={() => setIsOpen(false)}
+              >
                 {t("Thank you for reading 🤘​")}
               </button>
             </div>

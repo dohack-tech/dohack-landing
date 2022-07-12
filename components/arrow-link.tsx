@@ -11,9 +11,9 @@ export default function ArrowLink({
   return (
     <a
       href={href}
-      className={`inline-block font-highlight text-highlight text-sm uppercase
-                  origin-top-left transition-transform hover:scale-110
-                  after:font-numans after:text-2xl after:content-['_↗'] after:align-middle`}
+      className="inline-block font-highlight text-highlight text-sm uppercase
+                 origin-top-left transition-transform hover:scale-110
+                 after:font-numans after:text-2xl after:content-['_↗'] after:align-middle"
     >
       {children}
     </a>
