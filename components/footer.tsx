@@ -7,6 +7,7 @@ import linkedin from "../public/linkedin.png";
 import youtube from "../public/youtube.png";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
+import { Parallax } from "react-scroll-parallax";
 
 export default function Footer() {
   const { t } = useTranslation("footer");
@@ -14,7 +15,9 @@ export default function Footer() {
     <footer className="bg-highlight text-black p-20">
       <div className="flex flex-row items-end justify-between mb-16">
         <div className="flex flex-row items-end space-x-5">
-          <Image alt="Apollo" src={apolloVector} />
+          <Parallax translateY={[-5, 20]}>
+            <Image alt="Apollo" src={apolloVector} />
+          </Parallax>
           <div className="font-highlight">
             <p className="text-5xl">{t("Your Journey")}</p>
             <p className="text-5xl">{t("to the future")}</p>
