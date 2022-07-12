@@ -9,8 +9,13 @@ export default function ArrowLink({
 }) {
   // TODO: Use next js link
   return (
-    <div className="font-highlight text-highlight text-sm uppercase origin-top-left transition-transform hover:scale-110 after:font-numans after:text-2xl after:content-['_↗']">
-      <a href={href}>{children}</a>
-    </div>
+    <a
+      href={href}
+      className={`inline-block font-highlight text-highlight text-sm uppercase
+                  origin-top-left transition-transform hover:scale-110
+                  after:font-numans after:text-2xl after:content-['_↗'] after:align-middle`}
+    >
+      {children}
+    </a>
   );
 }
