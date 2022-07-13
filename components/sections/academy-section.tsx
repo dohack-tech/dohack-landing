@@ -3,9 +3,9 @@ import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 import verticalArrow from "../../public/verticalArrow.png";
 import apolloStatuePose from "../../public/apolloStatuePose.png";
-import videoPreview1 from "../../public/videoPreview1.png";
-import videoPreview2 from "../../public/videoPreview2.jpeg";
-import videoPreview3 from "../../public/videoPreview3.png";
+import videoPreview1 from "../../public/videos/videoPreview1.png";
+import videoPreview2 from "../../public/videos/videoPreview2.jpeg";
+import videoPreview3 from "../../public/videos/videoPreview3.png";
 import ButtonLink from "../button-link";
 import GlitchedImage from "../glitched-image";
 import Section from "../section";
@@ -49,12 +49,14 @@ export default function AcademySection() {
             <VideoWindow
               className="absolute w-32 left-0 top-32 lg:w-72 lg:top-60"
               preview={videoPreview1}
+              videoSrc="videos/video1.mp4"
             />
           </Parallax>
           <Parallax translateX={["5px", "-5px"]}>
             <VideoWindow
               className="absolute w-40 top-28 left-40 lg:w-80 lg:left-96 lg:top-52"
               preview={videoPreview3}
+              videoSrc="videos/video3.mp4"
             />
           </Parallax>
         </div>
