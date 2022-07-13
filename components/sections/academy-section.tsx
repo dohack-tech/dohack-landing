@@ -3,6 +3,9 @@ import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 import verticalArrow from "../../public/verticalArrow.png";
 import apolloStatuePose from "../../public/apolloStatuePose.png";
+import videoPreview1 from "../../public/videoPreview1.png";
+import videoPreview2 from "../../public/videoPreview2.jpeg";
+import videoPreview3 from "../../public/videoPreview3.png";
 import ButtonLink from "../button-link";
 import GlitchedImage from "../glitched-image";
 import Section from "../section";
@@ -20,22 +23,41 @@ export default function AcademySection() {
         <p className="text-highlight text-6xl">{t("do|hack|")}</p>
         <p className="text-8xl">{t("Academy")}</p>
       </h2>
-      <p className="font-highlight text-highlight">
-        {t("Blockchain offerings")}
-      </p>
-      <p>{t("Enterprise blockchain services")}</p>
-      <p className="pb-6">
-        {t("to build a better ")}
-        <span className="font-highlight text-highlight">{t("future")}</span>
-      </p>
-      <ButtonLink href="/blockchain">{t("View More")}</ButtonLink>
-      <Parallax className="pt-24 pb-24" translateY={[-20, 30]}>
-        <Image src={verticalArrow} alt="" priority />
-      </Parallax>
-      <div className="absolute right-1/2 top-1/2">
-        <VideoWindow className="absolute right-10" />
-        <VideoWindow className="absolute top-20 right-0" />
-        <VideoWindow className="absolute top-12 right-20" />
+      <div className="flex flex-col md:flex-row items-start">
+        <div className="flex flex-col items-start">
+          <p className="font-highlight text-highlight">
+            {t("Blockchain offerings")}
+          </p>
+          <p>{t("Enterprise blockchain services")}</p>
+          <p className="pb-6">
+            {t("to build a better ")}
+            <span className="font-highlight text-highlight">{t("future")}</span>
+          </p>
+          <ButtonLink href="/blockchain">{t("View More")}</ButtonLink>
+          <Parallax className="pt-24 pb-24" translateY={[-20, 30]}>
+            <Image src={verticalArrow} alt="" priority />
+          </Parallax>
+        </div>
+        <div className="flex flex-col relative items-center h-96 md:p-14 md:h-auto ">
+          <Parallax translateY={["10px", "-10px"]}>
+            <VideoWindow
+              className="absolute w-60 left-12 lg:w-96 lg:left-52"
+              preview={videoPreview2}
+            />
+          </Parallax>
+          <Parallax translateX={["-5px", "5px"]}>
+            <VideoWindow
+              className="absolute w-32 left-0 top-32 lg:w-72 lg:top-60"
+              preview={videoPreview1}
+            />
+          </Parallax>
+          <Parallax translateX={["5px", "-5px"]}>
+            <VideoWindow
+              className="absolute w-40 top-28 left-40 lg:w-80 lg:left-96 lg:top-52"
+              preview={videoPreview3}
+            />
+          </Parallax>
+        </div>
       </div>
     </Section>
   );
