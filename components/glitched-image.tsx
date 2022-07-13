@@ -5,10 +5,8 @@ import { Parallax } from "react-scroll-parallax";
 // Ajustar parallax, probar con una imagen más
 export default function GlitchedImage({
   src,
-  thirdImage,
 }: {
   src: ComponentProps<typeof Image>["src"];
-  thirdImage?: boolean;
 }) {
   return (
     <div className="relative opacity-50 mix-blend-hard-light overflow-hidden">
@@ -28,16 +26,6 @@ export default function GlitchedImage({
           src={src}
         />
       </div>
-      {thirdImage && (
-        <div className="absolute -top-1 -left-10">
-          <Image
-            objectFit="cover"
-            alt=""
-            className="mix-blend-soft-light saturate-0 animate-flicker-b-off"
-            src={src}
-          />
-        </div>
-      )}
     </div>
   );
 }

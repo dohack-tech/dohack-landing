@@ -43,7 +43,6 @@ export default function VideoWindow({
             className="absolute inset-2 w-[calc(100%-1rem)]"
             muted
             loop
-            preload="none"
           >
             <source src={videoSrc} type="video/mp4" />
             {t("Your browser does not support the video tag.")}
