@@ -1,7 +1,7 @@
 import { ParallaxProvider } from "react-scroll-parallax";
 import "../styles/globals.css";
 import "../styles/fonts.css";
-import "../styles/glitchAnimation.css";
+import "../styles/glitchAnimation.scss";
 import "../styles/logoSlider.scss";
 import "../config/i18n";
 
