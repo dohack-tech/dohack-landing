@@ -35,15 +35,42 @@ export default function CryptoSection() {
         <Image src={exp} alt="" />
       </Parallax>
       <ButtonLink href="/blockchain">{t("View More")}</ButtonLink>
-      <div className="pt-36 md:pb-10 space-y-8 md:space-y-0 md:space-x-2 flex flex-col md:flex-row">
-        <ProjectBox />
-        <ProjectBox />
-        <ProjectBox />
-      </div>
-      <div className="md:pb-36 space-y-8 md:space-y-0 md:space-x-2 flex flex-col md:flex-row">
-        <ProjectBox />
-        <ProjectBox />
-        <ProjectBox />
+      <div className="pt-36 md:pb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <ProjectBox
+          title={t("White Label Exchange Development")}
+          body={t(
+            "Smart trading underpinned by powerful trading engine. Our strategically designed services cater the need for differents exchange development."
+          )}
+          action={t("Let's go!")}
+        />
+        <ProjectBox
+          title={t("White Label Wallet Development")}
+          body={t(
+            "Our multi-currency, semi-HD wallet serves as a secure storage for a spectrum of crypto assets."
+          )}
+          action={t("Rock this!")}
+        />
+        <ProjectBox
+          title={t("Smart Contract Development")}
+          body={t(
+            "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract."
+          )}
+          action={t("Go ahead!")}
+        />
+        <ProjectBox
+          title={t("Security Token Offering")}
+          body={t(
+            "Link your tokens to business fundamentals and established legal frameworks to raise funds quickly and securely."
+          )}
+          action={t("Let's do this!")}
+        />
+        <ProjectBox
+          title={t("P2P lending platform development")}
+          body={t(
+            "Our blockchain developmentoffers a white label P2P lending platform, enriched with market-leading features."
+          )}
+          action={t("OMG go go go!")}
+        />
       </div>
     </Section>
   );
