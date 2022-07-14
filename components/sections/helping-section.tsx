@@ -46,11 +46,11 @@ export default function HelpingSection() {
       </div>
       <h2 className="font-highlight">
         <Parallax translateY={[-8, 25]}>
-          <p className="text-7xl">{t("We enjoy")}</p>
+          <p className="text-5xl md:text-7xl">{t("We enjoy")}</p>
         </Parallax>
         <Parallax translateY={[8, -10]}>
-          <p className="text-highlight text-8xl">{t("Helping")}</p>
-          <p className="text-6xl max-w-sm">
+          <p className="text-highlight text-6xl md:text-8xl">{t("Helping")}</p>
+          <p className="text-5xl md:text-6xl max-w-sm">
             {t("startups and industry leaders")}
           </p>
         </Parallax>

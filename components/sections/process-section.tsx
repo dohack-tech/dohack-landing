@@ -15,13 +15,15 @@ export default function ProcessSection() {
         </div>
         <h2 className="font-highlight">
           <Parallax translateY={[-10, 20]}>
-            <p className="text-7xl">{t("Product")}</p>
+            <p className="text-[2.4rem] md:text-7xl">{t("Product")}</p>
           </Parallax>
           <Parallax translateY={[10, -20]}>
-            <p className="text-highlight text-[7rem] leading-none">
+            <p className="text-highlight text-[2.5rem] md:text-[7rem] leading-none">
               {t("development")}
             </p>
-            <p className="text-[6.2rem] -mt-14">{t("process")}</p>
+            <p className="text-[2.4rem] md:text-[6.2rem] md:-mt-14">
+              {t("process")}
+            </p>
           </Parallax>
         </h2>
         <p>{t("We are an awesome team")}</p>

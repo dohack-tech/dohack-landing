@@ -12,11 +12,11 @@ export default function CryptoSection() {
     <Section className="items-start z-10">
       <h2 className="font-highlight">
         <Parallax translateY={[-8, 22]}>
-          <p className="text-7xl">{t("Blockchain")}</p>
+          <p className="text-5xl md:text-7xl">{t("Blockchain")}</p>
         </Parallax>
         <Parallax translateY={[8, -22]}>
-          <span className="text-highlight text-8xl">{t("&")}</span>
-          <span className="text-7xl">{t("Crypto")}</span>
+          <span className="text-highlight text-7xl md:text-8xl">{t("&")}</span>
+          <span className="text-5xl md:text-7xl">{t("Crypto")}</span>
         </Parallax>
       </h2>
       <p className="font-highlight text-highlight">

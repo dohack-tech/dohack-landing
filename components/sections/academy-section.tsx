@@ -24,8 +24,8 @@ export default function AcademySection() {
         />
       </div>
       <h2 className="font-highlight">
-        <p className="text-highlight text-6xl">{t("do|hack|")}</p>
-        <p className="text-8xl">{t("Academy")}</p>
+        <p className="text-highlight text-4xl md:text-6xl">{t("do|hack|")}</p>
+        <p className="text-5xl md:text-8xl">{t("Academy")}</p>
       </h2>
       <div className="flex flex-col md:flex-row items-start">
         <div className="flex flex-col items-start">
