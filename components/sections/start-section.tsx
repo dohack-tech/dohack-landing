@@ -14,12 +14,16 @@ export default function StartSection() {
       <div className="relative z-10">
         <h2 className="font-highlight">
           <Appear from="left">
-            <p className="text-7xl">{t("Your Journey")}</p>
-            <p className="text-7xl">{t("to the future")}</p>
+            <p className="text-5xl md:text-7xl">{t("Your Journey")}</p>
+            <p className="text-5xl md:text-7xl">{t("to the future")}</p>
           </Appear>
           <Appear from="bottom">
-            <p className="text-highlight text-9xl -mt-7">{t("starts")}</p>
-            <p className="text-highlight text-9xl -mt-7">{t("here")}</p>
+            <p className="text-highlight text-7xl md:text-9xl -mt-7">
+              {t("starts")}
+            </p>
+            <p className="text-highlight text-7xl md:text-9xl -mt-7">
+              {t("here")}
+            </p>
           </Appear>
         </h2>
         <Appear from="bottom">
@@ -30,15 +34,17 @@ export default function StartSection() {
           </p>
         </Appear>
         <div className="absolute -z-10 bottom-0 left-48">
-          <Image
-            priority
-            alt=""
-            layout="fixed"
-            objectFit="contain"
-            width={349}
-            height={349}
-            src={apolloStatueHead}
-          />
+          <Appear>
+            <Image
+              priority
+              alt=""
+              layout="fixed"
+              objectFit="contain"
+              width={349}
+              height={349}
+              src={apolloStatueHead}
+            />
+          </Appear>
         </div>
       </div>
       <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
