@@ -15,7 +15,7 @@ export default function NavBar() {
         layout="fixed"
         width="137px"
       />
-      <NavLinks className="hidden md:visible">
+      <NavLinks className="hidden md:flex">
         <li className="p-1">
           <ButtonLink href="/contact-us">{t("Contact Us 🖖 👽")}​</ButtonLink>
         </li>
