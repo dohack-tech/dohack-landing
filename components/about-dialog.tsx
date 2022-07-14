@@ -2,15 +2,16 @@ import { useState } from "react";
 import { Dialog } from "@headlessui/react";
 import { useTranslation } from "react-i18next";
 
-export default function AboutDialog() {
-  let [isOpen, setIsOpen] = useState(true);
+export default function AboutDialog({
+  isOpen,
+  onClose,
+}: {
+  isOpen: boolean;
+  onClose: () => void;
+}) {
   const { t } = useTranslation("aboutDialog");
   return (
-    <Dialog
-      open={isOpen}
-      onClose={() => setIsOpen(false)}
-      className="relative z-50"
-    >
+    <Dialog open={isOpen} onClose={onClose} className="relative z-50">
       {/* The backdrop, rendered as a fixed sibling to the panel container */}
       <div className="fixed inset-0 bg-black/30" aria-hidden="true" />
 
@@ -20,7 +21,7 @@ export default function AboutDialog() {
         <div className="flex min-h-full items-center justify-center">
           <Dialog.Panel className="mx-auto border border-white w-full max-w-6xl bg-black">
             <div className="flex flex-row p-2 bg-white items-center justify-end">
-              <button onClick={() => setIsOpen(false)}>
+              <button onClick={onClose}>
                 <p className="text-black">X</p>
               </button>
             </div>
@@ -41,7 +42,7 @@ export default function AboutDialog() {
                 className="inline-block font-highlight text-highlight text-sm uppercase
                   origin-top-left transition-transform hover:scale-110
                   after:text-[18px] after:content-['_X'] after:align-middle"
-                onClick={() => setIsOpen(false)}
+                onClick={onClose}
               >
                 {t("Thank you for reading 🤘​")}
               </button>

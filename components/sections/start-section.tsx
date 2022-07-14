@@ -1,17 +1,26 @@
+import { useState } from "react";
 import Image from "next/image";
-import Section from "../section";
-import apolloStatueHead from "../../public/apolloStatueHead.png";
-import verticalArrow from "../../public/verticalArrow.png";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
+import apolloStatueHead from "../../public/apolloStatueHead.png";
+import verticalArrow from "../../public/verticalArrow.png";
+import Section from "../section";
 import Appear from "../appear";
-import Beams from "../beams";
+import MovingHalo from "../moving-halo";
+import AboutDialog from "../about-dialog";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
+  const [isAboutOpen, setIsAboutOpen] = useState(false);
+
   return (
     <Section>
       <div className="relative z-10">
+        <AboutDialog
+          isOpen={isAboutOpen}
+          onClose={() => setIsAboutOpen(false)}
+        />
+        <MovingHalo onSolved={() => setIsAboutOpen(true)} />
         <h2 className="font-highlight">
           <Appear from="left">
             <p className="text-5xl md:text-7xl">{t("Your Journey")}</p>
