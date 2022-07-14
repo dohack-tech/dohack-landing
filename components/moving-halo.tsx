@@ -3,14 +3,32 @@ import Image from "next/image";
 import { motion, useAnimationControls } from "framer-motion";
 import halo from "../public/halo.png";
 
+const HALO_ANIMATION = (restart = false) => ({
+  x: [
+    ...(restart ? [null] : []),
+    "400%",
+    "250%",
+    "180%",
+    "170%",
+    "350%",
+    "400%",
+  ],
+  y: [
+    ...(restart ? [null] : []),
+    "200%",
+    "190%",
+    "180%",
+    "160%",
+    "140%",
+    "200%",
+  ],
+});
+
 export default function MovingHalo({ onSolved }: { onSolved: () => void }) {
   const controls = useAnimationControls();
 
   useEffect(() => {
-    controls.start({
-      x: ["400%", "250%", "180%", "170%", "350%", "400%"],
-      y: ["200%", "190%", "180%", "160%", "140%", "200%"],
-    });
+    controls.start(HALO_ANIMATION());
   }, [controls]);
 
   return (
@@ -24,10 +42,7 @@ export default function MovingHalo({ onSolved }: { onSolved: () => void }) {
       }}
       onHoverEnd={() => {
         controls.start({ scale: 1, transition: { duration: 0.5 } });
-        controls.start({
-          x: [null, "400%", "250%", "180%", "170%", "350%", "400%"],
-          y: [null, "200%", "190%", "180%", "160%", "140%", "200%"],
-        });
+        controls.start(HALO_ANIMATION(true));
       }}
       className="absolute mix-blend-difference z-20"
       transition={{ duration: 10, repeat: Infinity, repeatDelay: 2 }}
