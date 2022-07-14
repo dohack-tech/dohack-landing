@@ -12,7 +12,7 @@ import { Parallax } from "react-scroll-parallax";
 export default function Footer() {
   const { t } = useTranslation("footer");
   return (
-    <footer className="bg-highlight text-black p-20">
+    <footer className="bg-highlight text-black p-20 overflow-hidden">
       <div className="flex flex-row items-end justify-between mb-16">
         <div className="flex flex-row items-end space-x-5">
           <Parallax translateY={[-5, 20]}>

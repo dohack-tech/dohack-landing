@@ -9,7 +9,7 @@ export default function Section({
 }) {
   return (
     <section
-      className={`flex flex-col items-start justify-center relative p-12 pl-10 ${className} ${
+      className={`flex flex-col items-start justify-center relative overflow-hidden p-4 md:p-12 md:pl-10 ${className} ${
         main ? "min-h-[80vh]" : ""
       }`}
     >

@@ -21,3 +21,9 @@ a {
 * {
   box-sizing: border-box;
 }
+
+/* TODO: Adjust title font size for responsive maybe move this to <Section /> */
+.font-highlight {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}

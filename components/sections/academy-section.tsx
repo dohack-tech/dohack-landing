@@ -45,21 +45,21 @@ export default function AcademySection() {
         <div className="flex flex-col relative items-center h-96 md:p-14 md:h-auto ">
           <Parallax translateY={["10px", "-10px"]}>
             <VideoWindow
-              className="absolute w-60 left-12 lg:w-96 lg:left-52"
+              className="absolute w-60 left-16 lg:w-96 lg:left-52"
               preview={videoPreview2}
               videoSrc="videos/video2.mp4"
             />
           </Parallax>
           <Parallax translateX={["-5px", "5px"]}>
             <VideoWindow
-              className="absolute w-32 left-0 top-32 lg:w-72 lg:top-52"
+              className="absolute w-32 left-5 top-32 lg:w-72 lg:top-52"
               preview={videoPreview1}
               videoSrc="videos/video1.mp4"
             />
           </Parallax>
           <Parallax translateX={["5px", "-5px"]}>
             <VideoWindow
-              className="absolute w-40 top-28 left-40 lg:w-80 lg:left-96 lg:top-44"
+              className="absolute w-40 top-28 left-44 lg:w-80 lg:left-96 lg:top-44"
               preview={videoPreview3}
               videoSrc="videos/video3.mp4"
             />

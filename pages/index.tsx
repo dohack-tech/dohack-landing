@@ -17,7 +17,7 @@ export default function Home() {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <NavBar />
-      <main className="max-w-7xl m-auto">
+      <main className="md:max-w-7xl m-auto">
         <StartSection />
         <PortfolioSection />
         <ProcessSection />
