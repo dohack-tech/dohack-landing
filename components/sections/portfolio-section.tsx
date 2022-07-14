@@ -26,10 +26,10 @@ export default function PortfolioSection() {
     <Section>
       <h2 className="font-highlight">
         <Parallax translateY={[-20, 30]}>
-          <p className="text-7xl">{t("Take a look at")}</p>
+          <p className="text-6xl md:text-7xl">{t("Take a look at")}</p>
         </Parallax>
         <Parallax translateY={[20, -30]}>
-          <p className="text-highlight text-[9rem] leading-none">
+          <p className="text-highlight text-8xl md:text-[9rem] leading-none">
             {t("our work")}
           </p>
         </Parallax>
