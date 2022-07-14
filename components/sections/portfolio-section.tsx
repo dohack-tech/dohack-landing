@@ -39,7 +39,7 @@ export default function PortfolioSection() {
         {t("is through our ")}
         <span className="font-highlight text-highlight">{t("projects")}</span>
       </p>
-      <div className="flex flex-col md:flex-row md:space-x-10">
+      <div className="flex flex-col md:flex-row md:space-x-20">
         <div className="flex flex-col space-y-10">
           <Parallax opacity={[0.2, 3]} translateX={["-80px", "20px"]}>
             <PortfolioItem

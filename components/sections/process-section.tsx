@@ -31,7 +31,7 @@ export default function ProcessSection() {
             {t("business dream")}
           </span>
         </p>
-        <div className="flex flex-row space-x-8 mt-32">
+        <div className="flex flex-row space-x-8 mt-24">
           <ProcessStep
             number={1}
             title={t("Product Validation 💡​")}
