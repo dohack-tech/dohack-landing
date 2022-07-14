@@ -28,7 +28,7 @@ export default function CryptoSection() {
         <span className="font-highlight text-highlight">{t("future")}</span>
       </p>
       <Parallax
-        className="select-none absolute -z-10 -top-40 left-1/2"
+        className="select-none absolute -z-10 top-0 md:-top-40 left-1/2"
         translateX={[30, -60]}
         translateY={[-20, 20]}
       >

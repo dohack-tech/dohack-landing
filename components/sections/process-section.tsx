@@ -8,7 +8,7 @@ import { Parallax } from "react-scroll-parallax";
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");
   return (
-    <Section className="min-h-screen pt-96 pb-80">
+    <Section className="min-h-screen pt-40 pb-20 md:pt-96 md:pb-80">
       <div className="relative z-0">
         <div className="absolute -z-10 bg-black -top-28 md:-top-80">
           <GlitchedImage src={apolloStatueFull} />
@@ -33,7 +33,7 @@ export default function ProcessSection() {
             {t("business dream")}
           </span>
         </p>
-        <div className="flex flex-row space-x-8 mt-24">
+        <div className="flex flex-col md:flex-row px-10 md:px-0 space-y-4 md:space-y-0 md:space-x-8 mt-10 md:mt-24">
           <ProcessStep
             number={1}
             title={t("Product Validation 💡​")}
