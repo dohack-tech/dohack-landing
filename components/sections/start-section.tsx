@@ -15,15 +15,13 @@ export default function StartSection() {
   const [isAboutOpen, setIsAboutOpen] = useState(false);
 
   return (
-    <BeamsDiscovery>
+    <BeamsDiscovery onSolved={() => setIsAboutOpen(true)}>
       <Section>
         <div className="relative z-10">
           <AboutDialog
             isOpen={isAboutOpen}
             onClose={() => setIsAboutOpen(false)}
           />
-
-          <MovingHalo onSolved={() => setIsAboutOpen(true)} />
           <h2 className="font-highlight">
             <Appear from="left">
               <p className="text-5xl md:text-7xl">{t("Your Journey")}</p>
