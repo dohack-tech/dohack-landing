@@ -11,7 +11,7 @@ const eyesPos = [
 const WIDTH = 10;
 const SEPARATION = 20;
 
-export default function Beams({ children }) {
+export default function BeamsDiscovery({ children }) {
   const [trackingMouse, setTrackingMouse] = useState(true);
   const containerRef = useRef<HTMLDivElement | undefined>();
 

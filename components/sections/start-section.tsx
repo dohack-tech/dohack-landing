@@ -8,14 +8,14 @@ import Section from "../section";
 import Appear from "../appear";
 import MovingHalo from "../moving-halo";
 import AboutDialog from "../about-dialog";
-import Beams from "../beams";
+import BeamsDiscovery from "../beams-discovery";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
   const [isAboutOpen, setIsAboutOpen] = useState(false);
 
   return (
-    <Beams>
+    <BeamsDiscovery>
       <Section>
         <div className="relative z-10">
           <AboutDialog
@@ -65,6 +65,6 @@ export default function StartSection() {
           <Image src={verticalArrow} alt="" priority />
         </Parallax>
       </Section>
-    </Beams>
+    </BeamsDiscovery>
   );
 }
