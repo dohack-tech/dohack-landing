@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
 import { Parallax } from "react-scroll-parallax";
 
@@ -12,7 +11,6 @@ export default function Footer() {
         <div className="flex flex-row items-center md:items-end justify-between mb-20">
           <div className="flex flex-col md:flex-row md:items-end space-x-5">
             <Parallax translateY={[-5, 20]}>
-              {/* <Image alt="Apollo" src={apolloVector} /> */}
               <Image
                 alt="Apollo"
                 src="/apolloVector.svg"
