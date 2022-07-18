@@ -15,7 +15,9 @@ export default function PortfolioItem({
 }) {
   return (
     <div>
-      <div className={`${imageClassName} overflow-hidden`}>{image}</div>
+      <div className={`${imageClassName} overflow-hidden h-[526px]`}>
+        {image}
+      </div>
       <div className={`${textClassName} p-7`}>
         <p className="font-highlight text-xl mb-1">{name}</p>
         <p className="text-sm mb-4">{description}</p>

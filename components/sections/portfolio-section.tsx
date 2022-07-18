@@ -3,21 +3,12 @@ import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 import PortfolioItem from "../../components/portfolio-item";
 import Section from "../../components/section";
-import projectExample from "../../public/projectExample.png";
+
 import pezo1 from "../../public/portfolio/pezo-1.png";
 import pezo2 from "../../public/portfolio/pezo-2.png";
-
-import ccoins1_1 from "../../public/portfolio/ccoins-1-1.png";
-import ccoins1_2 from "../../public/portfolio/ccoins-1-2.png";
-import ccoins1_3 from "../../public/portfolio/ccoins-1-3.png";
-import ccoins2_1 from "../../public/portfolio/ccoins-2-1.png";
-import ccoins2_2 from "../../public/portfolio/ccoins-2-2.png";
-import ccoins2_3 from "../../public/portfolio/ccoins-2-3.png";
-import ccoins3_1 from "../../public/portfolio/ccoins-3-1.png";
-import ccoins3_2 from "../../public/portfolio/ccoins-3-2.png";
-import ccoins3_3 from "../../public/portfolio/ccoins-3-3.png";
-import increase1 from "../../public/portfolio/increase-1.png";
-import skydropx1 from "../../public/portfolio/skydropx-1.png";
+import ccoins from "../../public/portfolio/ccoins.png";
+import increase from "../../public/portfolio/increase.png";
+import skydropx from "../../public/portfolio/skydropx.png";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
@@ -65,14 +56,8 @@ export default function PortfolioSection() {
             <PortfolioItem
               image={
                 <div className="flex flex-row overflow-hidden">
-                  <Parallax translateY={["-200px", "200px"]}>
-                    <Image alt="" src={increase1} />
-                  </Parallax>
-                  <Parallax className="-ml-32" translateY={["-300px", "300px"]}>
-                    <Image alt="" src={increase1} />
-                  </Parallax>
-                  <Parallax className="-ml-32" translateY={["-400px", "400px"]}>
-                    <Image alt="" src={increase1} />
+                  <Parallax translateY={["-250px", "150px"]}>
+                    <Image alt="" src={increase} />
                   </Parallax>
                 </div>
               }
@@ -90,14 +75,12 @@ export default function PortfolioSection() {
             <PortfolioItem
               image={
                 <div className="flex flex-row">
-                  <Parallax translateY={[-50, 50]} rotate={[-10, 10]}>
-                    <Image alt="" src={ccoins1_1} />
-                  </Parallax>
-                  <Parallax translateY={[50, -50]} rotate={[-10, 10]}>
-                    <Image alt="" src={ccoins1_2} />
-                  </Parallax>
-                  <Parallax translateY={[50, -50]} rotate={[-10, 10]}>
-                    <Image alt="" src={ccoins1_3} />
+                  <Parallax
+                    scale={[1.2, 1.4]}
+                    translateY={[-20, 10]}
+                    translateX={[0, 10]}
+                  >
+                    <Image alt="" src={ccoins} />
                   </Parallax>
                 </div>
               }
@@ -113,14 +96,9 @@ export default function PortfolioSection() {
             <PortfolioItem
               image={
                 <div className="flex flex-row overflow-hidden">
-                  <Parallax opacity={[-1, 4]}>
-                    <Image alt="" src={skydropx1} />
-                  </Parallax>
-                  <Parallax className="-ml-32" opacity={[-1.5, 4]}>
-                    <Image alt="" src={skydropx1} />
-                  </Parallax>
-                  <Parallax className="-ml-32" opacity={[-2, 4]}>
-                    <Image alt="" src={skydropx1} />
+                  <Parallax translateY={[-20, 20]}>
+                    {" "}
+                    <Image alt="" src={skydropx} />
                   </Parallax>
                 </div>
               }
