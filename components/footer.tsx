@@ -68,9 +68,9 @@ export default function Footer() {
             <p>{t("Miami 🇺🇸")}​</p>
             <p>{t("Buenos Aires 🇦🇷​")}</p>
           </div>
-          <ButtonLink light href="/contact-us">
+          {/* <ButtonLink light href="/contact-us">
             {t("Contact Us 🖖 👽​")}​
-          </ButtonLink>
+          </ButtonLink> */}
         </div>
         <p className="text-xs">{t("Copyright © do|hack|® 2022")}</p>
       </div>

@@ -9,7 +9,7 @@ import { useTranslation } from "react-i18next";
 export default function CryptoSection() {
   const { t } = useTranslation("cryptoSection");
   return (
-    <Section className="items-start z-10">
+    <Section className="items-start z-10" id="blockchain">
       <h2 className="font-highlight">
         <Parallax translateY={[-8, 22]}>
           <p className="text-5xl md:text-7xl">{t("Blockchain")}</p>
@@ -34,7 +34,7 @@ export default function CryptoSection() {
       >
         <Image src={exp} alt="" />
       </Parallax>
-      <ButtonLink href="/blockchain">{t("View More")}</ButtonLink>
+      {/* <ButtonLink href="/blockchain">{t("View More")}</ButtonLink> */}
       <div className="pt-24 md:pb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
         <ProjectBox
           title={t("White Label Exchange Development")}

@@ -37,7 +37,7 @@ const ITEMS = [
 export default function HelpingSection() {
   const { t } = useTranslation("helpingSection");
   return (
-    <Section className="z-10">
+    <Section className="z-10" id="about">
       <div className="absolute -z-10 left-1/3 top-5">
         <Image alt="" src={apolloStatueHeadClose} />
         <div className="absolute -right-10 top-20">

@@ -15,7 +15,7 @@ export default function AcademySection() {
   const { t } = useTranslation("academySection");
 
   return (
-    <Section className="z-10">
+    <Section className="z-10" id="academy">
       <div className="absolute -z-10 bg-black bottom-0">
         <GlitchedImage
           src={apolloStatuePose}
@@ -37,7 +37,7 @@ export default function AcademySection() {
             {t("to build a better ")}
             <span className="font-highlight text-highlight">{t("future")}</span>
           </p>
-          <ButtonLink href="/blockchain">{t("View More")}</ButtonLink>
+          {/* <ButtonLink href="/blockchain">{t("View More")}</ButtonLink> */}
           <Parallax className="pt-24 pb-24" translateY={[-20, 30]}>
             <Image src={verticalArrow} alt="" priority />
           </Parallax>

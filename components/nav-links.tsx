@@ -19,16 +19,16 @@ export default function NavLinks({
       <ul
         className={`mt-8 md:mt-0 flex flex-wrap flex-row space-x-16 ${className}`}
       >
-        <NavLink light={light} href="/projects">
+        <NavLink light={light} href="projects">
           {t("Projects")}
         </NavLink>
-        <NavLink light={light} href="/blockchain">
+        <NavLink light={light} href="blockchain">
           {t("Blockchain")}
         </NavLink>
-        <NavLink light={light} href="/about">
+        <NavLink light={light} href="about">
           {t("About Us")}
         </NavLink>
-        <NavLink light={light} href="/academy">
+        <NavLink light={light} href="academy">
           {t("Academy")}
         </NavLink>
         {children}

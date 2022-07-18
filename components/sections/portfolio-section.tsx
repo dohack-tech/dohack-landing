@@ -14,7 +14,7 @@ export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
 
   return (
-    <Section>
+    <Section id="projects">
       <h2 className="font-highlight">
         <Parallax translateY={[-20, 30]}>
           <p className="text-6xl md:text-7xl">{t("Take a look at")}</p>

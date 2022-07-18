@@ -1,4 +1,5 @@
 import React from "react";
+import * as Scroll from "react-scroll";
 import styles from "./nav-link.module.css";
 
 const ENABLE_LINKS = true;
@@ -15,11 +16,17 @@ export default function NavLink({
   // TODO: Use next js link
   return (
     <li
-      className={`group p-1 relative flex items-center ${
+      className={`group p-1 relative flex items-center cursor-pointer ${
         light ? "text-black" : ""
       }`}
     >
-      <a href={href}>
+      <Scroll.Link
+        to={href}
+        spy={true}
+        smooth={true}
+        offset={50}
+        duration={500}
+      >
         <svg
           className="hidden group-hover:block absolute inset-1/2 -translate-x-1/2 -translate-y-1/2"
           strokeDasharray="100"
@@ -41,7 +48,7 @@ export default function NavLink({
           />
         </svg>
         {children}
-      </a>
+      </Scroll.Link>
     </li>
   );
 }
