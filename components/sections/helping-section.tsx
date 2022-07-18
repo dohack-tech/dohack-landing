@@ -37,7 +37,38 @@ const ITEMS = [
 export default function HelpingSection() {
   const { t } = useTranslation("helpingSection");
   return (
-    <Section className="z-10" id="about">
+    <Section
+      className="z-10"
+      id="about"
+      after={
+        <div className="logo-slider py-16">
+          <div className="logo-slider-container">
+            {ITEMS.map((item) => (
+              <Image
+                key={item.alt}
+                className="logo-slider-img"
+                width={200}
+                objectFit="contain"
+                src={item.src}
+                alt={item.alt}
+              />
+            ))}
+          </div>
+          <div className="logo-slider-container">
+            {ITEMS.map((item) => (
+              <Image
+                key={item.alt}
+                className="logo-slider-img"
+                width={200}
+                objectFit="contain"
+                src={item.src}
+                alt={item.alt}
+              />
+            ))}
+          </div>
+        </div>
+      }
+    >
       <div className="absolute -z-10 left-1/3 top-5">
         <Image alt="" src={apolloStatueHeadClose} />
         <div className="absolute -right-10 top-20">
@@ -57,32 +88,6 @@ export default function HelpingSection() {
       </h2>
       <p>{t("to build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
-      <div className="logo-slider py-16">
-        <div className="logo-slider-container">
-          {ITEMS.map((item) => (
-            <Image
-              key={item.alt}
-              className="logo-slider-img"
-              width={200}
-              objectFit="contain"
-              src={item.src}
-              alt={item.alt}
-            />
-          ))}
-        </div>
-        <div className="logo-slider-container">
-          {ITEMS.map((item) => (
-            <Image
-              key={item.alt}
-              className="logo-slider-img"
-              width={200}
-              objectFit="contain"
-              src={item.src}
-              alt={item.alt}
-            />
-          ))}
-        </div>
-      </div>
     </Section>
   );
 }
