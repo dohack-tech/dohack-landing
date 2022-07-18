@@ -25,7 +25,11 @@ export default function BeamsDiscovery({
       className="relative"
       ref={containerRef}
       onMouseMove={(e) => {
-        if (trackingMouse) setMouse({ x: e.pageX, y: e.pageY });
+        if (trackingMouse)
+          setMouse({
+            x: -containerRef.current?.offsetLeft + e.pageX,
+            y: -containerRef.current?.offsetTop + e.pageY,
+          });
       }}
       onMouseEnter={() => setTrackingMouse(true)}
       onMouseLeave={() => setTrackingMouse(false)}

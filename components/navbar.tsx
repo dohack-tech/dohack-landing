@@ -15,7 +15,7 @@ export default function NavBar() {
         height={28}
       />
       <NavLinks className="hidden md:flex">
-        <li className="p-1">
+        <li>
           <ButtonLink href="/contact-us">{t("Contact Us 🖖 👽")}​</ButtonLink>
         </li>
       </NavLinks>

@@ -32,7 +32,7 @@ export default function Footer() {
               <p className="text-2xl md:text-xl">{t("do|hack| ®")}</p>
             </div>
           </div>
-          <NavLinks className="flex-col items-end space-y-5" light />
+          <NavLinks className="flex-col items-end space-y-10" light />
         </div>
         <div className="flex flex-col md:flex-row space-y-5 items-center justify-between mb-6">
           <div className="flex flex-row space-x-16 font-numans uppercase">
