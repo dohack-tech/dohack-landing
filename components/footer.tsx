@@ -9,7 +9,7 @@ export default function Footer() {
   return (
     <footer className="bg-highlight text-black p-4 md:p-20 overflow-hidden">
       <div className="md:max-w-7xl m-auto ">
-        <div className="flex flex-row items-center md:items-end justify-between mb-16">
+        <div className="flex flex-row items-center md:items-end justify-between mb-20">
           <div className="flex flex-col md:flex-row md:items-end space-x-5">
             <Parallax translateY={[-5, 20]}>
               {/* <Image alt="Apollo" src={apolloVector} /> */}
@@ -36,38 +36,48 @@ export default function Footer() {
         </div>
         <div className="flex flex-col md:flex-row space-y-5 items-center justify-between mb-6">
           <div className="flex flex-row space-x-16 font-numans uppercase">
-            <a href="">
+            <a
+              href="https://www.instagram.com/dohack.tech/"
+              target="_blank"
+              rel="noreferrer"
+            >
               <Image
+                alt="Instagram"
                 src="/instagram.svg"
                 width={34}
                 height={34}
-                alt="Instagram"
               />
             </a>
-            <a href="">
+            {/* <a href="" target="_blank" rel="noreferrer">
               <Image
+                alt="Facebook"
                 src="/facebook.svg"
                 width={34}
                 height={34}
-                alt="Facebook"
               />
-            </a>
-            <a href="">
+            </a> */}
+            <a
+              href="https://www.linkedin.com/company/do-hack"
+              target="_blank"
+              rel="noreferrer"
+            >
               <Image
+                alt="Linkedin"
                 src="/linkedin.svg"
                 width={34}
                 height={34}
-                alt="Linkedin"
               />
             </a>
-            <a href="">
+            {/* <a href="" target="_blank" rel="noreferrer">
               <Image src="/youtube.svg" width={34} height={34} alt="YouTube" />
-            </a>
+            </a> */}
           </div>
           <div className="flex flex-row space-x-10 font-numans uppercase">
             <p>{t("Miami 🇺🇸")}​</p>
             <p>{t("Buenos Aires 🇦🇷​")}</p>
           </div>
+          {/* TODO: Placeholder for contact us button */}
+          <div></div>
           {/* <ButtonLink light href="/contact-us">
             {t("Contact Us 🖖 👽​")}​
           </ButtonLink> */}

@@ -69,7 +69,7 @@ export default function MovingHalo({
       }}
     >
       <motion.div
-        animate={{ opacity: [0.5, 1, 0.5] }}
+        animate={{ opacity: [0.7, 1, 0.7] }}
         transition={{
           duration: 1.5,
           repeat: Infinity,
