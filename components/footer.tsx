@@ -1,10 +1,5 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import apolloVector from "../public/apolloVector.png";
-import instagram from "../public/instagram.png";
-import facebook from "../public/facebook.png";
-import linkedin from "../public/linkedin.png";
-import youtube from "../public/youtube.png";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
 import { Parallax } from "react-scroll-parallax";
@@ -17,7 +12,13 @@ export default function Footer() {
         <div className="flex flex-row items-center md:items-end justify-between mb-16">
           <div className="flex flex-col md:flex-row md:items-end space-x-5">
             <Parallax translateY={[-5, 20]}>
-              <Image alt="Apollo" src={apolloVector} />
+              {/* <Image alt="Apollo" src={apolloVector} /> */}
+              <Image
+                alt="Apollo"
+                src="/apolloVector.svg"
+                height={360}
+                width={240}
+              />
             </Parallax>
             <div className="font-highlight">
               <p className="text-2xl md:text-5xl">{t("Your Journey")}</p>
@@ -36,16 +37,31 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row space-y-5 items-center justify-between mb-6">
           <div className="flex flex-row space-x-16 font-numans uppercase">
             <a href="">
-              <Image src={instagram} alt="Instagram" />
+              <Image
+                src="/instagram.svg"
+                width={34}
+                height={34}
+                alt="Instagram"
+              />
             </a>
             <a href="">
-              <Image src={facebook} alt="Facebook" />
+              <Image
+                src="/facebook.svg"
+                width={34}
+                height={34}
+                alt="Facebook"
+              />
             </a>
             <a href="">
-              <Image src={linkedin} alt="Linkedin" />
+              <Image
+                src="/linkedin.svg"
+                width={34}
+                height={34}
+                alt="Linkedin"
+              />
             </a>
             <a href="">
-              <Image src={youtube} alt="YouTube" />
+              <Image src="/youtube.svg" width={34} height={34} alt="YouTube" />
             </a>
           </div>
           <div className="flex flex-row space-x-10 font-numans uppercase">
