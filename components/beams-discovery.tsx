@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { useMediaQuery } from "react-responsive";
 import MovingHalo from "./moving-halo";
 
 const eyesPos = [
@@ -16,6 +17,7 @@ export default function BeamsDiscovery({
   onSolved: () => void;
   children: React.ReactNode;
 }) {
+  const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   const [mouse, setMouse] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [trackingMouse, setTrackingMouse] = useState(false);
   const containerRef = useRef<HTMLDivElement | undefined>();
@@ -35,7 +37,7 @@ export default function BeamsDiscovery({
       onMouseLeave={() => setTrackingMouse(false)}
     >
       <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
-        {
+        {!isMobile && (
           <svg
             className="w-full h-full"
             style={{
@@ -60,12 +62,14 @@ export default function BeamsDiscovery({
               }`}
             />
           </svg>
-        }
+        )}
       </div>
-      <MovingHalo
-        className="absolute right-0 bottom-0 z-20"
-        onSolved={onSolved}
-      />
+      {!isMobile && (
+        <MovingHalo
+          className="absolute right-0 bottom-0 z-20"
+          onSolved={onSolved}
+        />
+      )}
       {children}
     </div>
   );
