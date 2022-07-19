@@ -6,9 +6,11 @@ import "../styles/logoSlider.scss";
 import "../config/i18n";
 
 function MyApp({ Component, pageProps }) {
+  const getLayout = Component.getLayout || ((page) => page);
+
   return (
     <ParallaxProvider>
-      <Component {...pageProps} />
+      {getLayout(<Component {...pageProps} />)}
     </ParallaxProvider>
   );
 }
