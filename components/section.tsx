@@ -5,7 +5,7 @@ interface Props
   > {
   main?: boolean;
   className?: string;
-  after?: string;
+  after?: React.ReactNode;
   children: React.ReactNode;
 }
 
