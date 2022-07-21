@@ -3,8 +3,8 @@ import { useMediaQuery } from "react-responsive";
 import MovingHalo from "./moving-halo";
 
 const eyesPos = [
-  { x: 545, y: 250 },
-  { x: 605, y: 240 },
+  { x: 113, y: 85 },
+  { x: 173, y: 75 },
 ];
 
 const WIDTH = 10;
@@ -13,9 +13,14 @@ const SEPARATION = 20;
 export default function BeamsDiscovery({
   onSolved,
   children,
+  apolloPos,
 }: {
   onSolved: () => void;
   children: React.ReactNode;
+  apolloPos: {
+    x: number;
+    y: number;
+  };
 }) {
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   const [mouse, setMouse] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
@@ -37,7 +42,7 @@ export default function BeamsDiscovery({
       onMouseLeave={() => setTrackingMouse(false)}
     >
       <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
-        {!isMobile && (
+        {!isMobile && !!apolloPos && mouse && (
           <svg
             className="w-full h-full"
             style={{
@@ -47,19 +52,19 @@ export default function BeamsDiscovery({
           >
             <polygon
               fill="white"
-              points={`${eyesPos[0].x},${eyesPos[0].y} ${
-                mouse.x - WIDTH - SEPARATION
-              },${mouse.y + WIDTH + SEPARATION} ${mouse.x - SEPARATION},${
-                mouse.y + SEPARATION
-              }`}
+              points={`${apolloPos.x + eyesPos[0].x},${
+                apolloPos.y + eyesPos[0].y
+              } ${mouse.x - WIDTH - SEPARATION},${
+                mouse.y + WIDTH + SEPARATION
+              } ${mouse.x - SEPARATION},${mouse.y + SEPARATION}`}
             />
             <polygon
               fill="white"
-              points={`${eyesPos[1].x},${eyesPos[1].y} ${
-                mouse.x + WIDTH + SEPARATION
-              },${mouse.y - WIDTH - SEPARATION} ${mouse.x + SEPARATION},${
-                mouse.y - SEPARATION
-              }`}
+              points={`${apolloPos.x + eyesPos[1].x},${
+                apolloPos.y + eyesPos[1].y
+              } ${mouse.x + WIDTH + SEPARATION},${
+                mouse.y - WIDTH - SEPARATION
+              } ${mouse.x + SEPARATION},${mouse.y - SEPARATION}`}
             />
           </svg>
         )}
