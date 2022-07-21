@@ -3,8 +3,8 @@ import { useMediaQuery } from "react-responsive";
 import MovingHalo from "./moving-halo";
 
 const eyesPos = [
-  { x: 113, y: 85 },
-  { x: 173, y: 75 },
+  { x: 113, y: 250 },
+  { x: 173, y: 240 },
 ];
 
 const WIDTH = 10;
@@ -52,19 +52,19 @@ export default function BeamsDiscovery({
           >
             <polygon
               fill="white"
-              points={`${apolloPos.x + eyesPos[0].x},${
-                apolloPos.y + eyesPos[0].y
-              } ${mouse.x - WIDTH - SEPARATION},${
-                mouse.y + WIDTH + SEPARATION
-              } ${mouse.x - SEPARATION},${mouse.y + SEPARATION}`}
+              points={`${apolloPos.x + eyesPos[0].x},${eyesPos[0].y} ${
+                mouse.x - WIDTH - SEPARATION
+              },${mouse.y + WIDTH + SEPARATION} ${mouse.x - SEPARATION},${
+                mouse.y + SEPARATION
+              }`}
             />
             <polygon
               fill="white"
-              points={`${apolloPos.x + eyesPos[1].x},${
-                apolloPos.y + eyesPos[1].y
-              } ${mouse.x + WIDTH + SEPARATION},${
-                mouse.y - WIDTH - SEPARATION
-              } ${mouse.x + SEPARATION},${mouse.y - SEPARATION}`}
+              points={`${apolloPos.x + eyesPos[1].x},${eyesPos[1].y} ${
+                mouse.x + WIDTH + SEPARATION
+              },${mouse.y - WIDTH - SEPARATION} ${mouse.x + SEPARATION},${
+                mouse.y - SEPARATION
+              }`}
             />
           </svg>
         )}
