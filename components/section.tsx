@@ -18,7 +18,7 @@ export default function Section({
 }: Props) {
   return (
     <section
-      className={` ${main ? "min-h-[80vh]" : ""} ${className}`}
+      className={`${main ? "min-h-[80vh]" : ""} ${className}`}
       {...props}
     >
       <div className="md:max-w-7xl m-auto flex flex-col items-start justify-center relative overflow-x-hidden md:overflow-x-visible p-4 md:p-12 md:pl-10">

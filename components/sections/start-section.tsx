@@ -17,7 +17,7 @@ export default function StartSection() {
 
   return (
     <BeamsDiscovery apolloPos={apolloPos} onSolved={() => setIsAboutOpen(true)}>
-      <Section>
+      <Section className="pt-28">
         <div className="relative z-10">
           <AboutDialog
             isOpen={isAboutOpen}
