@@ -1,12 +1,13 @@
 import Section from "../components/section";
 import Layout from "../components/layout";
+import BudgetForm from "../components/forms/budget-form";
 import React from "react";
 
 export default function ContactUs() {
   return (
-    <Section className="">
-      <div className="w-full flex my-[170px]">
-        <h2 className="font-highlight font-[600] text-7xl w-[502px]">
+    <Section className="my-[80px]">
+      <div className="w-full flex items-end mb-[45px]">
+        <h2 className="text-[80px] font-highlight font-[600] text-7xl w-[532px] mr-[25px]">
           Let's work together!
         </h2>
         <div className="w-[432px]">
@@ -18,6 +19,7 @@ export default function ContactUs() {
           </p>
         </div>
       </div>
+      <BudgetForm />
     </Section>
   );
 }
