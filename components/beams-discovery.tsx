@@ -68,7 +68,7 @@ export default function BeamsDiscovery({
         )}
       </div>
       <MovingHalo
-        className="hidden md:block absolute right-0 bottom-0 z-20"
+        className="hidden md:block absolute right-0 bottom-28 z-20"
         onSolved={onSolved}
       />
       {children}
