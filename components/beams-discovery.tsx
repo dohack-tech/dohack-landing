@@ -1,10 +1,9 @@
 import { useRef, useState } from "react";
-import { useMediaQuery } from "react-responsive";
 import MovingHalo from "./moving-halo";
 
 const eyesPos = [
-  { x: 545, y: 250 },
-  { x: 605, y: 240 },
+  { x: 113, y: 363 },
+  { x: 173, y: 353 },
 ];
 
 const WIDTH = 10;
@@ -13,11 +12,15 @@ const SEPARATION = 20;
 export default function BeamsDiscovery({
   onSolved,
   children,
+  apolloPos,
 }: {
   onSolved: () => void;
   children: React.ReactNode;
+  apolloPos: {
+    x: number;
+    y: number;
+  };
 }) {
-  const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
   const [mouse, setMouse] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [trackingMouse, setTrackingMouse] = useState(false);
   const containerRef = useRef<HTMLDivElement | undefined>();
@@ -37,9 +40,9 @@ export default function BeamsDiscovery({
       onMouseLeave={() => setTrackingMouse(false)}
     >
       <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
-        {!isMobile && (
+        {!!apolloPos && mouse && (
           <svg
-            className="w-full h-full"
+            className="hidden md:block w-full h-full"
             style={{
               opacity: trackingMouse && mouse ? 1 : 0,
               transition: "all 0.7s",
@@ -47,7 +50,7 @@ export default function BeamsDiscovery({
           >
             <polygon
               fill="white"
-              points={`${eyesPos[0].x},${eyesPos[0].y} ${
+              points={`${apolloPos.x + eyesPos[0].x},${eyesPos[0].y} ${
                 mouse.x - WIDTH - SEPARATION
               },${mouse.y + WIDTH + SEPARATION} ${mouse.x - SEPARATION},${
                 mouse.y + SEPARATION
@@ -55,7 +58,7 @@ export default function BeamsDiscovery({
             />
             <polygon
               fill="white"
-              points={`${eyesPos[1].x},${eyesPos[1].y} ${
+              points={`${apolloPos.x + eyesPos[1].x},${eyesPos[1].y} ${
                 mouse.x + WIDTH + SEPARATION
               },${mouse.y - WIDTH - SEPARATION} ${mouse.x + SEPARATION},${
                 mouse.y - SEPARATION
@@ -64,12 +67,10 @@ export default function BeamsDiscovery({
           </svg>
         )}
       </div>
-      {!isMobile && (
-        <MovingHalo
-          className="absolute right-0 bottom-0 z-20"
-          onSolved={onSolved}
-        />
-      )}
+      <MovingHalo
+        className="hidden md:block absolute right-0 bottom-28 z-20"
+        onSolved={onSolved}
+      />
       {children}
     </div>
   );

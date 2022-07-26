@@ -7,7 +7,6 @@ import clientATM from "../../public/clientATM.png";
 import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
-import Sticker from "../sticker";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 
@@ -69,7 +68,7 @@ export default function HelpingSection() {
         </div>
       }
     >
-      <div className="absolute -z-10 left-1/3 top-5">
+      <div className="absolute left-1/3 top-5">
         <Image alt="" src={apolloStatueHeadClose} />
         <div className="absolute -right-10 top-20">
           <Image className="" alt="" src={dohackSticker} />

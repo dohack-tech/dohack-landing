@@ -6,17 +6,18 @@ import apolloStatueHead from "../../public/apolloStatueHead.png";
 import verticalArrow from "../../public/verticalArrow.png";
 import Section from "../section";
 import Appear from "../appear";
-import MovingHalo from "../moving-halo";
 import AboutDialog from "../about-dialog";
 import BeamsDiscovery from "../beams-discovery";
+import usePosition from "../use-position";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
   const [isAboutOpen, setIsAboutOpen] = useState(false);
+  const [apolloRef, apolloPos] = usePosition<HTMLDivElement>();
 
   return (
-    <BeamsDiscovery onSolved={() => setIsAboutOpen(true)}>
-      <Section>
+    <BeamsDiscovery apolloPos={apolloPos} onSolved={() => setIsAboutOpen(true)}>
+      <Section className="pt-28">
         <div className="relative z-10">
           <AboutDialog
             isOpen={isAboutOpen}
@@ -47,15 +48,17 @@ export default function StartSection() {
           </Appear>
           <div className="absolute -z-10 bottom-0 left-48">
             <Appear>
-              <Image
-                priority
-                alt=""
-                layout="fixed"
-                objectFit="contain"
-                width={349}
-                height={349}
-                src={apolloStatueHead}
-              />
+              <div ref={apolloRef}>
+                <Image
+                  priority
+                  alt=""
+                  layout="fixed"
+                  objectFit="contain"
+                  width={349}
+                  height={349}
+                  src={apolloStatueHead}
+                />
+              </div>
             </Appear>
           </div>
         </div>
