@@ -8,7 +8,7 @@ export default function ContactUs() {
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:mb-[45px]">
         <h2 className="font-highlight font-[600] text-2xl	md:text-5xl  lg:text-[80px] lg:w-[532px] lg:mr-[25px]">
-          Let's work together!
+          Let&apos;s work together!
         </h2>
         <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
           <p className="font-highlight text-highlight lg:w-[259px]">

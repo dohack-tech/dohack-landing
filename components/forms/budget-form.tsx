@@ -32,7 +32,9 @@ export default function BudgetForm() {
       errorMessage: "",
     },
     file: {
-      value: "",
+      value: {
+        name: "",
+      },
       hasError: false,
       errorMessage: "",
     },
@@ -73,7 +75,10 @@ export default function BudgetForm() {
 
   const openFileUploader = (event) => {
     event?.preventDefault();
-    let inputFile = document.querySelector("#inputDocumentFile");
+    let inputFile = document.querySelector(
+      "#inputDocumentFile"
+    ) as HTMLElement | null;
+    console.log(inputFile);
     inputFile?.click();
   };
 
@@ -209,7 +214,7 @@ export default function BudgetForm() {
         />
         <p className="mt-2 text-highlight">{BudgetFormState.file.value.name}</p>
       </div>
-      <ButtonSubmit dark>Send 🚀</ButtonSubmit>
+      <ButtonSubmit light>Send 🚀</ButtonSubmit>
     </form>
   );
 }

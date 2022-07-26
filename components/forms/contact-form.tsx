@@ -21,7 +21,9 @@ export default function ContactForm() {
       errorMessage: "",
     },
     file: {
-      value: {},
+      value: {
+        name: "",
+      },
       hasError: false,
       errorMessage: "",
     },
@@ -62,7 +64,9 @@ export default function ContactForm() {
 
   const openFileUploader = (event) => {
     event?.preventDefault();
-    let inputFile = document.querySelector("#inputDocumentFile");
+    let inputFile = document.querySelector(
+      "#inputDocumentFile"
+    ) as HTMLElement | null;
     inputFile?.click();
   };
 
@@ -173,7 +177,7 @@ export default function ContactForm() {
           {ContactFormState.file.value.name}
         </p>
       </div>
-      <ButtonSubmit dark>Send 🚀</ButtonSubmit>
+      <ButtonSubmit light>Send 🚀</ButtonSubmit>
     </form>
   );
 }
