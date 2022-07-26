@@ -109,7 +109,7 @@ export default function BudgetForm() {
       className="w-full flex flex-wrap justify-between items-start"
       onSubmit={onSubmitHandler}
     >
-      <div className="w-full flex justify-between flex-wrap lg:w-[65%]">
+      <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label className="w-full label-col lg:w-[45%]" htmlFor="name">
           <span>My name is</span>
           <input
@@ -138,7 +138,7 @@ export default function BudgetForm() {
             type="text"
           />
         </label>
-        <label className="label-col w-[45%]" htmlFor="company">
+        <label className="w-full label-col lg:w-[45%]" htmlFor="company">
           <span>My company name is</span>
           <input
             id="company"
@@ -152,7 +152,7 @@ export default function BudgetForm() {
             type="text"
           />
         </label>
-        <label className="label-col w-[45%]" htmlFor="budget">
+        <label className="w-full label-col lg:w-[45%]" htmlFor="budget">
           <span>My budget is around</span>
           <NumberFormat
             name="budget"
@@ -182,8 +182,10 @@ export default function BudgetForm() {
           />
         </label>
       </div>
-      <div className="w-full ml-[32px] lg:w-[30%]">
-        <h3 className="text-3xl font-regular mb-[10px]">Add your Doc👇​</h3>
+      <div className="w-full mb-5 lg:ml-[32px] lg:w-[35%] lg:mb-0">
+        <h3 className="font-regular mb-[10px] text-2xl lg:text-3xl">
+          Add your Doc👇​
+        </h3>
         <p className="text-base font-regular">We accept</p>
         <p className="text-base font-regular">
           PDF, DOC, DOCX, JPG and PNG files

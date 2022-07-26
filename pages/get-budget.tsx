@@ -14,7 +14,7 @@ export default function ContactUs() {
           <p className="font-highlight text-highlight lg:w-[259px]">
             Connect with our global team
           </p>
-          <p className="font-highlight mt-[5px]">
+          <p className="mt-[5px]">
             regarding an upcoming project or transformation need.
           </p>
         </div>
