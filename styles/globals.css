@@ -4,15 +4,19 @@
 
 @layer components {
   .label-col {
-    @apply flex items-start flex-col mb-[35px];
+    @apply mb-[25px] flex items-start flex-col md:mb-[45px];
   }
 
   .label-col span {
-    @apply inline-flex text-base bg-black z-10 ml-[23px];
+    @apply inline-flex bg-black z-10 ml-[23px] px-2 text-sm md:text-base;
   }
 
   .input-white {
-    @apply transition-all pl-[23px] h-[48px] flex items-center w-full text-base bg-transparent border border-white outline-none -mt-3 focus:border-[#91EE75];
+    @apply outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
+  }
+
+  .docContainer {
+    @apply outline-none  cursor-pointer transition-all flex items-center justify-center w-full h-[156px] border-[2px] border-dashed border-white mt-[25px] hover:border-[#91EE75] focus:border-[#91EE75] lg:w-[108px];
   }
 }
 

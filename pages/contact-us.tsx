@@ -1,25 +1,23 @@
 import Section from "../components/section";
 import Layout from "../components/layout";
-import BudgetForm from "../components/forms/budget-form";
+import ContactForm from "../components/forms/contact-form";
 import React from "react";
 
 export default function ContactUs() {
   return (
-    <Section className="my-[80px]">
-      <div className="w-full flex items-end mb-[45px]">
-        <h2 className="text-[80px] font-highlight font-[600] text-7xl w-[532px] mr-[25px]">
-          Let's work together!
+    <Section className="py-5 min-h-[100vh] lg:py-0">
+      <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:max-w-[804px] lg:mb-[45px]">
+        <h2 className="font-highlight font-[600] mr-[20px] text-2xl	md:text-5xl  lg:text-7xl lg:w-[479px]">
+          Sounds like you?
         </h2>
-        <div className="w-[432px]">
-          <p className="font-highlight text-highlight text-2xl w-[259px]">
-            Connect with our global team
-          </p>
-          <p className="text-2xl mt-[5px]">
-            regarding an upcoming project or transformation need.
+        <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
+          <p className="font-highlight text-highlight lg:w-[235px]">Write us</p>
+          <p className="font-highlight mt-[5px] lg:w-[235px]">
+            to tell you a little more
           </p>
         </div>
       </div>
-      <BudgetForm />
+      <ContactForm />
     </Section>
   );
 }
