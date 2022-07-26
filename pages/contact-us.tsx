@@ -7,7 +7,7 @@ export default function ContactUs() {
   return (
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:max-w-[804px] lg:mb-[45px]">
-        <h2 className="font-highlight font-[600] mr-[20px] text-2xl	md:text-5xl  lg:text-7xl lg:w-[479px]">
+        <h2 className="font-highlight font-[600] mr-[20px] text-2xl md:text-5xl lg:text-7xl lg:w-[479px]">
           Sounds like you?
         </h2>
         <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">

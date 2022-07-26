@@ -5,7 +5,6 @@ export default function ButtonSubmit({
   children: React.ReactNode;
   light?: boolean;
 }) {
-  // TODO: Use next js link
   return (
     <button
       type="submit"
