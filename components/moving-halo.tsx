@@ -66,6 +66,7 @@ export default function MovingHalo({
       }}
       transition={{
         duration: 25,
+        ease: "linear",
         repeat: Infinity,
         repeatDelay: 1,
         times: TIMES(),
