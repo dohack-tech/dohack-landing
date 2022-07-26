@@ -8,13 +8,16 @@ import team1 from "../public/team-1.png";
 import team2 from "../public/team-2.png";
 import team3 from "../public/team-3.png";
 import redHalo from "../public/red-halo.png";
+import team from "../public/team.png";
+// import { Parallax } from "react-scroll-parallax";
+import VideoWindow from "../components/video-window";
 
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
   return (
     <>
       <Section>
-        <h2 className="font-highlight mb-10">
+        <h1 className="font-highlight mb-10">
           <Appear from="left">
             <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
             <p className="text-4xl md:text-7xl">
@@ -27,12 +30,17 @@ export default function AboutUs() {
               {t("great team")}
             </p>
           </Appear>
-        </h2>
+        </h1>
         <p>{t("We believe that full potential can only be")}</p>
-        <p>
+        <p className="mb-12">
           {t("achived when we all work ")}
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
+        {/* <Parallax translateY={["10px", "-10px"]}> */}
+        <VideoWindow className="w-full" preview={team} videoSrc="team.mp4">
+          <h3>Our Culture</h3>
+        </VideoWindow>
+        {/* </Parallax> */}
       </Section>
       <Section
         className="font-highlight relative"
