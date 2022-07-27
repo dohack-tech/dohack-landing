@@ -7,16 +7,24 @@ import Section from "../components/section";
 import team1 from "../public/team-1.png";
 import team2 from "../public/team-2.png";
 import team3 from "../public/team-3.png";
+import teamBg1 from "../public/team-bg-1.png";
+import teamBg2 from "../public/team-bg-2.png";
+import teamBg3 from "../public/team-bg-3.png";
+import teamBg4 from "../public/team-bg-4.png";
+import apolloStatuePose from "../public/apolloStatuePose.png";
+import teamSticker from "../public/team-sticker.png";
 import redHalo from "../public/red-halo.png";
 import team from "../public/team.png";
-// import { Parallax } from "react-scroll-parallax";
 import VideoWindow from "../components/video-window";
+import ArrowLink from "../components/arrow-link";
+import { Parallax } from "react-scroll-parallax";
+import GlitchedImage from "../components/glitched-image";
 
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
   return (
     <>
-      <Section>
+      <Section className="pt-28">
         <h1 className="font-highlight mb-10">
           <Appear from="left">
             <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
@@ -36,62 +44,150 @@ export default function AboutUs() {
           {t("achived when we all work ")}
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
-        {/* <Parallax translateY={["10px", "-10px"]}> */}
         <VideoWindow className="w-full" preview={team} videoSrc="team.mp4">
-          <h3>Our Culture</h3>
+          <div className="flex flex-col items-start justify-center pl-9 pr-16">
+            <h3 className="font-highlight text-xl">{t("Our Culture")}</h3>
+            <p className="w-80 mb-4">
+              {t(
+                "There are no good results without a good environment. We encourage ownership of tasks, proactivity in solutions, passion for what we do, and having fun while doing it."
+              )}
+            </p>
+            <ArrowLink href="">
+              {t("Take a look at\nour open positions")}
+            </ArrowLink>
+          </div>
         </VideoWindow>
-        {/* </Parallax> */}
       </Section>
       <Section
-        className="font-highlight relative"
+        className="py-20 md:py-28"
         after={
-          <div className="absolute top-0 right-0">
-            <Image src={redHalo} alt="" width={590} objectFit="contain" />
+          <div className="absolute -top-3/4 right-0 z-10">
+            <Image src={redHalo} alt="" width={530} objectFit="contain" />
           </div>
         }
       >
+        <div className="relative flex flex-row items-end space-x-4">
+          <div>
+            <Parallax
+              rotate={[-20, -15]}
+              translateX={[-15, -10]}
+              translateY={[50, 100]}
+            >
+              <Image
+                alt={t("We're hiring")}
+                src="/hiring.svg"
+                width={522}
+                height={91}
+              />
+            </Parallax>
+            <Parallax
+              rotate={[30, 25]}
+              translateX={[15, 10]}
+              translateY={[0, 45]}
+            >
+              <Image
+                className="absolute"
+                alt={t("We're hiring")}
+                src="/hiring.svg"
+                width={522}
+                height={91}
+              />
+            </Parallax>
+            <Parallax rotate={[-5, 5]} translateX={[0, 1]} translateY={[-5, 5]}>
+              <Image
+                alt={t("We're hiring")}
+                src="/hiring.svg"
+                width={522}
+                height={91}
+              />
+            </Parallax>
+          </div>
+          <ArrowLink href="">
+            {t("Take a look at\nour open positions")}
+          </ArrowLink>
+        </div>
+      </Section>
+      <Section className="font-highlight relative z-10">
         <div className="flex flex-row">
           <div className="flex flex-col">
-            <div className="p-1 flex flex-1 flex-col justify-between">
-              <p className="text-3xl md:text-[64px] leading-tight">
-                {t("We are")}
-              </p>
-              <p className="text-3xl md:text-[42px]">{t("convinced")}</p>
+            <div className="flex flex-row">
+              <div className="flex flex-col">
+                <div className="p-1 flex flex-1 flex-col justify-between">
+                  <p className="text-3xl md:text-[55px] leading-tight">
+                    {t("We are")}
+                  </p>
+                  <p className="text-3xl md:text-[38px]">{t("convinced")}</p>
+                </div>
+                <div className="p-1 m-auto">
+                  <Image src={team2} alt="" width={270} height={250} />
+                </div>
+              </div>
+              <div className="flex flex-col">
+                <div className="p-1 m-auto">
+                  <Image src={team1} alt="" width={270} height={87} />
+                </div>
+                <div className="p-1 flex flex-1 flex-col items-start justify-around">
+                  <p className="text-6xl md:text-[80px]">{t("that")}</p>
+                  <p className="text-5xl md:text-[64px]">{t("there")}</p>
+                  <p className="text-5xl md:text-[54px]">{t("are no")}</p>
+                </div>
+              </div>
             </div>
-            <div className="p-1 m-auto">
-              <Image src={team2} alt="" width={308} height={260} />
+            <p className="text-highlight text-[45px] md:text-[55px] leading-none">
+              {t("extraordinary")}
+            </p>
+            <div className="flex flex-row">
+              <div className="p-1 flex flex-1 flex-col justify-center">
+                <p className="text-highlight text-[30px] md:text-[55px] leading-none">
+                  {t("results")}
+                </p>
+                <p className="text-[30px] md:text-[51px] leading-none">
+                  {t("without")}
+                </p>
+              </div>
+              <div className="p-1 pr-3 m-auto">
+                <Image src={team3} alt="" width={265} height={126} />
+              </div>
             </div>
+            <p className="text-highlight text-[80px] md:text-[105px] -mt-5 leading-none">
+              {t("passion")}
+            </p>
           </div>
-          <div className="flex flex-col">
-            <div className="p-1 m-auto">
-              <Image src={team1} alt="" width={337} height={97} />
+          <div className="hidden m-auto md:flex md:flex-col md:flex-1 relative space-y-[18px]">
+            <Image src={teamBg1} alt="" width={766} height={197} />
+            <div className="flex flex-row space-x-[18px]">
+              <Image src={teamBg2} alt="" width={285} height={494} />
+              <div className="flex flex-col">
+                <div className="mb-[16px]">
+                  <Image src={teamBg3} alt="" width={462} height={139} />
+                </div>
+                <Image src={teamBg4} alt="" width={462} height={338} />
+              </div>
             </div>
-            <div className="p-1 flex flex-1 flex-col items-start justify-around">
-              <p className="text-6xl md:text-[115px]">{t("that")}</p>
-              <p className="text-5xl md:text-[90px]">{t("there")}</p>
-              <p className="text-5xl md:text-[78px]">{t("are no")}</p>
+            <div className="absolute right-1/2 top-12">
+              <Image src={teamSticker} alt="" width={167} height={167} />
             </div>
           </div>
         </div>
-        <p className="text-highlight text-[45px] md:text-[65px] leading-none">
-          {t("extraordinary")}
-        </p>
-        <div className="flex flex-row">
-          <div className="p-1 flex flex-1 flex-col justify-center">
-            <p className="text-highlight text-[30px] md:text-[80px] leading-none">
-              {t("results")}
-            </p>
-            <p className="text-[30px] md:text-[74px] leading-none">
-              {t("without")}
-            </p>
-          </div>
-          <div className="p-1 m-auto">
-            <Image src={team3} alt="" width={265} height={126} />
-          </div>
+      </Section>
+      <Section className="py-20 md:py-28 md:pt-96">
+        <div className="absolute -z-10 bg-black w-[650px] bottom-10 left-[430px]">
+          <GlitchedImage
+            src={apolloStatuePose}
+            containerClassName="opacity-30"
+            imageAClassName="blend-"
+          />
         </div>
-        <p className="text-highlight text-[80px] md:text-[126px] leading-none">
-          {t("passion")}
-        </p>
+        <h2 className="font-highlight whitespace-pre text-4xl">
+          {t("What's the crew saying\nabout working at")}
+        </h2>
+        <Image
+          src="/dohackLogoWhite.svg"
+          alt="dohack"
+          objectFit="contain"
+          width={413}
+          height={83}
+        />
       </Section>
     </>
   );

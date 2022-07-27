@@ -15,8 +15,8 @@ export default function AcademySection() {
   const { t } = useTranslation("academySection");
 
   return (
-    <Section className="z-10" id="academy">
-      <div className="absolute -z-10 bg-black bottom-0">
+    <Section className="pb-20" id="academy">
+      <div className="absolute -z-10 bg-black -bottom-20">
         <GlitchedImage
           src={apolloStatuePose}
           containerClassName="opacity-90"

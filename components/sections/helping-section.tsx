@@ -37,7 +37,6 @@ export default function HelpingSection() {
   const { t } = useTranslation("helpingSection");
   return (
     <Section
-      className="z-10"
       id="about"
       after={
         <div className="logo-slider py-16">
