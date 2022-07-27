@@ -23,7 +23,7 @@ export default function StartSection() {
             isOpen={isAboutOpen}
             onClose={() => setIsAboutOpen(false)}
           />
-          <h2 className="font-highlight">
+          <h1 className="font-highlight">
             <Appear from="left">
               <p className="text-5xl md:text-7xl">{t("Your Journey")}</p>
               <p className="text-5xl md:text-7xl">{t("to the future")}</p>
@@ -36,7 +36,7 @@ export default function StartSection() {
                 {t("here")}
               </p>
             </Appear>
-          </h2>
+          </h1>
           <Appear from="bottom">
             <p>{t("We design software solutions")}</p>
             <p>
