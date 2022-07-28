@@ -38,8 +38,8 @@ export default function VideoWindow({
         </div>
         <Image src={videoIcon} alt="" />
       </div>
-      <div className="flex flex-row">
-        <div className="w-full h-full p-2 relative">
+      <div className="flex flex-col md:flex-row">
+        <div className="m-auto w-full h-full p-2 relative">
           {videoSrc && (
             <video
               ref={videoRef}

@@ -45,7 +45,7 @@ export default function AboutUs() {
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
         <VideoWindow className="w-full" preview={team} videoSrc="team.mp4">
-          <div className="flex flex-col items-start justify-center pl-9 pr-16">
+          <div className="flex flex-col items-start justify-center p-9 pr-16">
             <h3 className="font-highlight text-xl">{t("Our Culture")}</h3>
             <p className="w-80 mb-4">
               {t(
@@ -59,10 +59,16 @@ export default function AboutUs() {
         </VideoWindow>
       </Section>
       <Section
-        className="py-20 md:py-28"
+        className="py-20 md:py-28 relative z-0"
         after={
-          <div className="absolute -top-3/4 right-0 z-10">
-            <Image src={redHalo} alt="" width={530} objectFit="contain" />
+          <div className="absolute bottom-0 right-0 -top-1/4 -z-10 w-1/2 md:w-auto">
+            <Image
+              src={redHalo}
+              alt=""
+              height={1500}
+              width={530}
+              objectFit="contain"
+            />
           </div>
         }
       >
