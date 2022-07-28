@@ -1,8 +1,7 @@
 import Image from "next/image";
 import { ComponentProps, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import videoIcon from "../public/videoIcon.png";
-import Window from "./window";
+import WindowContainer from "./window-container";
 
 export default function VideoWindow({
   className = "",
@@ -19,8 +18,8 @@ export default function VideoWindow({
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const { t } = useTranslation();
   return (
-    <Window
-      className={`border border-white ${className}`}
+    <WindowContainer
+      className={className}
       onMouseEnter={() => {
         videoRef.current
           ?.play()
@@ -30,32 +29,28 @@ export default function VideoWindow({
       onMouseLeave={() => {
         videoRef.current?.pause();
       }}
-      mainContent={
-        <>
-          {videoSrc && (
-            <video
-              ref={videoRef}
-              className="absolute inset-2 w-[calc(100%-1rem)]"
-              muted
-              loop
-            >
-              <source src={videoSrc} type="video/mp4" />
-              {t("Your browser does not support the video tag.")}
-            </video>
-          )}
-          <Image
-            className={`transition-opacity duration-700 ${
-              videoPlayed ? "opacity-0" : "opacity-1"
-            }`}
-            objectFit="fill"
-            layout="responsive"
-            src={preview}
-            alt=""
-          />
-        </>
-      }
+      after={children}
     >
-      {children}
-    </Window>
+      {videoSrc && (
+        <video
+          ref={videoRef}
+          className="absolute inset-2 w-[calc(100%-1rem)]"
+          muted
+          loop
+        >
+          <source src={videoSrc} type="video/mp4" />
+          {t("Your browser does not support the video tag.")}
+        </video>
+      )}
+      <Image
+        className={`transition-opacity duration-700 ${
+          videoPlayed ? "opacity-0" : "opacity-1"
+        }`}
+        objectFit="fill"
+        layout="responsive"
+        src={preview}
+        alt=""
+      />
+    </WindowContainer>
   );
 }

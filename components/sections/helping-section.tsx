@@ -70,7 +70,7 @@ export default function HelpingSection() {
       <div className="absolute left-1/3 top-5">
         <Image alt="" src={apolloStatueHeadClose} />
         <div className="absolute -right-10 top-20">
-          <Image className="" alt="" src={dohackSticker} />
+          <Image alt="" src={dohackSticker} />
         </div>
       </div>
       <h2 className="font-highlight">

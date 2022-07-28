@@ -11,6 +11,7 @@ import teamBg1 from "../public/team-bg-1.png";
 import teamBg2 from "../public/team-bg-2.png";
 import teamBg3 from "../public/team-bg-3.png";
 import teamBg4 from "../public/team-bg-4.png";
+import dohackSticker from "../public/dohackSticker.png";
 import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
 import redHalo from "../public/red-halo.png";
@@ -19,6 +20,7 @@ import VideoWindow from "../components/video-window";
 import ArrowLink from "../components/arrow-link";
 import { Parallax } from "react-scroll-parallax";
 import GlitchedImage from "../components/glitched-image";
+import CrewComment from "../components/crew-comment";
 
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
@@ -176,7 +178,37 @@ export default function AboutUs() {
           </div>
         </div>
       </Section>
-      <Section className="py-20 md:py-28 md:pt-96">
+      <Section
+        className="py-20 md:py-28 md:pt-96"
+        after={
+          <div className="flex flex-row">
+            <CrewComment
+              photo={dohackSticker}
+              name="Lucas Chiariza"
+              role="Head of Product"
+              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
+            />
+            <CrewComment
+              photo={dohackSticker}
+              name="Lucas Chiariza"
+              role="Head of Product"
+              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
+            />{" "}
+            <CrewComment
+              photo={dohackSticker}
+              name="Lucas Chiariza"
+              role="Head of Product"
+              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
+            />{" "}
+            <CrewComment
+              photo={dohackSticker}
+              name="Lucas Chiariza"
+              role="Head of Product"
+              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
+            />
+          </div>
+        }
+      >
         <div className="absolute -z-10 bg-black w-[650px] bottom-10 left-[430px]">
           <GlitchedImage
             src={apolloStatuePose}
