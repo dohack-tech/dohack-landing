@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ComponentProps, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import videoIcon from "../public/videoIcon.png";
+import Window from "./window";
 
 export default function VideoWindow({
   className = "",
@@ -18,7 +19,7 @@ export default function VideoWindow({
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const { t } = useTranslation();
   return (
-    <div
+    <Window
       className={`border border-white ${className}`}
       onMouseEnter={() => {
         videoRef.current
@@ -29,17 +30,8 @@ export default function VideoWindow({
       onMouseLeave={() => {
         videoRef.current?.pause();
       }}
-    >
-      <div className="flex flex-row p-2 bg-white items-center justify-between">
-        <div className="flex flex-row space-x-1">
-          <div className="h-2 w-2 rounded-full border border-black "></div>
-          <div className="h-2 w-2 rounded-full border border-black "></div>
-          <div className="h-2 w-2 rounded-full border border-black "></div>
-        </div>
-        <Image src={videoIcon} alt="" />
-      </div>
-      <div className="flex flex-col md:flex-row">
-        <div className="m-auto w-full h-full p-2 relative">
+      mainContent={
+        <>
           {videoSrc && (
             <video
               ref={videoRef}
@@ -60,9 +52,10 @@ export default function VideoWindow({
             src={preview}
             alt=""
           />
-        </div>
-        {children}
-      </div>
-    </div>
+        </>
+      }
+    >
+      {children}
+    </Window>
   );
 }
