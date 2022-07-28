@@ -31,9 +31,9 @@ export default function AboutUs() {
         <h1 className="font-highlight mb-10">
           <Appear from="left">
             <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
-            <p className="text-4xl md:text-7xl">
+            <p className="text-4xl md:text-6xl">
               {t("Great work ")}
-              <span className="text-3xl md:text-5xl">{t("is a")}</span>
+              <span className="text-2xl md:text-4xl">{t("there is a")}</span>
             </p>
           </Appear>
           <Appear from="bottom">
