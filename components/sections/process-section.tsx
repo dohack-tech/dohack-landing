@@ -8,20 +8,20 @@ import { Parallax } from "react-scroll-parallax";
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");
   return (
-    <Section className="min-h-screen pt-40 pb-20 md:pt-96 md:pb-80">
-      <div className="relative z-0">
-        <div className="absolute -z-10 bg-black -top-28 md:-top-80">
-          <GlitchedImage src={apolloStatueFull} />
-        </div>
+    <Section className="min-h-screen">
+      <div className="absolute -z-10 bg-black top-20 md:top-30">
+        <GlitchedImage src={apolloStatueFull} />
+      </div>
+      <div className="pt-40 pb-20 md:pt-96 md:pb-80 relative z-0">
         <h2 className="font-highlight">
           <Parallax translateY={[-10, 20]}>
             <p className="text-[2.4rem] md:text-7xl">{t("Product")}</p>
           </Parallax>
           <Parallax translateY={[10, -20]}>
-            <p className="text-highlight text-[2.5rem] md:text-[7rem] leading-none">
+            <p className="text-highlight text-[2.5rem] md:text-[5.2rem] lg:text-[6.5rem] leading-none">
               {t("development")}
             </p>
-            <p className="text-[2.4rem] md:text-[6.2rem] md:-mt-14">
+            <p className="text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14">
               {t("process")}
             </p>
           </Parallax>
