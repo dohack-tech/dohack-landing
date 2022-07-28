@@ -9,6 +9,7 @@ import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
+import Slider from "../slider";
 
 const ITEMS = [
   {
@@ -39,32 +40,18 @@ export default function HelpingSection() {
     <Section
       id="about"
       after={
-        <div className="logo-slider py-16">
-          <div className="logo-slider-container">
-            {ITEMS.map((item) => (
-              <Image
-                key={item.alt}
-                className="logo-slider-img"
-                width={200}
-                objectFit="contain"
-                src={item.src}
-                alt={item.alt}
-              />
-            ))}
-          </div>
-          <div className="logo-slider-container">
-            {ITEMS.map((item) => (
-              <Image
-                key={item.alt}
-                className="logo-slider-img"
-                width={200}
-                objectFit="contain"
-                src={item.src}
-                alt={item.alt}
-              />
-            ))}
-          </div>
-        </div>
+        <Slider>
+          {ITEMS.map((item) => (
+            <Image
+              key={item.alt}
+              className="logo-slider-img"
+              width={200}
+              objectFit="contain"
+              src={item.src}
+              alt={item.alt}
+            />
+          ))}
+        </Slider>
       }
     >
       <div className="absolute left-1/3 top-5">

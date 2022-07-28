@@ -14,7 +14,7 @@ export default function CrewComment({
   role: string;
 }) {
   return (
-    <WindowContainer containerClassName="p-6">
+    <WindowContainer className="mr-5" containerClassName="p-6">
       <p>{message}</p>
       <div className="flex flex-row space-x-4 items-center">
         <div className="mt-6">
