@@ -21,7 +21,7 @@ export default function CrewComment({
           <Image width={90} height={90} className="" alt="" src={photo} />
         </div>
         <div className="flex flex-col justify-center">
-          <p className="font-highlight text-xl break-words w-40">{name}</p>
+          <p className="font-highlight text-xl w-40">{name}</p>
           <p className="text-[#A0A0A0] text-xl">{role}</p>
         </div>
       </div>

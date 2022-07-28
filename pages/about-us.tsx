@@ -22,6 +22,7 @@ import { Parallax } from "react-scroll-parallax";
 import GlitchedImage from "../components/glitched-image";
 import CrewComment from "../components/crew-comment";
 import Slider from "../components/slider";
+import BenefitBox from "../components/benefit-box";
 
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
@@ -227,6 +228,42 @@ export default function AboutUs() {
           width={413}
           height={83}
         />
+      </Section>
+      <Section className="py-20 md:py-28">
+        <h2 className="font-highlight text-8xl pb-10">{t("Why join us?")}</h2>
+        <p>{t("We love to keep our team happy, thats why,")}</p>
+        <p className="mb-12">
+          {t("besides an amazing environment, ")}
+          <span className="font-highlight text-highlight">
+            {t("we also offer:")}
+          </span>
+        </p>
+        <div className="flex flex-col m-auto lg:flex-row space-y-5 md:space-y-0 mb-80">
+          <BenefitBox
+            title={t("Extra\nweek off 🏖️​")}
+            body={t(
+              "Resting is as important as archieving successful outcomes, that’s why we offer an extra week for holidays."
+            )}
+          />
+          <BenefitBox
+            title={t("Monthly\nworkshops ✍️​​")}
+            body={t(
+              "Share what you know! We encarouge monthly talks given by team members to show us what they are passionate about."
+            )}
+          />
+          <BenefitBox
+            title={t("Office\nDay 💻​")}
+            body={t(
+              "Altough we fully support remote work, there is nothing like sharing a cup of coffee or maybe a beer between meetings."
+            )}
+          />
+          <BenefitBox
+            title={t("Learning\ncourses 📚​​")}
+            body={t(
+              "We love learning new stuff, that’s why we offer many courses to keep the team up to date with the latests techinologies."
+            )}
+          />
+        </div>
       </Section>
     </>
   );
