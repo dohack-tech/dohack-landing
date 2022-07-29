@@ -15,6 +15,8 @@ export default function StartSection() {
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const [apolloRef, apolloPos] = usePosition<HTMLDivElement>();
 
+  console.log("APOLLO POS: ", apolloPos);
+
   return (
     <BeamsDiscovery apolloPos={apolloPos} onSolved={() => setIsAboutOpen(true)}>
       <Section className="pt-28">
