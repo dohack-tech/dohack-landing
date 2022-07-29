@@ -1,8 +1,7 @@
 import Image from "next/image";
 import { ComponentProps } from "react";
-import { Parallax } from "react-scroll-parallax";
+import Appear from "./appear";
 
-// Ajustar parallax, probar con una imagen más
 export default function GlitchedImage({
   src,
   containerClassName = "",
@@ -15,7 +14,7 @@ export default function GlitchedImage({
   imageBClassName?: string;
 }) {
   return (
-    <div
+    <Appear
       className={`relative opacity-50 mix-blend-hard-light overflow-hidden ${containerClassName}`}
     >
       <Image
@@ -32,6 +31,6 @@ export default function GlitchedImage({
           src={src}
         />
       </div>
-    </div>
+    </Appear>
   );
 }

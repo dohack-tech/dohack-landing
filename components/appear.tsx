@@ -12,11 +12,17 @@ const translateFrom: Record<Direction, string> = {
 interface Props extends ComponentProps<"div"> {
   from?: Direction;
   children: React.ReactNode;
+  margin?: string;
 }
 
-export default function Appear({ from, children, ...props }: Props) {
+export default function Appear({
+  from,
+  children,
+  margin = "100px",
+  ...props
+}: Props) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "100px" });
+  const isInView = useInView(ref, { once: true, margin });
 
   return (
     <div
