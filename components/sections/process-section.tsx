@@ -21,6 +21,8 @@ export default function ProcessSection() {
             <p className="text-highlight text-[2.5rem] md:text-[5.2rem] lg:text-[6.5rem] leading-none">
               {t("development")}
             </p>
+          </Parallax>
+          <Parallax translateY={[30, -30]}>
             <p className="text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14">
               {t("process")}
             </p>
