@@ -21,9 +21,14 @@ export default function BeamsDiscovery({
     y: number;
   };
 }) {
-  const [mouse, setMouse] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
-  const [trackingMouse, setTrackingMouse] = useState(false);
+  const [mouse, setMouse] = useState<{ x: number; y: number }>({
+    x: 1600,
+    y: 700,
+  });
+  const [trackingMouse, setTrackingMouse] = useState(true);
   const containerRef = useRef<HTMLDivElement | undefined>();
+
+  console.log(mouse.x, mouse.y);
 
   return (
     <div
