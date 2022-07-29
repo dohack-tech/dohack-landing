@@ -1,5 +1,5 @@
 import { useInView } from "framer-motion";
-import { useRef } from "react";
+import { ComponentProps, useRef } from "react";
 
 type Direction = "top" | "right" | "bottom" | "left";
 const translateFrom: Record<Direction, string> = {
@@ -9,15 +9,14 @@ const translateFrom: Record<Direction, string> = {
   left: "translateX(-200px)",
 };
 
-export default function Appear({
-  from,
-  children,
-}: {
+interface Props extends ComponentProps<"div"> {
   from?: Direction;
   children: React.ReactNode;
-}) {
+}
+
+export default function Appear({ from, children, ...props }: Props) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
+  const isInView = useInView(ref, { once: true, margin: "100px" });
 
   return (
     <div
@@ -27,6 +26,7 @@ export default function Appear({
         opacity: isInView ? 1 : 0,
         transition: "all 0.9s cubic-bezier(0.17, 0.55, 0.55, 1) 0.5s",
       }}
+      {...props}
     >
       {children}
     </div>

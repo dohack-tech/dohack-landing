@@ -15,8 +15,6 @@ export default function StartSection() {
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const [apolloRef, apolloPos] = usePosition<HTMLDivElement>();
 
-  console.log("APOLLO POS: ", apolloPos);
-
   return (
     <BeamsDiscovery apolloPos={apolloPos} onSolved={() => setIsAboutOpen(true)}>
       <Section className="pt-28">
@@ -64,9 +62,11 @@ export default function StartSection() {
             </Appear>
           </div>
         </div>
-        <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
-          <Image src={verticalArrow} alt="" priority />
-        </Parallax>
+        <Appear>
+          <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
+            <Image src={verticalArrow} alt="" priority />
+          </Parallax>
+        </Appear>
       </Section>
     </BeamsDiscovery>
   );

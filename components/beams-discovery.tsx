@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import Appear from "./appear";
 import MovingHalo from "./moving-halo";
 
 const eyesPos = [
@@ -28,8 +29,6 @@ export default function BeamsDiscovery({
   const [trackingMouse, setTrackingMouse] = useState(true);
   const containerRef = useRef<HTMLDivElement | undefined>();
 
-  console.log(mouse.x, mouse.y);
-
   return (
     <div
       className="relative"
@@ -44,7 +43,7 @@ export default function BeamsDiscovery({
       onMouseEnter={() => setTrackingMouse(true)}
       onMouseLeave={() => setTrackingMouse(false)}
     >
-      <div className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
+      <Appear className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
         {!!apolloPos && mouse && (
           <svg
             className="hidden md:block w-full h-full"
@@ -71,7 +70,7 @@ export default function BeamsDiscovery({
             />
           </svg>
         )}
-      </div>
+      </Appear>
       <MovingHalo
         className="hidden md:block absolute right-0 bottom-28 z-20"
         onSolved={onSolved}
