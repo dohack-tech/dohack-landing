@@ -59,7 +59,8 @@ export default function ContactForm() {
 
   const onSubmitHandler = (event) => {
     event.preventDefault();
-    alert("Enviando Formulario");
+    // alert("Enviando Formulario");
+    fetch("/api/contact-us", { method: "POST" });
   };
 
   const openFileUploader = (event) => {
