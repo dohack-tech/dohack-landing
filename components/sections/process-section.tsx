@@ -26,13 +26,15 @@ export default function ProcessSection() {
             </p>
           </Parallax>
         </h2>
-        <p>{t("We are an awesome team")}</p>
-        <p>
-          {t("for your ")}
-          <span className="font-highlight text-highlight">
-            {t("business dream")}
-          </span>
-        </p>
+        <Parallax translateY={[30, -100]}>
+          <p>{t("We are an awesome team")}</p>
+          <p>
+            {t("for your ")}
+            <span className="font-highlight text-highlight">
+              {t("business dream")}
+            </span>
+          </p>
+        </Parallax>
         <div className="flex flex-col md:flex-row px-10 md:px-0 space-y-4 md:space-y-0 md:space-x-8 mt-10 md:mt-24">
           <ProcessStep
             number={1}
