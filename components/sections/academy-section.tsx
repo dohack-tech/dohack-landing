@@ -15,13 +15,9 @@ export default function AcademySection() {
   const { t } = useTranslation("academySection");
 
   return (
-    <Section className="z-10" id="academy">
-      <div className="absolute -z-10 bg-black bottom-0">
-        <GlitchedImage
-          src={apolloStatuePose}
-          containerClassName="opacity-90"
-          imageAClassName="blend-"
-        />
+    <Section className="py-20" id="academy">
+      <div className="absolute -z-10 bg-black -bottom-20">
+        <GlitchedImage src={apolloStatuePose} containerClassName="opacity-60" />
       </div>
       <h2 className="font-highlight">
         <p className="text-highlight text-4xl md:text-6xl">{t("do|hack|")}</p>

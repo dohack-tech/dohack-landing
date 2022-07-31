@@ -25,11 +25,13 @@ export default function PortfolioSection() {
           </p>
         </Parallax>
       </h2>
-      <p>{t("The best way to tell what we do")}</p>
-      <p className="mb-24">
-        {t("is through our ")}
-        <span className="font-highlight text-highlight">{t("projects")}</span>
-      </p>
+      <Parallax translateY={[20, -60]}>
+        <p>{t("The best way to tell what we do")}</p>
+        <p className="mb-24">
+          {t("is through our ")}
+          <span className="font-highlight text-highlight">{t("projects")}</span>
+        </p>
+      </Parallax>
       <div className="flex flex-col md:flex-row md:space-x-20">
         <div className="flex flex-col space-y-10">
           <Parallax opacity={[0.2, 3]} translateX={["-80px", "20px"]}>

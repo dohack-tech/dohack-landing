@@ -40,7 +40,7 @@ export default function HelpingSection() {
       className="z-10"
       id="about"
       after={
-        <div className="logo-slider py-16">
+        <div className="logo-slider py-16 md:pb-60">
           <div className="logo-slider-container">
             {ITEMS.map((item) => (
               <Image

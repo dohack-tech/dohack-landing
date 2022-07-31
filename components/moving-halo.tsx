@@ -5,17 +5,21 @@ import halo from "../public/halo.png";
 
 const HALO_STEPS = [
   { time: 0.05, opacity: 1 },
-  { time: 0.1, opacity: 0 },
-  { time: 0.15, opacity: 1 },
-  { time: 0.2, opacity: 0 },
-  { time: 0.25, x: "0%", y: "0%" },
-  { time: 0.4, x: "-20%", y: "-150%" },
-  { time: 0.5, x: "-30%", y: "-300%" },
-  { time: 0.6, x: "-100%", y: "-200%" },
-  { time: 0.65, x: "-150%", y: "-180%" },
-  { time: 0.7, x: "-185%", y: "-150%" },
-  { time: 0.8, x: "-150%", y: "-150%" },
-  { time: 0.9, x: "-130%", y: "-80%" },
+  { time: 0.075, opacity: 0 },
+  { time: 0.1, x: "0%", y: "0%" }, // 1
+  { time: 0.16, x: "-110%", y: "-50%" },
+  { time: 0.22, x: "-160%", y: "-120%" }, // 3 / 10
+  { time: 0.28, x: "-190%", y: "-190%" },
+  { time: 0.34, x: "-165%", y: "-230%" },
+  { time: 0.4, x: "-110%", y: "-250%" },
+  { time: 0.46, x: "-60%", y: "-225%" },
+  { time: 0.52, x: "-30%", y: "-180%" },
+  { time: 0.6, x: "-100%", y: "-150%" },
+  { time: 0.66, x: "-160%", y: "-120%" }, // 3 / 10
+  { time: 0.72, x: "-250%", y: "-110%" },
+  { time: 0.78, x: "-190%", y: "-80%" },
+  { time: 0.84, x: "-100%", y: "-40%" },
+  { time: 0.9, x: "-30%", y: "-20%" },
   { time: 1, x: "0%", y: "0%" },
 ];
 
@@ -61,7 +65,8 @@ export default function MovingHalo({
         controls.start(HALO_ANIMATION(true));
       }}
       transition={{
-        duration: 15,
+        duration: 25,
+        ease: "linear",
         repeat: Infinity,
         repeatDelay: 1,
         times: TIMES(),
