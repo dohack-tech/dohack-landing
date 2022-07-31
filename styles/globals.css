@@ -14,10 +14,6 @@
   .input-white {
     @apply outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
   }
-
-  .docContainer {
-    @apply outline-none  cursor-pointer transition-all flex items-center justify-center w-full h-[156px] border-[2px] border-dashed border-white mt-[25px] hover:border-[#91EE75] focus:border-[#91EE75] lg:w-[108px];
-  }
 }
 
 html,
