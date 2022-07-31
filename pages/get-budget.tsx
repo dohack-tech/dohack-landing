@@ -1,21 +1,23 @@
+import React from "react";
 import Section from "../components/section";
 import Layout from "../components/layout";
 import BudgetForm from "../components/forms/budget-form";
-import React from "react";
+import { useTranslation } from "react-i18next";
 
 export default function ContactUs() {
+  const { t } = useTranslation("get-budget");
   return (
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:mb-[45px]">
         <h2 className="font-highlight font-[600] text-2xl	md:text-5xl  lg:text-[80px] lg:w-[532px] lg:mr-[25px]">
-          Let&apos;s work together!
+          {t("Let's work together!")}
         </h2>
         <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
           <p className="font-highlight text-highlight lg:w-[259px]">
-            Connect with our global team
+            {t("Connect with our global team")}
           </p>
           <p className="mt-[5px]">
-            regarding an upcoming project or transformation need.
+            {t("regarding an upcoming project or transformation need.")}
           </p>
         </div>
       </div>

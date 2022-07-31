@@ -2,8 +2,10 @@ import React, { useState } from "react";
 import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
 import NumberFormat from "react-number-format";
+import { useTranslation } from "react-i18next";
 
 export default function BudgetForm() {
+  const { t } = useTranslation("budget-form");
   const [BudgetFormState, setBudgetFormState] = useState({
     name: {
       value: "",
@@ -58,37 +60,6 @@ export default function BudgetForm() {
     alert("Enviando Formulario");
   };
 
-  const openFileUploader = (event) => {
-    event?.preventDefault();
-    let inputFile = document.querySelector(
-      "#inputDocumentFile"
-    ) as HTMLElement | null;
-    console.log(inputFile);
-    inputFile?.click();
-  };
-
-  const toggleBorders = () => {
-    let docContainer = document.querySelector(".docContainer");
-    docContainer.classList.toggle("border-[#91EE75]");
-  };
-
-  const onDropHandler = (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    setBudgetFormState((prevState) => {
-      return {
-        ...prevState,
-        file: {
-          ...prevState.file,
-          value: event.dataTransfer.files[0],
-        },
-      };
-    });
-    let docContainer = document.querySelector(".docContainer");
-    docContainer.classList.remove("border-[#91EE75]");
-    return false;
-  };
-
   return (
     <form
       className="w-full flex flex-wrap justify-between items-start"
@@ -96,7 +67,7 @@ export default function BudgetForm() {
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label className="w-full label-col lg:w-[45%]" htmlFor="name">
-          <span>My name is</span>
+          <span>{t("My name is")}</span>
           <input
             id="name"
             autoComplete="off"
@@ -104,13 +75,13 @@ export default function BudgetForm() {
             onChange={onChangeHandler}
             value={BudgetFormState.name.value}
             className="input-white"
-            placeholder="Lionel Messi"
+            placeholder={t("Lionel Messi")}
             name="name"
             type="text"
           />
         </label>
         <label className="w-full label-col lg:w-[45%]" htmlFor="email">
-          <span>Email</span>
+          <span>{t("Email")}</span>
           <input
             id="email"
             autoComplete="off"
@@ -118,13 +89,13 @@ export default function BudgetForm() {
             onChange={onChangeHandler}
             value={BudgetFormState.email.value}
             className="input-white"
-            placeholder="ejemplo@mail.com"
+            placeholder={t("ejemplo@mail.com")}
             name="email"
             type="text"
           />
         </label>
         <label className="w-full label-col lg:w-[45%]" htmlFor="company">
-          <span>My company name is</span>
+          <span>{t("My company name is")}</span>
           <input
             id="company"
             autoComplete="off"
@@ -132,13 +103,13 @@ export default function BudgetForm() {
             onChange={onChangeHandler}
             value={BudgetFormState.company.value}
             className="input-white"
-            placeholder="Lionel Enterprise, Inc"
+            placeholder={t("Lionel Enterprise, Inc")}
             name="company"
             type="text"
           />
         </label>
         <label className="w-full label-col lg:w-[45%]" htmlFor="budget">
-          <span>My budget is around</span>
+          <span>{t("My budget is around")}</span>
           <NumberFormat
             name="budget"
             autoComplete="off"
@@ -149,11 +120,11 @@ export default function BudgetForm() {
             id="budget"
             thousandSeparator=","
             prefix="$ "
-            placeholder="$ 1,00"
+            placeholder={t("$ 1,00")}
           />
         </label>
         <label className="label-col w-full" htmlFor="description">
-          <span>Tell us about your project or idea</span>
+          <span>{t("Tell us about your project or idea")}</span>
           <input
             id="description"
             autoComplete="off"
@@ -161,14 +132,14 @@ export default function BudgetForm() {
             onChange={onChangeHandler}
             value={BudgetFormState.description.value}
             className="input-white"
-            placeholder="Write here what's on your mind"
+            placeholder={t("Write here what's on your mind")}
             name="description"
             type="text"
           />
         </label>
       </div>
       <FileInput fileName={BudgetFormState.file.value.name} />
-      <ButtonSubmit light>Send 🚀</ButtonSubmit>
+      <ButtonSubmit light>{t("Send 🚀")}</ButtonSubmit>
     </form>
   );
 }

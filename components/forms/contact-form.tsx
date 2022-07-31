@@ -1,8 +1,10 @@
 import React, { useState } from "react";
 import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
+import { useTranslation } from "react-i18next";
 
 export default function ContactForm() {
+  const { t } = useTranslation("contact-form");
   const [ContactFormState, setContactFormState] = useState({
     name: {
       value: "",
@@ -54,7 +56,7 @@ export default function ContactForm() {
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label className="label-col w-full" htmlFor="name">
-          <span>My name is</span>
+          <span>{t("My name is")}</span>
           <input
             id="name"
             autoComplete="off"
@@ -62,13 +64,13 @@ export default function ContactForm() {
             onChange={onChangeHandler}
             value={ContactFormState.name.value}
             className="input-white"
-            placeholder="Lionel Messi"
+            placeholder={t("Lionel Messi")}
             name="name"
             type="text"
           />
         </label>
         <label className="label-col w-full" htmlFor="email">
-          <span>Email</span>
+          <span>{t("Email")}</span>
           <input
             id="email"
             autoComplete="off"
@@ -76,13 +78,13 @@ export default function ContactForm() {
             onChange={onChangeHandler}
             value={ContactFormState.email.value}
             className="input-white"
-            placeholder="example@mail.com"
+            placeholder={t("example@mail.com")}
             name="email"
             type="text"
           />
         </label>
         <label className="label-col w-full" htmlFor="description">
-          <span>Tell us about what you want to know</span>
+          <span>{t("Tell us about what you want to know")}</span>
           <input
             id="description"
             autoComplete="off"
@@ -90,14 +92,14 @@ export default function ContactForm() {
             onChange={onChangeHandler}
             value={ContactFormState.description.value}
             className="input-white"
-            placeholder="Write here what’s on your mind"
+            placeholder={t("Write here what's on your mind")}
             name="description"
             type="text"
           />
         </label>
       </div>
       <FileInput fileName={ContactFormState.file.value.name} />
-      <ButtonSubmit light>Send 🚀</ButtonSubmit>
+      <ButtonSubmit light>{t("Send 🚀")}</ButtonSubmit>
     </form>
   );
 }
