@@ -8,7 +8,7 @@ import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
+import { useParallax } from "react-scroll-parallax";
 
 const ITEMS = [
   {
@@ -35,6 +35,13 @@ const ITEMS = [
 
 export default function HelpingSection() {
   const { t } = useTranslation("helpingSection");
+  const parallaxFirst = useParallax({
+    translateY: [-8, 25],
+  });
+  const parallaxSecond = useParallax({
+    translateY: [8, -10],
+  });
+
   return (
     <Section
       className="z-10"
@@ -75,15 +82,17 @@ export default function HelpingSection() {
         </div>
       </div>
       <h2 className="font-highlight">
-        <Parallax translateY={[-8, 25]}>
-          <p className="text-5xl md:text-7xl">{t("We enjoy")}</p>
-        </Parallax>
-        <Parallax translateY={[8, -10]}>
-          <p className="text-highlight text-6xl md:text-8xl">{t("Helping")}</p>
-          <p className="text-5xl md:text-6xl max-w-sm">
+        <span ref={parallaxFirst.ref} className="block text-5xl md:text-7xl">
+          {t("We enjoy")}
+        </span>
+        <span ref={parallaxSecond.ref} className="block">
+          <span className="block text-highlight text-6xl md:text-8xl">
+            {t("Helping")}
+          </span>
+          <span className="block text-5xl md:text-6xl max-w-sm">
             {t("startups and industry leaders")}
-          </p>
-        </Parallax>
+          </span>
+        </span>
       </h2>
       <p>{t("to build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
