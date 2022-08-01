@@ -5,7 +5,7 @@ import formidable from "formidable";
 import FormData from "form-data";
 import applyRateLimit from "../../config/applyRateLimit";
 
-const API_KEY = process.env.API_KEY;
+const MAILGUN_API_KEY = process.env.MAILGUN_API_KEY;
 const MAILGUN_DOMAIN_NAME = process.env.MAILGUN_DOMAIN_NAME;
 const DOHACK_EMAIL = process.env.DOHACK_EMAIL;
 
@@ -35,7 +35,8 @@ export default async function handler(
               headers: {
                 ...formHeaders,
                 ["Authentication"]:
-                  "Basic " + Buffer.from(`api:${API_KEY}`).toString("base64"),
+                  "Basic " +
+                  Buffer.from(`api:${MAILGUN_API_KEY}`).toString("base64"),
               },
             }
           )
