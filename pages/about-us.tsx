@@ -57,7 +57,7 @@ export default function AboutUs() {
                 "There are no good results without a good environment. We encourage ownership of tasks, proactivity in solutions, passion for what we do, and having fun while doing it."
               )}
             </p>
-            <ArrowLink href="">
+            <ArrowLink scrollTo="open-positions">
               {t("Take a look at\nour open positions")}
             </ArrowLink>
           </div>
@@ -121,7 +121,7 @@ export default function AboutUs() {
               />
             </Parallax>
           </div>
-          <ArrowLink href="">
+          <ArrowLink scrollTo="open-positions">
             {t("Take a look at\nour open positions")}
           </ArrowLink>
         </div>
@@ -273,6 +273,11 @@ export default function AboutUs() {
             )}
           />
         </div>
+      </Section>
+      <Section id="open-positions">
+        <h2 className="font-highlight uppercase whitespace-pre text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle">
+          {t("Take a look at\nour open positions")}
+        </h2>
       </Section>
     </>
   );

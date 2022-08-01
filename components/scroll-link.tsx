@@ -11,7 +11,6 @@ export default function ScrollLink({
   href: string;
   light?: boolean;
 }) {
-  // TODO: Use next js link
   return (
     <li
       className={`group p-1 relative flex items-center cursor-pointer ${
