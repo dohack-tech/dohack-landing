@@ -4,99 +4,22 @@ import Image from "next/image";
 import documentIcon from "../../public/icons/document.svg";
 
 export default function ContactForm() {
-  const [ContactFormState, setContactFormState] = useState({
-    name: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    email: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    description: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    file: {
-      value: {
-        name: "",
-      },
-      hasError: false,
-      errorMessage: "",
-    },
-  });
-
-  const onChangeHandler = (event) => {
-    event.preventDefault();
-    let { value, name } = event.target;
-    setContactFormState((prevState) => {
-      return {
-        ...prevState,
-        [name]: {
-          ...prevState[name],
-          value,
-        },
-      };
-    });
-  };
-
-  const onChangeFileInputHandler = (event) => {
-    event.preventDefault();
-    let { files, name } = event.target;
-    setContactFormState((prevState) => {
-      return {
-        ...prevState,
-        [name]: {
-          ...prevState[name],
-          value: files[0],
-        },
-      };
-    });
-  };
-
-  const onSubmitHandler = (event) => {
-    event.preventDefault();
-    // alert("Enviando Formulario");
-    fetch("/api/contact-us", { method: "POST" });
-  };
-
-  const openFileUploader = (event) => {
-    event?.preventDefault();
-    let inputFile = document.querySelector(
-      "#inputDocumentFile"
-    ) as HTMLElement | null;
-    inputFile?.click();
-  };
-
+  // const onSubmitHandler = (event) => {
+  //   event.preventDefault();
+  //   // alert("Enviando Formulario");
+  //   fetch("/api/contact-us", { method: "POST" });
+  // };
   const toggleBorders = () => {
     let docContainer = document.querySelector(".docContainer");
     docContainer.classList.toggle("border-[#91EE75]");
   };
 
-  const onDropHandler = (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    setContactFormState((prevState) => {
-      return {
-        ...prevState,
-        file: {
-          ...prevState.file,
-          value: event.dataTransfer.files[0],
-        },
-      };
-    });
-    let docContainer = document.querySelector(".docContainer");
-    docContainer.classList.remove("border-[#91EE75]");
-    return false;
-  };
-
   return (
     <form
       className="w-full max-w-[924px] flex flex-wrap justify-between items-start"
-      onSubmit={onSubmitHandler}
+      action="/api/contact-us"
+      method="post"
+      encType="multipart/form-data"
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label className="label-col w-full" htmlFor="name">
@@ -105,8 +28,6 @@ export default function ContactForm() {
             id="name"
             autoComplete="off"
             autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.name.value}
             className="input-white"
             placeholder="Lionel Messi"
             name="name"
@@ -119,8 +40,6 @@ export default function ContactForm() {
             id="email"
             autoComplete="off"
             autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.email.value}
             className="input-white"
             placeholder="ejemplo@mail.com"
             name="email"
@@ -133,8 +52,6 @@ export default function ContactForm() {
             id="description"
             autoComplete="off"
             autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.description.value}
             className="input-white"
             placeholder="Write here what’s on your mind"
             name="description"
@@ -150,33 +67,8 @@ export default function ContactForm() {
         <p className="text-base font-regular">
           PDF, DOC, DOCX, JPG and PNG files
         </p>
-        <button
-          className="docContainer"
-          type="button"
-          onClick={openFileUploader}
-          onDragOver={(event) => event.preventDefault()}
-          onDragEnter={toggleBorders}
-          onDragLeave={toggleBorders}
-          onDrop={onDropHandler}
-        >
-          <Image
-            className="pointer-events-none select-none"
-            width={61}
-            height={61}
-            src={documentIcon}
-            alt="icon document input"
-          />
-        </button>
-        <input
-          id="inputDocumentFile"
-          onChange={onChangeFileInputHandler}
-          name="file"
-          className="hidden"
-          type="file"
-        />
-        <p className="mt-2 text-highlight">
-          {ContactFormState.file.value.name}
-        </p>
+        <input name="file" type="file" />
+        <p className="mt-2 text-highlight"></p>
       </div>
       <ButtonSubmit light>Send 🚀</ButtonSubmit>
     </form>

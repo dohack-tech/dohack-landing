@@ -1,23 +1,13 @@
 import type { NextApiRequest, NextApiResponse } from "next";
+import axios from "axios";
+import fs from "fs";
+import formidable from "formidable";
+import FormData from "form-data";
 import applyRateLimit from "../../config/applyRateLimit";
 
 const API_KEY = process.env.API_KEY;
-const YOUR_DOMAIN_NAME = process.env.YOUR_DOMAIN_NAME;
+const MAILGUN_DOMAIN_NAME = process.env.MAILGUN_DOMAIN_NAME;
 const DOHACK_EMAIL = process.env.DOHACK_EMAIL;
-
-interface ContactFormData {
-  name: string;
-  from: "contact-us" | "budget";
-  email: string;
-  description: string;
-  files: any;
-}
-
-const SUBJECT = (from: "contact-us" | "budget") =>
-  ({
-    "contact-us": "Contact Us",
-    budget: "Budget",
-  }[from] || "Unkown Form");
 
 export default async function handler(
   req: NextApiRequest,
@@ -27,32 +17,75 @@ export default async function handler(
     await applyRateLimit(req, res);
 
     if (req.method === "POST") {
-      // if (!req.body) {
-      //   res.status(422).send({});
-      //   return;
-      // }
+      const form = formidable({});
 
-      const formData = req.body as ContactFormData;
-      fetch(`https://api.mailgun.net/v3/${YOUR_DOMAIN_NAME}/messages`, {
-        method: "POST",
-        headers: {
-          ["Authentication"]:
-            "Basic " + Buffer.from(`api:${API_KEY}`).toString("base64"),
-          "Content-Type": "application/x-www-form-urlencoded",
-        },
-        body: `from=${encodeURIComponent(formData.name)} <${encodeURIComponent(
-          formData.email
-        )}>&to=${DOHACK_EMAIL}&subject=${SUBJECT(
-          "contact-us"
-        )}&text=${encodeURIComponent(formData.description)}`,
-      })
-        .then((response) => response.text())
-        .then((data) => console.log(data));
-      res.status(201).send({});
+      return form.parse(req, (err, fields, files) => {
+        if (err) {
+          res.status(err.httpCode || 400).send({ error: String(err) });
+          return;
+        }
+
+        var { formData, formHeaders } = createFormData(fields, files);
+
+        return axios
+          .post(
+            `https://api.mailgun.net/v3/${MAILGUN_DOMAIN_NAME}/messages`,
+            formData,
+            {
+              headers: {
+                ...formHeaders,
+                ["Authentication"]:
+                  "Basic " + Buffer.from(`api:${API_KEY}`).toString("base64"),
+              },
+            }
+          )
+          .then(() => {
+            res.status(201).send({});
+          })
+          .catch((error) => {
+            res.status(400).send({});
+          });
+      });
     } else {
-      res.status(404).send("");
+      res.status(404).send({});
     }
   } catch {
     return res.status(429).send("Too Many Requests");
   }
 }
+
+const SUBJECT = (formType: string) =>
+  ({
+    "contact-us": "Contact Us",
+    budget: "Budget",
+  }[formType] || "Unkown Form");
+
+function createFormData(fields: formidable.Fields, files: formidable.Files) {
+  var formData = new FormData();
+  formData.append(
+    "from",
+    `${fields.name as string} <mailgun@${MAILGUN_DOMAIN_NAME}>`
+  );
+  formData.append("to", DOHACK_EMAIL);
+  formData.append("subject", SUBJECT(fields.formType as string));
+  formData.append(
+    "text",
+    `Name: ${fields.name as string}
+Email: ${fields.email as string}
+Message: ${fields.description as string}`
+  );
+  if (files && !(files.file as unknown as File[])?.length) {
+    formData.append(
+      "attachment",
+      fs.createReadStream((files.file as any).filepath)
+    );
+  }
+  const formHeaders = formData.getHeaders();
+  return { formData, formHeaders };
+}
+
+export const config = {
+  api: {
+    bodyParser: false,
+  },
+};
