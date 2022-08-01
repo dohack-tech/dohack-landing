@@ -1,20 +1,24 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import applyRateLimit from "../../config/applyRateLimit";
 
-/*
-  MAILGUN EXAMPLE
+const API_KEY = process.env.API_KEY;
+const YOUR_DOMAIN_NAME = process.env.YOUR_DOMAIN_NAME;
+const DOHACK_EMAIL = process.env.DOHACK_EMAIL;
 
-    curl -s --user 'api:YOUR_API_KEY' \
-    https://api.mailgun.net/v3/YOUR_DOMAIN_NAME/messages \
-    -F from='Excited User <mailgun@YOUR_DOMAIN_NAME>' \
-    -F to=YOU@YOUR_DOMAIN_NAME \
-    -F to=bar@example.com \
-    -F subject='Hello' \
-    -F text='Testing some Mailgun awesomeness!'
-*/
+interface ContactFormData {
+  name: string;
+  from: "contact-us" | "budget";
+  email: string;
+  description: string;
+  files: any;
+}
 
-const API_KEY = "API_KEY";
-const YOUR_DOMAIN_NAME = "YOUR_DOMAIN_NAME";
+const SUBJECT = (from: "contact-us" | "budget") =>
+  ({
+    "contact-us": "Contact Us",
+    budget: "Budget",
+  }[from] || "Unkown Form");
+
 export default async function handler(
   req: NextApiRequest,
   res: NextApiResponse
@@ -23,17 +27,27 @@ export default async function handler(
     await applyRateLimit(req, res);
 
     if (req.method === "POST") {
-      // fetch(`https://api.mailgun.net/v3/${YOUR_DOMAIN_NAME}/messages`, {
-      //   method: "POST",
-      //   headers: {
-      //     ["Authentication"]:
-      //       "Basic " + Buffer.from(`api:${API_KEY}`).toString("base64"),
-      //     "Content-Type": "application/x-www-form-urlencoded",
-      //   },
-      //   body: `from=Excited User <mailgun@${YOUR_DOMAIN_NAME}>&to=pablo.pyp@gmail.com&subject=Hello&text=Testing some Mailgun awesomeness!`,
-      // })
-      //   .then((response) => response.text())
-      //   .then((data) => console.log(data));
+      // if (!req.body) {
+      //   res.status(422).send({});
+      //   return;
+      // }
+
+      const formData = req.body as ContactFormData;
+      fetch(`https://api.mailgun.net/v3/${YOUR_DOMAIN_NAME}/messages`, {
+        method: "POST",
+        headers: {
+          ["Authentication"]:
+            "Basic " + Buffer.from(`api:${API_KEY}`).toString("base64"),
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: `from=${encodeURIComponent(formData.name)} <${encodeURIComponent(
+          formData.email
+        )}>&to=${DOHACK_EMAIL}&subject=${SUBJECT(
+          "contact-us"
+        )}&text=${encodeURIComponent(formData.description)}`,
+      })
+        .then((response) => response.text())
+        .then((data) => console.log(data));
       res.status(201).send({});
     } else {
       res.status(404).send("");

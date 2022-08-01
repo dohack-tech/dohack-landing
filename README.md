@@ -13,6 +13,10 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Environment Variables
+
+To run the project locally you'll need a `.env.local` file, you can use the `.env.local.example` as a guide.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
