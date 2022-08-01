@@ -1,5 +1,6 @@
 import Image from "next/image";
 import React from "react";
+import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import Appear from "../components/appear";
 import Layout from "../components/layout";
@@ -66,13 +67,21 @@ export default function AboutUs() {
         className="py-20 md:py-28 relative z-0"
         after={
           <div className="absolute bottom-0 right-0 -top-1/4 -z-10 w-1/2 md:w-auto">
-            <Image
-              src={redHalo}
-              alt=""
-              height={1500}
-              width={530}
-              objectFit="contain"
-            />
+            <motion.div
+              animate={{ opacity: [0.7, 1, 0.7] }}
+              transition={{
+                duration: 5,
+                repeat: Infinity,
+              }}
+            >
+              <Image
+                src={redHalo}
+                alt=""
+                height={1500}
+                width={530}
+                objectFit="contain"
+              />
+            </motion.div>
           </div>
         }
       >
