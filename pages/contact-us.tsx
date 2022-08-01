@@ -30,5 +30,5 @@ export default function ContactUs() {
 }
 
 ContactUs.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout>{page}</Layout>;
+  return <Layout simpleNavigation>{page}</Layout>;
 };
