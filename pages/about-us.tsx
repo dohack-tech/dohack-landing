@@ -24,6 +24,7 @@ import GlitchedImage from "../components/glitched-image";
 import CrewComment from "../components/crew-comment";
 import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
+import JobPositionItem from "../components/job-position-item";
 
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
@@ -275,8 +276,21 @@ export default function AboutUs() {
         </div>
       </Section>
       <Section id="open-positions">
-        <h2 className="font-highlight uppercase whitespace-pre text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle">
+        <h2 className="font-highlight uppercase whitespace-pre text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
           {t("Take a look at\nour open positions")}
+        </h2>
+        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
+          <JobPositionItem title="Solidty development" area="Engineering" />
+          <JobPositionItem title="Frontend developer" area="Engineering" />
+          <JobPositionItem title="UX Design SR" area="Design" />
+          <JobPositionItem title="Solidty development" area="Engineering" />
+        </div>
+      </Section>
+      <Section>
+        <h2 className="font-highlight pb-28">
+          <p className="text-[27px]">{t("There is no time to lose,")}</p>
+          <p className="text-[40px] -mt-4">{t("we are waiting")}</p>
+          <p className="text-[58px] inline">{t("for you")}</p>
         </h2>
       </Section>
     </>
