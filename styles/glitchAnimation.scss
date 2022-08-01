@@ -28,7 +28,7 @@ $keyFrame5: 60%;
 
 .animate-flicker-a {
   opacity: 1;
-  animation: flickerAnimationA 8s infinite;
+  animation: flickerAnimationA 6s infinite;
 }
 
 @keyframes flickerAnimationB {
@@ -52,5 +52,5 @@ $keyFrame5: 60%;
 }
 .animate-flicker-b {
   opacity: 1;
-  animation: flickerAnimationB 8s infinite;
+  animation: flickerAnimationB 6s infinite;
 }

@@ -21,18 +21,22 @@ export default function ProcessSection() {
             <p className="text-highlight text-[2.5rem] md:text-[7rem] leading-none">
               {t("development")}
             </p>
-            <p className="text-[2.4rem] md:text-[6.2rem] md:-mt-14">
+          </Parallax>
+          <Parallax translateY={[30, -30]}>
+            <p className="text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14">
               {t("process")}
             </p>
           </Parallax>
         </h2>
-        <p>{t("We are an awesome team")}</p>
-        <p>
-          {t("for your ")}
-          <span className="font-highlight text-highlight">
-            {t("business dream")}
-          </span>
-        </p>
+        <Parallax translateY={[30, -100]}>
+          <p>{t("We are an awesome team")}</p>
+          <p>
+            {t("for your ")}
+            <span className="font-highlight text-highlight">
+              {t("business dream")}
+            </span>
+          </p>
+        </Parallax>
         <div className="flex flex-col md:flex-row px-10 md:px-0 space-y-4 md:space-y-0 md:space-x-8 mt-10 md:mt-24">
           <ProcessStep
             number={1}

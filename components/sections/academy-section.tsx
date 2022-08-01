@@ -17,11 +17,7 @@ export default function AcademySection() {
   return (
     <Section className="pb-20" id="academy">
       <div className="absolute -z-10 bg-black -bottom-20">
-        <GlitchedImage
-          src={apolloStatuePose}
-          containerClassName="opacity-90"
-          imageAClassName="blend-"
-        />
+        <GlitchedImage src={apolloStatuePose} containerClassName="opacity-60" />
       </div>
       <h2 className="font-highlight">
         <p className="text-highlight text-4xl md:text-6xl">{t("do|hack|")}</p>

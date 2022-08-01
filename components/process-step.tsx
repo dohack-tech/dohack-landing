@@ -18,7 +18,7 @@ export default function ProcessStep({
   description: string;
 }) {
   return (
-    <div className="flex flex-1 flex-col md:min-h-[300px] justify-end bg-purple-dohack p-7">
+    <div className="flex flex-1 flex-col md:min-h-[300px] justify-end bg-purple-dohack p-7 transition-transform hover:scale-110">
       <svg
         className="mb-5"
         width="39"
