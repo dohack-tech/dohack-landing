@@ -1,8 +1,8 @@
-$keyFrame1: 40%;
-$keyFrame2: 45%;
-$keyFrame3: 50%;
-$keyFrame4: 53%;
-$keyFrame5: 60%;
+$keyFrame1: 10%;
+$keyFrame2: 15%;
+$keyFrame3: 20%;
+$keyFrame4: 23%;
+$keyFrame5: 30%;
 
 // TODO: Empezar animación on appear (ver si puede ser menos blanco cuando vuelve)
 
@@ -28,7 +28,7 @@ $keyFrame5: 60%;
 
 .animate-flicker-a {
   opacity: 1;
-  animation: flickerAnimationA 8s infinite;
+  animation: flickerAnimationA 6s infinite;
 }
 
 @keyframes flickerAnimationB {
@@ -52,5 +52,5 @@ $keyFrame5: 60%;
 }
 .animate-flicker-b {
   opacity: 1;
-  animation: flickerAnimationB 8s infinite;
+  animation: flickerAnimationB 6s infinite;
 }
