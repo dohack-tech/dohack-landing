@@ -3,142 +3,114 @@ import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
 import NumberFormat from "react-number-format";
 import { useTranslation } from "react-i18next";
+import { useForm } from "react-hook-form";
 
 export default function BudgetForm() {
   const { t } = useTranslation("budget-form");
-  const [BudgetFormState, setBudgetFormState] = useState({
-    name: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    email: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    company: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    budget: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    description: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    file: {
-      value: {
-        name: "",
-      },
-      hasError: false,
-      errorMessage: "",
-    },
-  });
-
-  const onChangeHandler = (event) => {
-    event.preventDefault();
-    let { value, name } = event.target;
-    setBudgetFormState((prevState) => {
-      return {
-        ...prevState,
-        [name]: {
-          ...prevState[name],
-          value,
-        },
-      };
-    });
-  };
-
-  const onSubmitHandler = (event) => {
-    event.preventDefault();
-    alert("Enviando Formulario");
-  };
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm();
+  const onSubmit = (data) => console.log(data);
 
   return (
     <form
       className="w-full flex flex-wrap justify-between items-start"
-      onSubmit={onSubmitHandler}
+      onSubmit={handleSubmit(onSubmit)}
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
-        <label className="w-full label-col lg:w-[45%]" htmlFor="name">
+        <label
+          className={`w-full label-col lg:w-[45%] ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="name"
+        >
           <span>{t("My name is")}</span>
           <input
             id="name"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={BudgetFormState.name.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("Lionel Messi")}
-            name="name"
             type="text"
+            {...register("name", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">{t(errors.name?.message)}</p>
         </label>
-        <label className="w-full label-col lg:w-[45%]" htmlFor="email">
+        <label
+          className={`w-full label-col lg:w-[45%] ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="email"
+        >
           <span>{t("Email")}</span>
           <input
             id="email"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={BudgetFormState.email.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("ejemplo@mail.com")}
-            name="email"
             type="text"
+            {...register("email", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.email?.message)}
+          </p>
         </label>
-        <label className="w-full label-col lg:w-[45%]" htmlFor="company">
+        <label
+          className={`w-full label-col lg:w-[45%] ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="company"
+        >
           <span>{t("My company name is")}</span>
           <input
             id="company"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={BudgetFormState.company.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("Lionel Enterprise, Inc")}
-            name="company"
             type="text"
+            {...register("company", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.company?.message)}
+          </p>
         </label>
         <label className="w-full label-col lg:w-[45%]" htmlFor="budget">
           <span>{t("My budget is around")}</span>
           <NumberFormat
-            name="budget"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={BudgetFormState.budget.value}
-            className="input-white"
             id="budget"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             thousandSeparator=","
             prefix="$ "
             placeholder={t("$ 1,00")}
+            {...register("budget", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.budget?.message)}
+          </p>
         </label>
         <label className="label-col w-full" htmlFor="description">
           <span>{t("Tell us about your project or idea")}</span>
           <input
             id="description"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={BudgetFormState.description.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("Write here what's on your mind")}
-            name="description"
             type="text"
+            {...register("description", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.description?.message)}
+          </p>
         </label>
       </div>
-      <FileInput fileName={BudgetFormState.file.value.name} />
+      <FileInput />
       <ButtonSubmit light>{t("Send 🚀")}</ButtonSubmit>
     </form>
   );

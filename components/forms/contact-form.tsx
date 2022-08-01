@@ -1,104 +1,83 @@
-import React, { useState } from "react";
+import React from "react";
 import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
 import { useTranslation } from "react-i18next";
+import { useFormContext } from "react-hook-form";
 
 export default function ContactForm() {
   const { t } = useTranslation("contact-form");
-  const [ContactFormState, setContactFormState] = useState({
-    name: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    email: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    description: {
-      value: "",
-      hasError: false,
-      errorMessage: "",
-    },
-    file: {
-      value: {
-        name: "",
-      },
-      hasError: false,
-      errorMessage: "",
-    },
-  });
-
-  const onChangeHandler = (event) => {
-    event.preventDefault();
-    let { value, name } = event.target;
-    setContactFormState((prevState) => {
-      return {
-        ...prevState,
-        [name]: {
-          ...prevState[name],
-          value,
-        },
-      };
-    });
-  };
-
-  const onSubmitHandler = (event) => {
-    event.preventDefault();
-    alert("Enviando Formulario");
-  };
-
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useFormContext();
+  const onSubmit = (data) => console.log(data);
   return (
     <form
       className="w-full max-w-[924px] flex flex-wrap justify-between items-start"
-      onSubmit={onSubmitHandler}
+      onSubmit={handleSubmit(onSubmit)}
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
-        <label className="label-col w-full" htmlFor="name">
+        <label
+          className={`w-full label-col ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="name"
+        >
           <span>{t("My name is")}</span>
           <input
             id="name"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.name.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("Lionel Messi")}
-            name="name"
             type="text"
+            {...register("name", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">{t(errors.name?.message)}</p>
         </label>
-        <label className="label-col w-full" htmlFor="email">
+        <label
+          className={`w-full label-col ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="email"
+        >
           <span>{t("Email")}</span>
           <input
             id="email"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.email.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("example@mail.com")}
-            name="email"
             type="text"
+            {...register("email", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.email?.message)}
+          </p>
         </label>
-        <label className="label-col w-full" htmlFor="description">
+        <label
+          className={`w-full label-col ${
+            errors.name?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="description"
+        >
           <span>{t("Tell us about what you want to know")}</span>
           <input
             id="description"
-            autoComplete="off"
-            autoCorrect="off"
-            onChange={onChangeHandler}
-            value={ContactFormState.description.value}
-            className="input-white"
+            className={`input-white ${
+              errors.name?.message ? "!border-red-500" : ""
+            }`}
             placeholder={t("Write here what's on your mind")}
-            name="description"
             type="text"
+            {...register("description", { required: "This field is required" })}
           />
+          <p className="mt-1 text-sm text-red-500">
+            {t(errors.description?.message)}
+          </p>
         </label>
       </div>
-      <FileInput fileName={ContactFormState.file.value.name} />
+      <FileInput />
       <ButtonSubmit light>{t("Send 🚀")}</ButtonSubmit>
     </form>
   );

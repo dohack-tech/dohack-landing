@@ -1,6 +1,7 @@
 import React from "react";
 import Section from "../components/section";
 import Layout from "../components/layout";
+import FormProviderContext from "../components/forms/form-provider-context";
 import ContactForm from "../components/forms/contact-form";
 import { useTranslation } from "react-i18next";
 
@@ -21,7 +22,9 @@ export default function ContactUs() {
           </p>
         </div>
       </div>
-      <ContactForm />
+      <FormProviderContext>
+        <ContactForm />
+      </FormProviderContext>
     </Section>
   );
 }

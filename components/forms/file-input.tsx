@@ -2,8 +2,16 @@ import React, { useState, useRef } from "react";
 import Image from "next/image";
 import documentIcon from "../../public/icons/document.svg";
 import { useTranslation } from "react-i18next";
+import { useFormContext } from "react-hook-form";
 
-export default function FileInput({ fileName }: { fileName: string }) {
+export default function FileInput() {
+  const {
+    register,
+    setValue,
+    formState: { errors },
+    watch,
+  } = useFormContext();
+  const filesValue = watch("file");
   const { t } = useTranslation("file-input");
   const inputRef = useRef<HTMLInputElement | undefined>();
   const [isDraggingOver, setIsDraggingOver] = useState(false);
@@ -16,9 +24,8 @@ export default function FileInput({ fileName }: { fileName: string }) {
   const onDropHandler = (event) => {
     event.preventDefault();
     event.stopPropagation();
-
-    // TODO: conectar con react-hook-form
-
+    console.log(event.dataTransfer.files);
+    setValue("file", event.dataTransfer.files);
     setIsDraggingOver(false);
     return false;
   };
@@ -53,13 +60,15 @@ export default function FileInput({ fileName }: { fileName: string }) {
       </button>
       <input
         id="inputDocumentFile"
-        ref={inputRef}
-        /* onChange= TODO: Conectar con react-hook-form */
-        name="file"
         className="hidden"
+        multiple={false}
         type="file"
+        {...register("file")}
       />
-      <p className="mt-2 text-highlight">{fileName}</p>
+      <p className="mt-2 text-highlight">
+        {filesValue !== undefined ? filesValue[0]?.name : ""}
+      </p>
+      <p className="mt-1 text-sm text-red-500">{t(errors.file?.message)}</p>
     </div>
   );
 }
