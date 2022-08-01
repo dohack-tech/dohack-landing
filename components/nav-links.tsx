@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import NavLink from "./nav-link";
+import ButtonLink from "./button-link";
 import ScrollLink from "./scroll-link";
 
 const ENABLE_LINKS = true;
