@@ -38,7 +38,7 @@ export default function ContactForm() {
         </label>
         <label
           className={`w-full label-col ${
-            errors.name?.message ? "!text-red-500" : ""
+            errors.email?.message ? "!text-red-500" : ""
           }`}
           htmlFor="email"
         >
@@ -46,7 +46,7 @@ export default function ContactForm() {
           <input
             id="email"
             className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
+              errors.email?.message ? "!border-red-500" : ""
             }`}
             placeholder={t("example@mail.com")}
             type="text"
@@ -58,20 +58,20 @@ export default function ContactForm() {
         </label>
         <label
           className={`w-full label-col ${
-            errors.name?.message ? "!text-red-500" : ""
+            errors.description?.message ? "!text-red-500" : ""
           }`}
           htmlFor="description"
         >
-          <span>{t("Tell us about what you want to know")}</span>
-          <input
+          <span>{t("Tell us about your project or idea")}</span>
+          <textarea
+            maxLength={250}
             id="description"
-            className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
+            className={`textarea-white ${
+              errors.description?.message ? "!border-red-500" : ""
             }`}
             placeholder={t("Write here what's on your mind")}
-            type="text"
             {...register("description", { required: "This field is required" })}
-          />
+          ></textarea>
           <p className="mt-1 text-sm text-red-500">
             {t(errors.description?.message)}
           </p>

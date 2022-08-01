@@ -3,7 +3,7 @@ import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
 import NumberFormat from "react-number-format";
 import { useTranslation } from "react-i18next";
-import { useForm } from "react-hook-form";
+import { useForm, Controller } from "react-hook-form";
 
 export default function BudgetForm() {
   const { t } = useTranslation("budget-form");
@@ -11,6 +11,7 @@ export default function BudgetForm() {
     register,
     handleSubmit,
     formState: { errors },
+    control,
   } = useForm();
   const onSubmit = (data) => console.log(data);
 
@@ -40,7 +41,7 @@ export default function BudgetForm() {
         </label>
         <label
           className={`w-full label-col lg:w-[45%] ${
-            errors.name?.message ? "!text-red-500" : ""
+            errors.email?.message ? "!text-red-500" : ""
           }`}
           htmlFor="email"
         >
@@ -48,7 +49,7 @@ export default function BudgetForm() {
           <input
             id="email"
             className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
+              errors.email?.message ? "!border-red-500" : ""
             }`}
             placeholder={t("ejemplo@mail.com")}
             type="text"
@@ -60,7 +61,7 @@ export default function BudgetForm() {
         </label>
         <label
           className={`w-full label-col lg:w-[45%] ${
-            errors.name?.message ? "!text-red-500" : ""
+            errors.company?.message ? "!text-red-500" : ""
           }`}
           htmlFor="company"
         >
@@ -68,7 +69,7 @@ export default function BudgetForm() {
           <input
             id="company"
             className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
+              errors.company?.message ? "!border-red-500" : ""
             }`}
             placeholder={t("Lionel Enterprise, Inc")}
             type="text"
@@ -78,33 +79,49 @@ export default function BudgetForm() {
             {t(errors.company?.message)}
           </p>
         </label>
-        <label className="w-full label-col lg:w-[45%]" htmlFor="budget">
+        <label
+          className={`w-full label-col lg:w-[45%] ${
+            errors.budget?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="budget"
+        >
           <span>{t("My budget is around")}</span>
-          <NumberFormat
-            id="budget"
-            className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
-            }`}
-            thousandSeparator=","
-            prefix="$ "
-            placeholder={t("$ 1,00")}
-            {...register("budget", { required: "This field is required" })}
+          <Controller
+            name="budget"
+            control={control}
+            rules={{ required: "This field is required" }}
+            render={({ field }) => (
+              <NumberFormat
+                {...field}
+                className={`input-white ${
+                  errors.budget?.message ? "!border-red-500" : ""
+                }`}
+                thousandSeparator=","
+                prefix="$ "
+                placeholder={t("$ 1,00")}
+              />
+            )}
           />
           <p className="mt-1 text-sm text-red-500">
             {t(errors.budget?.message)}
           </p>
         </label>
-        <label className="label-col w-full" htmlFor="description">
+        <label
+          className={`w-full label-col ${
+            errors.description?.message ? "!text-red-500" : ""
+          }`}
+          htmlFor="description"
+        >
           <span>{t("Tell us about your project or idea")}</span>
-          <input
+          <textarea
+            maxLength={250}
             id="description"
-            className={`input-white ${
-              errors.name?.message ? "!border-red-500" : ""
+            className={`textarea-white ${
+              errors.description?.message ? "!border-red-500" : ""
             }`}
             placeholder={t("Write here what's on your mind")}
-            type="text"
             {...register("description", { required: "This field is required" })}
-          />
+          ></textarea>
           <p className="mt-1 text-sm text-red-500">
             {t(errors.description?.message)}
           </p>

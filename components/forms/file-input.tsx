@@ -2,14 +2,14 @@ import React, { useState, useRef } from "react";
 import Image from "next/image";
 import documentIcon from "../../public/icons/document.svg";
 import { useTranslation } from "react-i18next";
-import { useFormContext } from "react-hook-form";
+import { useFormContext, Controller } from "react-hook-form";
 
 export default function FileInput() {
   const {
-    register,
     setValue,
     formState: { errors },
     watch,
+    control,
   } = useFormContext();
   const filesValue = watch("file");
   const { t } = useTranslation("file-input");
@@ -24,7 +24,7 @@ export default function FileInput() {
   const onDropHandler = (event) => {
     event.preventDefault();
     event.stopPropagation();
-    console.log(event.dataTransfer.files);
+    console.log(event.dataTransfer.files[0]);
     setValue("file", event.dataTransfer.files);
     setIsDraggingOver(false);
     return false;
@@ -58,15 +58,23 @@ export default function FileInput() {
           alt={t("icon document input")}
         />
       </button>
-      <input
-        id="inputDocumentFile"
-        className="hidden"
-        multiple={false}
-        type="file"
-        {...register("file")}
+      <Controller
+        name="file"
+        control={control}
+        rules={{ required: "This field is required" }}
+        render={({ field }) => (
+          <input
+            {...field}
+            className="hidden"
+            multiple={false}
+            type="file"
+            accept=".pdf,.doc,.docx,.png,.jpg"
+            ref={inputRef}
+          />
+        )}
       />
       <p className="mt-2 text-highlight">
-        {filesValue !== undefined ? filesValue[0]?.name : ""}
+        {filesValue !== undefined ? filesValue?.name : ""}
       </p>
       <p className="mt-1 text-sm text-red-500">{t(errors.file?.message)}</p>
     </div>
