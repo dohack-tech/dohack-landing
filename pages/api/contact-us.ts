@@ -1,9 +1,12 @@
+import pino from "pino";
 import type { NextApiRequest, NextApiResponse } from "next";
 import axios from "axios";
 import fs from "fs";
 import formidable from "formidable";
 import FormData from "form-data";
 import applyRateLimit from "../../config/applyRateLimit";
+
+const logger = pino();
 
 const MAILGUN_API_KEY = process.env.MAILGUN_API_KEY;
 const MAILGUN_DOMAIN_NAME = process.env.MAILGUN_DOMAIN_NAME;
@@ -21,6 +24,7 @@ export default async function handler(
 
       return form.parse(req, (err, fields, files) => {
         if (err) {
+          logger.error(err);
           res.status(err.httpCode || 400).send({ error: String(err) });
           return;
         }
@@ -44,6 +48,7 @@ export default async function handler(
             res.status(201).send({});
           })
           .catch((error) => {
+            logger.error(error);
             res.status(400).send({});
           });
       });
