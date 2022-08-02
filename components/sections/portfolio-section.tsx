@@ -138,179 +138,165 @@ export default function PortfolioSection() {
       </Parallax>
       <div className="flex flex-col md:flex-row md:space-x-20">
         <div className="flex flex-col space-y-10">
-          <Parallax opacity={[0.2, 3]} translateX={["-80px", "20px"]}>
-            <PortfolioItem
-              image={
-                <div className="flex flex-row">
-                  <Parallax translateY={[-50, 50]} rotate={[-10, 10]}>
-                    <Image alt="" src={pezo1} />
-                  </Parallax>
-                  <Parallax translateY={[50, -50]} rotate={[-10, 10]}>
-                    <Image alt="" src={pezo2} />
-                  </Parallax>
-                </div>
-              }
-              imageClassName="bg-[#453BD6]"
-              textClassName="bg-[#292298]"
-              name={t("PEZO Dominicana ​🤑​")}
-              description={t(
-                "We provide employees in the Dominican Republic with a simple way to access their salaries in advance, generating a positive impact on their personal economy and the economy of the country."
-              )}
-            />
-          </Parallax>
-          <Parallax opacity={[0.2, 3]} translateX={["-80px", "20px"]}>
-            <PortfolioItem
-              image={
-                <div className="flex flex-col overflow-hidden">
-                  <Parallax
-                    className="z-30"
-                    translateY={[-100, 30]}
-                    rotate={[-10, 30]}
-                  >
-                    <Image
-                      alt=""
-                      width={505}
-                      height={474}
-                      objectFit="contain"
-                      src={increase1}
-                    />
-                  </Parallax>
-                  <Parallax
-                    className="ml-40 z-20"
-                    translateY={[-140, -10]}
-                    rotate={[30, -30]}
-                  >
-                    <Image
-                      alt=""
-                      width={415}
-                      height={327}
-                      objectFit="contain"
-                      src={increase2}
-                    />
-                  </Parallax>
-                  <Parallax
-                    className="z-10"
-                    translateY={[-130, 0]}
-                    rotate={[20, -20]}
-                  >
-                    <Image
-                      alt=""
-                      width={533}
-                      height={414}
-                      objectFit="contain"
-                      src={increase3}
-                    />
-                  </Parallax>
-                  <Parallax
-                    className="ml-40"
-                    translateY={[-270, 20]}
-                    rotate={[10, -10]}
-                  >
-                    <Image
-                      alt=""
-                      width={479}
-                      height={212}
-                      objectFit="contain"
-                      src={increase4}
-                    />
-                  </Parallax>
-                </div>
-              }
-              imageClassName="bg-[#87A2B7]"
-              textClassName="bg-[#367D82]"
-              name={t("Increase - Card  🚀​")}
-              description={t(
-                "We help Latam merchants manage multi-acquisition payments from acquirers, allowing them to make better decisions, optimize their time and recognize the hidden costs of receiving payments."
-              )}
-            />
-          </Parallax>
+          <PortfolioItem
+            image={
+              <div className="flex flex-row">
+                <Parallax translateY={[-50, 50]} rotate={[-10, 10]}>
+                  <Image alt="" src={pezo1} />
+                </Parallax>
+                <Parallax translateY={[50, -50]} rotate={[-10, 10]}>
+                  <Image alt="" src={pezo2} />
+                </Parallax>
+              </div>
+            }
+            imageClassName="bg-[#453BD6]"
+            textClassName="bg-[#292298]"
+            name={t("PEZO Dominicana ​🤑​")}
+            description={t(
+              "We provide employees in the Dominican Republic with a simple way to access their salaries in advance, generating a positive impact on their personal economy and the economy of the country."
+            )}
+          />
+          <PortfolioItem
+            image={
+              <div className="flex flex-col overflow-hidden">
+                <Parallax
+                  className="z-30"
+                  translateY={[-100, 30]}
+                  rotate={[-10, 30]}
+                >
+                  <Image
+                    alt=""
+                    width={505}
+                    height={474}
+                    objectFit="contain"
+                    src={increase1}
+                  />
+                </Parallax>
+                <Parallax
+                  className="ml-40 z-20"
+                  translateY={[-140, -10]}
+                  rotate={[30, -30]}
+                >
+                  <Image
+                    alt=""
+                    width={415}
+                    height={327}
+                    objectFit="contain"
+                    src={increase2}
+                  />
+                </Parallax>
+                <Parallax
+                  className="z-10"
+                  translateY={[-130, 0]}
+                  rotate={[20, -20]}
+                >
+                  <Image
+                    alt=""
+                    width={533}
+                    height={414}
+                    objectFit="contain"
+                    src={increase3}
+                  />
+                </Parallax>
+                <Parallax
+                  className="ml-40"
+                  translateY={[-270, 20]}
+                  rotate={[10, -10]}
+                >
+                  <Image
+                    alt=""
+                    width={479}
+                    height={212}
+                    objectFit="contain"
+                    src={increase4}
+                  />
+                </Parallax>
+              </div>
+            }
+            imageClassName="bg-[#87A2B7]"
+            textClassName="bg-[#367D82]"
+            name={t("Increase - Card  🚀​")}
+            description={t(
+              "We help Latam merchants manage multi-acquisition payments from acquirers, allowing them to make better decisions, optimize their time and recognize the hidden costs of receiving payments."
+            )}
+          />
         </div>
         <div className="flex flex-col space-y-10 pt-10 md:pt-40">
-          <Parallax opacity={[0.2, 3]} translateX={["80px", "-20px"]}>
-            <PortfolioItem
-              image={
-                <div className="flex flex-row">
+          <PortfolioItem
+            image={
+              <div className="flex flex-row">
+                <Parallax
+                  scale={[1.2, 1.4]}
+                  translateY={[-20, 10]}
+                  translateX={[0, 10]}
+                >
+                  <div className="flex flex-row space-x-3 rotate-[-23deg] mx-5">
+                    <Parallax className="flex flex-col" translateY={[-20, 25]}>
+                      {ccoinsImages[0]}
+                    </Parallax>
+                    <Parallax className="flex flex-col" translateY={[-30, 30]}>
+                      {ccoinsImages[1]}
+                    </Parallax>
+                    <Parallax
+                      className="flex flex-col space-y-2"
+                      translateY={[5, 25]}
+                    >
+                      {ccoinsImages[2]}
+                    </Parallax>
+                  </div>
+                </Parallax>
+              </div>
+            }
+            imageClassName="bg-[#FFD5B8]"
+            textClassName="bg-[#F56E0F]"
+            name={t("CCOINS  💸​")}
+            description={t(
+              "Revolutionizing the way people exchange their cryptocurrencies on a platform where the user experience is prioritized without difficulties in understanding the crypto ecosystem."
+            )}
+          />
+          <PortfolioItem
+            image={
+              <div className="flex flex-col h-full overflow-hidden relative">
+                <div className="w-[400%] rotate-[-23deg] -translate-y-1/2">
                   <Parallax
-                    scale={[1.2, 1.4]}
-                    translateY={[-20, 10]}
-                    translateX={[0, 10]}
+                    className="flex flex-1 flex-row"
+                    translateX={[-5, 5]}
                   >
-                    <div className="flex flex-row space-x-3 rotate-[-23deg] mx-5">
-                      <Parallax
-                        className="flex flex-col"
-                        translateY={[-20, 25]}
-                      >
-                        {ccoinsImages[0]}
-                      </Parallax>
-                      <Parallax
-                        className="flex flex-col"
-                        translateY={[-30, 30]}
-                      >
-                        {ccoinsImages[1]}
-                      </Parallax>
-                      <Parallax
-                        className="flex flex-col space-y-2"
-                        translateY={[5, 25]}
-                      >
-                        {ccoinsImages[2]}
-                      </Parallax>
-                    </div>
+                    {skydropxImages[0]}
+                  </Parallax>
+                  <Parallax
+                    className="flex flex-1 flex-row"
+                    translateX={[-40, 0]}
+                  >
+                    {skydropxImages[1]}
+                  </Parallax>
+                  <Parallax
+                    className="flex flex-1 flex-row"
+                    translateX={[-55, 25]}
+                  >
+                    {skydropxImages[2]}
                   </Parallax>
                 </div>
-              }
-              imageClassName="bg-[#FFD5B8]"
-              textClassName="bg-[#F56E0F]"
-              name={t("CCOINS  💸​")}
-              description={t(
-                "Revolutionizing the way people exchange their cryptocurrencies on a platform where the user experience is prioritized without difficulties in understanding the crypto ecosystem."
-              )}
-            />
-          </Parallax>
-          <Parallax opacity={[0.2, 3]} translateX={["80px", "-20px"]}>
-            <PortfolioItem
-              image={
-                <div className="flex flex-col h-full overflow-hidden relative">
-                  <div className="w-[400%] rotate-[-23deg] -translate-y-1/2">
-                    <Parallax
-                      className="flex flex-1 flex-row"
-                      translateX={[-5, 5]}
-                    >
-                      {skydropxImages[0]}
-                    </Parallax>
-                    <Parallax
-                      className="flex flex-1 flex-row"
-                      translateX={[-40, 0]}
-                    >
-                      {skydropxImages[1]}
-                    </Parallax>
-                    <Parallax
-                      className="flex flex-1 flex-row"
-                      translateX={[-55, 25]}
-                    >
-                      {skydropxImages[2]}
-                    </Parallax>
-                  </div>
-                  <div className="absolute inset-10">
-                    <Parallax scale={[-0.5, 1.5]} opacity={[-0.5, 1.5]}>
-                      <Image
-                        alt=""
-                        width={464}
-                        height={413}
-                        objectFit="contain"
-                        src={skydropxOvals}
-                      />
-                    </Parallax>
-                  </div>
+                <div className="absolute inset-10">
+                  <Parallax scale={[-0.5, 1.5]} opacity={[-0.5, 1.5]}>
+                    <Image
+                      alt=""
+                      width={464}
+                      height={413}
+                      objectFit="contain"
+                      src={skydropxOvals}
+                    />
+                  </Parallax>
                 </div>
-              }
-              imageClassName="bg-[#5233EA]"
-              textClassName="bg-[#26118A]"
-              name={t("Skydropx  📦​")}
-              description={t(
-                "Shipping and product management platform in one place, providing businesses with a logistics infrastructure with state-of-the-art technology."
-              )}
-            />
-          </Parallax>
+              </div>
+            }
+            imageClassName="bg-[#5233EA]"
+            textClassName="bg-[#26118A]"
+            name={t("Skydropx  📦​")}
+            description={t(
+              "Shipping and product management platform in one place, providing businesses with a logistics infrastructure with state-of-the-art technology."
+            )}
+          />
         </div>
       </div>
     </Section>
