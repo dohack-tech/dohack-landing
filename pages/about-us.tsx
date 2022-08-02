@@ -71,7 +71,7 @@ export default function AboutUs() {
             <motion.div
               animate={{ opacity: [0.7, 1, 0.7] }}
               transition={{
-                duration: 5,
+                duration: 4,
                 repeat: Infinity,
               }}
             >
@@ -280,18 +280,23 @@ export default function AboutUs() {
           {t("Take a look at\nour open positions")}
         </h2>
         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-          <JobPositionItem title="Solidty development" area="Engineering" />
+          <JobPositionItem title="Ruby developer" area="Engineering" />
           <JobPositionItem title="Frontend developer" area="Engineering" />
           <JobPositionItem title="UX Design SR" area="Design" />
-          <JobPositionItem title="Solidty development" area="Engineering" />
+          <JobPositionItem title="Product analyst" area="Product" />
         </div>
       </Section>
       <Section>
-        <h2 className="font-highlight pb-28">
-          <p className="text-[27px]">{t("There is no time to lose,")}</p>
-          <p className="text-[40px] -mt-4">{t("we are waiting")}</p>
-          <p className="text-[58px] inline">{t("for you")}</p>
-        </h2>
+        <div className="font-highlight pb-28 flex flex-row items-start">
+          <div className="flex flex-col">
+            <p className="text-[27px]">{t("There is no time to lose,")}</p>
+            <p className="text-[40px] -mt-4">{t("we are waiting")}</p>
+          </div>
+          <div className="flex flex-col">
+            <p className="text-[50px] -mb-4">{t("for you")}</p>
+            <Image alt="" src="/arrow-right.svg" height={20} width={257} />
+          </div>
+        </div>
       </Section>
     </>
   );
