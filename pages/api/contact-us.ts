@@ -68,12 +68,12 @@ const SUBJECT = (formType: string) =>
 
 function createFormData(fields: formidable.Fields, files: formidable.Files) {
   var formData = new FormData();
-  formData.append(
-    "from",
-    `${fields.name as string} <mailgun@${MAILGUN_DOMAIN_NAME}>`
-  );
+  formData.append("from", `mailgun@${MAILGUN_DOMAIN_NAME}`);
   formData.append("to", DOHACK_EMAIL);
-  formData.append("subject", SUBJECT(fields.formType as string));
+  formData.append(
+    "subject",
+    ` ${fields.name} - ${SUBJECT(fields.formType as string)}`
+  );
   formData.append(
     "text",
     `Name: ${fields.name as string}
