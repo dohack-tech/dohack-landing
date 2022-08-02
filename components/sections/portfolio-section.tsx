@@ -6,8 +6,25 @@ import Section from "../../components/section";
 
 import pezo1 from "../../public/portfolio/pezo-1.png";
 import pezo2 from "../../public/portfolio/pezo-2.png";
-import ccoins from "../../public/portfolio/ccoins.png";
-import increase from "../../public/portfolio/increase.png";
+
+import ccoins11 from "../../public/portfolio/ccoins-1-1.png";
+import ccoins12 from "../../public/portfolio/ccoins-1-2.png";
+import ccoins13 from "../../public/portfolio/ccoins-1-3.png";
+
+import ccoins21 from "../../public/portfolio/ccoins-2-1.png";
+import ccoins22 from "../../public/portfolio/ccoins-2-2.png";
+import ccoins23 from "../../public/portfolio/ccoins-2-3.png";
+import ccoins24 from "../../public/portfolio/ccoins-2-4.png";
+
+import ccoins31 from "../../public/portfolio/ccoins-3-1.png";
+import ccoins32 from "../../public/portfolio/ccoins-3-2.png";
+import ccoins33 from "../../public/portfolio/ccoins-3-3.png";
+
+import increase1 from "../../public/portfolio/increase-1.png";
+import increase2 from "../../public/portfolio/increase-2.png";
+import increase3 from "../../public/portfolio/increase-3.png";
+import increase4 from "../../public/portfolio/increase-4.png";
+
 import skydropx from "../../public/portfolio/skydropx.png";
 
 export default function PortfolioSection() {
@@ -18,6 +35,43 @@ export default function PortfolioSection() {
   const parallaxSecond = useParallax({
     translateY: [20, -30],
   });
+
+  const ccoinsImages = [
+    [ccoins11, ccoins12, ccoins13].map((image, index) => (
+      <div key={`ccoins1${index + 1}`}>
+        <Image
+          alt=""
+          width={107}
+          height={231}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+    [ccoins21, ccoins22, ccoins23, ccoins24].map((image, index) => (
+      <div key={`ccoins2${index + 1}`}>
+        <Image
+          alt=""
+          width={107}
+          height={231}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+    [ccoins31, ccoins32, ccoins33].map((image, index) => (
+      <div key={`ccoins3${index + 1}`}>
+        <Image
+          alt=""
+          width={371}
+          height={202}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+  ];
+
   return (
     <Section id="projects">
       <h2 className="font-highlight">
@@ -63,9 +117,58 @@ export default function PortfolioSection() {
           <Parallax opacity={[0.2, 3]} translateX={["-80px", "20px"]}>
             <PortfolioItem
               image={
-                <div className="flex flex-row overflow-hidden">
-                  <Parallax translateY={["-250px", "150px"]}>
-                    <Image alt="" src={increase} />
+                <div className="flex flex-col overflow-hidden">
+                  <Parallax
+                    className="z-30"
+                    translateY={[-100, 30]}
+                    rotate={[-10, 30]}
+                  >
+                    <Image
+                      alt=""
+                      width={505}
+                      height={474}
+                      objectFit="contain"
+                      src={increase1}
+                    />
+                  </Parallax>
+                  <Parallax
+                    className="ml-40 z-20"
+                    translateY={[-140, -10]}
+                    rotate={[30, -30]}
+                  >
+                    <Image
+                      alt=""
+                      width={415}
+                      height={327}
+                      objectFit="contain"
+                      src={increase2}
+                    />
+                  </Parallax>
+                  <Parallax
+                    className="z-10"
+                    translateY={[-130, 0]}
+                    rotate={[20, -20]}
+                  >
+                    <Image
+                      alt=""
+                      width={533}
+                      height={414}
+                      objectFit="contain"
+                      src={increase3}
+                    />
+                  </Parallax>
+                  <Parallax
+                    className="ml-40"
+                    translateY={[-270, 20]}
+                    rotate={[10, -10]}
+                  >
+                    <Image
+                      alt=""
+                      width={479}
+                      height={212}
+                      objectFit="contain"
+                      src={increase4}
+                    />
                   </Parallax>
                 </div>
               }
@@ -88,7 +191,26 @@ export default function PortfolioSection() {
                     translateY={[-20, 10]}
                     translateX={[0, 10]}
                   >
-                    <Image alt="" src={ccoins} />
+                    <div className="flex flex-row space-x-3 rotate-[-23deg] mx-5">
+                      <Parallax
+                        className="flex flex-col"
+                        translateY={[-20, 25]}
+                      >
+                        {ccoinsImages[0]}
+                      </Parallax>
+                      <Parallax
+                        className="flex flex-col"
+                        translateY={[-30, 30]}
+                      >
+                        {ccoinsImages[1]}
+                      </Parallax>
+                      <Parallax
+                        className="flex flex-col space-y-2"
+                        translateY={[5, 25]}
+                      >
+                        {ccoinsImages[2]}
+                      </Parallax>
+                    </div>
                   </Parallax>
                 </div>
               }
