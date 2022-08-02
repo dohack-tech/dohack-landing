@@ -25,7 +25,15 @@ import increase2 from "../../public/portfolio/increase-2.png";
 import increase3 from "../../public/portfolio/increase-3.png";
 import increase4 from "../../public/portfolio/increase-4.png";
 
-import skydropx from "../../public/portfolio/skydropx.png";
+import skydropxOvals from "../../public/portfolio/skydropx-ovals.png";
+
+import skydropx21 from "../../public/portfolio/skydropx-2-1.png";
+import skydropx22 from "../../public/portfolio/skydropx-2-2.png";
+import skydropx23 from "../../public/portfolio/skydropx-2-3.png";
+
+import skydropx31 from "../../public/portfolio/skydropx-3-1.png";
+import skydropx32 from "../../public/portfolio/skydropx-3-2.png";
+import skydropx33 from "../../public/portfolio/skydropx-3-3.png";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
@@ -65,6 +73,42 @@ export default function PortfolioSection() {
           alt=""
           width={371}
           height={202}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+  ];
+
+  const skydropxImages = [
+    [skydropx33].map((image, index) => (
+      <div key={`skydropx1${index + 1}`}>
+        <Image
+          alt=""
+          width={410}
+          height={229}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+    [skydropx21, skydropx22, skydropx23].map((image, index) => (
+      <div key={`skydropx2${index + 1}`}>
+        <Image
+          alt=""
+          width={409}
+          height={230}
+          objectFit="contain"
+          src={image}
+        />
+      </div>
+    )),
+    [skydropx31, skydropx32, skydropx33].map((image, index) => (
+      <div key={`skydropx3${index + 1}`}>
+        <Image
+          alt=""
+          width={410}
+          height={index === 1 ? 388 : 229}
           objectFit="contain"
           src={image}
         />
@@ -225,11 +269,38 @@ export default function PortfolioSection() {
           <Parallax opacity={[0.2, 3]} translateX={["80px", "-20px"]}>
             <PortfolioItem
               image={
-                <div className="flex flex-row overflow-hidden">
-                  <Parallax translateY={[-20, 20]}>
-                    {" "}
-                    <Image alt="" src={skydropx} />
-                  </Parallax>
+                <div className="flex flex-col h-full overflow-hidden relative">
+                  <div className="w-[400%] rotate-[-23deg] -translate-y-1/2">
+                    <Parallax
+                      className="flex flex-1 flex-row"
+                      translateX={[-5, 5]}
+                    >
+                      {skydropxImages[0]}
+                    </Parallax>
+                    <Parallax
+                      className="flex flex-1 flex-row"
+                      translateX={[-40, 0]}
+                    >
+                      {skydropxImages[1]}
+                    </Parallax>
+                    <Parallax
+                      className="flex flex-1 flex-row"
+                      translateX={[-55, 25]}
+                    >
+                      {skydropxImages[2]}
+                    </Parallax>
+                  </div>
+                  <div className="absolute inset-10">
+                    <Parallax scale={[-0.5, 1.5]} opacity={[-0.5, 1.5]}>
+                      <Image
+                        alt=""
+                        width={464}
+                        height={413}
+                        objectFit="contain"
+                        src={skydropxOvals}
+                      />
+                    </Parallax>
+                  </div>
                 </div>
               }
               imageClassName="bg-[#5233EA]"
