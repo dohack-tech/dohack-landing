@@ -4,15 +4,16 @@ import documentIcon from "../../public/icons/document.svg";
 import { useTranslation } from "react-i18next";
 import { useFormContext } from "react-hook-form";
 
-export default function FileInput() {
+export default function FileInput({ name }: { name: string }) {
   const {
     register,
     setValue,
+    setError,
     resetField,
     formState: { errors },
     watch,
   } = useFormContext();
-  const filesValue = watch("file");
+  const filesValue = watch(name);
   const [isDraggingOver, setIsDraggingOver] = useState(false);
   const { t } = useTranslation("file-input");
   const inputRef = useRef<HTMLInputElement | undefined>();
@@ -25,10 +26,33 @@ export default function FileInput() {
   const onDropHandler = (event) => {
     event.preventDefault();
     event.stopPropagation();
-    resetField("file");
-    setValue("file", event.dataTransfer.files);
+    resetField(name);
+    const file = event.dataTransfer.files[0];
+    const extensions = ["pdf", "doc", "docx", "jpg", "png"];
     setIsDraggingOver(false);
+    if (!extensions.some((extension) => file?.type.includes(extension)))
+      return setError("file", {
+        type: "custom",
+        message: "We only accept PDF, DOC, DOCX, JPG and PNG files",
+      });
+    if (file?.size >= 25000000)
+      return setError("file", {
+        type: "custom",
+        message: "The file exceeds 25MB",
+      });
+    setValue(name, event.dataTransfer.files);
     return false;
+  };
+
+  const onChangeInputFile = (event) => {
+    resetField(name);
+    const file = event.target.files[0];
+    if (file?.size >= 25000000)
+      return setError("file", {
+        type: "custom",
+        message: "The file exceeds 25MB",
+      });
+    setValue(name, event.target.files);
   };
 
   return (
@@ -64,17 +88,16 @@ export default function FileInput() {
         multiple={false}
         type="file"
         accept=".pdf,.doc,.docx,.png,.jpg"
-        {...register("file", { required: "This field is required" })}
+        {...register(name, { required: t("This field is required") })}
         ref={inputRef}
-        onChange={(event) => {
-          resetField("file");
-          setValue("file", event.target.files);
-        }}
+        onChange={onChangeInputFile}
       />
       <p className="mt-2 text-highlight">
         {filesValue !== undefined ? filesValue[0]?.name : ""}
       </p>
-      <p className="mt-1 text-sm text-red-500">{t(errors.file?.message)}</p>
+      <p className="mt-1 text-sm text-red-500">
+        {errors[name]?.message as unknown as string | undefined}
+      </p>
     </div>
   );
 }

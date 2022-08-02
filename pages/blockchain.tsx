@@ -20,9 +20,9 @@ export default function Blockchain() {
           <span className="text-highlight font-highlight"> future</span>
         </p>
         <p className="mt-[23px] text-base">
-          Blockchain is changing the way the world lives and works – but it's
-          only a means to an end, not the end itself. We can help you apply this
-          technology to drive your transformation into the future.
+          Blockchain is changing the way the world lives and works &apos; but
+          it&apos;s only a means to an end, not the end itself. We can help you
+          apply this technology to drive your transformation into the future.
         </p>
       </div>
       <div></div>
