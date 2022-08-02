@@ -2,19 +2,20 @@ import React, { useState, useRef } from "react";
 import Image from "next/image";
 import documentIcon from "../../public/icons/document.svg";
 import { useTranslation } from "react-i18next";
-import { useFormContext, Controller } from "react-hook-form";
+import { useFormContext } from "react-hook-form";
 
 export default function FileInput() {
   const {
+    register,
     setValue,
+    resetField,
     formState: { errors },
     watch,
-    control,
   } = useFormContext();
   const filesValue = watch("file");
+  const [isDraggingOver, setIsDraggingOver] = useState(false);
   const { t } = useTranslation("file-input");
   const inputRef = useRef<HTMLInputElement | undefined>();
-  const [isDraggingOver, setIsDraggingOver] = useState(false);
 
   const openFileUploader = (event) => {
     event?.preventDefault();
@@ -24,7 +25,7 @@ export default function FileInput() {
   const onDropHandler = (event) => {
     event.preventDefault();
     event.stopPropagation();
-    console.log(event.dataTransfer.files[0]);
+    resetField("file");
     setValue("file", event.dataTransfer.files);
     setIsDraggingOver(false);
     return false;
@@ -58,23 +59,20 @@ export default function FileInput() {
           alt={t("icon document input")}
         />
       </button>
-      <Controller
-        name="file"
-        control={control}
-        rules={{ required: "This field is required" }}
-        render={({ field }) => (
-          <input
-            {...field}
-            className="hidden"
-            multiple={false}
-            type="file"
-            accept=".pdf,.doc,.docx,.png,.jpg"
-            ref={inputRef}
-          />
-        )}
+      <input
+        className="hidden"
+        multiple={false}
+        type="file"
+        accept=".pdf,.doc,.docx,.png,.jpg"
+        {...register("file", { required: "This field is required" })}
+        ref={inputRef}
+        onChange={(event) => {
+          resetField("file");
+          setValue("file", event.target.files);
+        }}
       />
       <p className="mt-2 text-highlight">
-        {filesValue !== undefined ? filesValue?.name : ""}
+        {filesValue !== undefined ? filesValue[0]?.name : ""}
       </p>
       <p className="mt-1 text-sm text-red-500">{t(errors.file?.message)}</p>
     </div>

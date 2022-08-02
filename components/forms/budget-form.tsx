@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import React from "react";
 import ButtonSubmit from "../button-submit";
-import FileInput from "./file-input";
 import NumberFormat from "react-number-format";
+import FileInput from "./file-input";
 import { useTranslation } from "react-i18next";
-import { useForm, Controller } from "react-hook-form";
+import { useFormContext, Controller } from "react-hook-form";
 
 export default function BudgetForm() {
   const { t } = useTranslation("budget-form");
@@ -12,7 +12,8 @@ export default function BudgetForm() {
     handleSubmit,
     formState: { errors },
     control,
-  } = useForm();
+  } = useFormContext();
+
   const onSubmit = (data) => console.log(data);
 
   return (
