@@ -1,23 +1,29 @@
 import Image from "next/image";
 import Section from "../section";
 import exp from "../../public/exp.png";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "react-scroll-parallax";
 import ButtonLink from "../button-link";
 import ProjectBox from "../project-box";
 import { useTranslation } from "react-i18next";
 
 export default function CryptoSection() {
+  const parallaxFirst = useParallax({
+    translateY: [-8, 22],
+  });
+  const parallaxSecond = useParallax({
+    translateY: [8, -22],
+  });
   const { t } = useTranslation("cryptoSection");
   return (
     <Section className="items-start z-10 pb-20 md:pb-40" id="blockchain">
       <h2 className="font-highlight">
-        <Parallax translateY={[-8, 22]}>
-          <p className="text-5xl md:text-7xl">{t("Blockchain")}</p>
-        </Parallax>
-        <Parallax translateY={[8, -22]}>
+        <span ref={parallaxFirst.ref} className="block text-5xl md:text-7xl">
+          {t("Blockchain")}
+        </span>
+        <span className="block" ref={parallaxSecond.ref}>
           <span className="text-highlight text-7xl md:text-8xl">{t("&")}</span>
           <span className="text-5xl md:text-7xl">{t("Crypto")}</span>
-        </Parallax>
+        </span>
       </h2>
       <p className="font-highlight text-highlight">
         {t("Blockchain offerings")}

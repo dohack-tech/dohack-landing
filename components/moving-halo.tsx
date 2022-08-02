@@ -52,6 +52,7 @@ export default function MovingHalo({
 
   return (
     <motion.div
+      aria-hidden
       className={className}
       animate={controls}
       onHoverStart={() => {

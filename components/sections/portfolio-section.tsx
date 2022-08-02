@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "react-scroll-parallax";
 import PortfolioItem from "../../components/portfolio-item";
 import Section from "../../components/section";
 
@@ -12,18 +12,24 @@ import skydropx from "../../public/portfolio/skydropx.png";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
-
+  const parallaxFirst = useParallax({
+    translateY: [-20, 30],
+  });
+  const parallaxSecond = useParallax({
+    translateY: [20, -30],
+  });
   return (
     <Section id="projects">
       <h2 className="font-highlight">
-        <Parallax translateY={[-20, 30]}>
-          <p className="text-6xl md:text-7xl">{t("Take a look at")}</p>
-        </Parallax>
-        <Parallax translateY={[20, -30]}>
-          <p className="text-highlight text-8xl md:text-[9rem] leading-none">
-            {t("our work")}
-          </p>
-        </Parallax>
+        <span ref={parallaxFirst.ref} className="block text-6xl md:text-7xl">
+          {t("Take a look at")}
+        </span>
+        <span
+          ref={parallaxSecond.ref}
+          className="block text-highlight text-8xl md:text-[9rem] leading-none"
+        >
+          {t("our work")}
+        </span>
       </h2>
       <Parallax translateY={[20, -60]}>
         <p>{t("The best way to tell what we do")}</p>

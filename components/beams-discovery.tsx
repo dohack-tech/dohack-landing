@@ -43,7 +43,10 @@ export default function BeamsDiscovery({
       onMouseEnter={() => setTrackingMouse(true)}
       onMouseLeave={() => setTrackingMouse(false)}
     >
-      <Appear className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0">
+      <Appear
+        className="absolute overflow-hidden z-20 top-0 left-0 right-0 bottom-0"
+        aria-hidden
+      >
         {!!apolloPos && mouse && (
           <svg
             className="hidden md:block w-full h-full"
