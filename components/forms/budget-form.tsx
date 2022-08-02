@@ -15,7 +15,7 @@ interface BudgetFormData {
 }
 
 export default function BudgetForm() {
-  const { t } = useTranslation("budget-form");
+  const { t } = useTranslation("budgetForm");
   const {
     register,
     handleSubmit,

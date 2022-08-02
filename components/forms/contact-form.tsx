@@ -12,7 +12,7 @@ interface ContactFormData {
 }
 
 export default function ContactForm() {
-  const { t } = useTranslation("contact-form");
+  const { t } = useTranslation("contactForm");
   const {
     register,
     handleSubmit,

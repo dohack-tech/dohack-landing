@@ -6,7 +6,7 @@ import ContactForm from "../components/forms/contact-form";
 import { useTranslation } from "react-i18next";
 
 export default function ContactUs() {
-  const { t } = useTranslation("contact-us");
+  const { t } = useTranslation("contactUs");
   return (
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:max-w-[804px] lg:mb-[45px]">

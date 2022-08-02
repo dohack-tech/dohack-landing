@@ -6,7 +6,7 @@ import BudgetForm from "../components/forms/budget-form";
 import { useTranslation } from "react-i18next";
 
 export default function ContactUs() {
-  const { t } = useTranslation("get-budget");
+  const { t } = useTranslation("getBudget");
   return (
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:mb-[45px]">

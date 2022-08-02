@@ -15,7 +15,7 @@ export default function FileInput({ name }: { name: string }) {
   } = useFormContext();
   const filesValue = watch(name);
   const [isDraggingOver, setIsDraggingOver] = useState(false);
-  const { t } = useTranslation("file-input");
+  const { t } = useTranslation("fileInput");
   const inputRef = useRef<HTMLInputElement | undefined>();
 
   const openFileUploader = (event) => {
