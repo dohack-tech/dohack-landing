@@ -69,7 +69,7 @@ export default function StartSection() {
           </div>
         </div>
         <Appear>
-          <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
+          <Parallax className="pt-36 pb-24" translateY={[-25, 25]}>
             <Image src={verticalArrow} alt="" priority />
           </Parallax>
         </Appear>
