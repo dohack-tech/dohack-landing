@@ -12,7 +12,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </title>
         <meta
           name="description"
-          content="Since the beginning of our company, we have helped our clients find exceptional solutions for their businesses, deploying world-class digital products and creating memorable brands."
+          content="Since the beginning of our company, we have helped our clients find exceptional solutions for their businesses, building world-class digital products and creating memorable brands."
         />
         <link rel="icon" href="/icon/favicon.ico" />
         <link
