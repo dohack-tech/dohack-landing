@@ -1,9 +1,16 @@
 import React from "react";
 import Head from "next/head";
 import NavBar from "../components/navbar";
+import NavBarSimple from "./navbar-simple";
 import Footer from "../components/footer";
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({
+  children,
+  simpleNavigation,
+}: {
+  children?: React.ReactNode;
+  simpleNavigation?: boolean;
+}) {
   return (
     <div className="w-full">
       <Head>
@@ -89,7 +96,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
         <meta name="theme-color" content="#000000" />
       </Head>
-      <NavBar />
+      {simpleNavigation ? <NavBarSimple /> : <NavBar />}
       <main>{children}</main>
       <Footer />
     </div>

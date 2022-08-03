@@ -19,9 +19,11 @@ export default function NavBar() {
         </a>
       </Link>
       <NavLinks className="hidden md:flex">
-        {/* <li>
-          <ButtonLink href="/contact-us">{t("Contact Us 🖖 👽")}​</ButtonLink>
-        </li> */}
+        <li>
+          <ButtonLink href="/lets-work-together">
+            {t("Contact Us 🖖 👽")}​
+          </ButtonLink>
+        </li>
       </NavLinks>
     </nav>
   );
