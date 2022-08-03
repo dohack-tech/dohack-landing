@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
+import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
 
 export default function NavBar() {
