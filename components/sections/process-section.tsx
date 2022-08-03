@@ -18,7 +18,7 @@ export default function ProcessSection() {
   });
 
   return (
-    <Section className="min-h-screen">
+    <Section className="min-h-screen mb-[145px]">
       <div className="absolute -z-10 bg-black top-20 md:top-30">
         <GlitchedImage src={apolloStatueFull} containerClassName="opacity-30" />
       </div>
