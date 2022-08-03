@@ -14,7 +14,7 @@ export default function PortfolioItem({
   image: React.ReactNode;
 }) {
   return (
-    <div>
+    <div className="max-w-[571px]">
       <div
         className={`${imageClassName} overflow-hidden h-[400px] md:h-[526px]`}
       >

@@ -6,7 +6,7 @@ import NavLinks from "./nav-links";
 export default function NavBar() {
   const { t } = useTranslation("navbar");
   return (
-    <nav className="max-w-7xl m-auto px-4 md:px-20 flex flex-1 flex-col items-center md:flex-row p-6 justify-between">
+    <nav className="max-w-7xl m-auto flex flex-1 flex-col items-center md:flex-row p-6 pl-10 justify-between">
       <Link href="/">
         <a>
           <Image

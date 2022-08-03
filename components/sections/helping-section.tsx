@@ -1,55 +1,74 @@
 import Image from "next/image";
 import Section from "../section";
-import clientSkydropx from "../../public/clientSkydropx.png";
-import clientBID from "../../public/clientBID.png";
-import clientIncrease from "../../public/clientIncrease.png";
-import clientATM from "../../public/clientATM.png";
-import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
 import Slider from "../slider";
+import { useParallax } from "react-scroll-parallax";
 
 const ITEMS = [
   {
-    src: clientSkydropx,
+    src: "/clientCCoins.svg",
+    alt: "ccoins",
+    width: 183,
+    height: 58,
+  },
+  {
+    src: "/clientSkydropx.svg",
     alt: "Skydropx",
+    width: 230,
+    height: 46,
   },
   {
-    src: clientBID,
-    alt: "BID",
-  },
-  {
-    src: clientIncrease,
+    src: "/clientIncrease.svg",
     alt: "Increase",
+    width: 197,
+    height: 45,
   },
   {
-    src: clientATM,
+    src: "/clientATM.svg",
     alt: "ATM",
+    width: 107,
+    height: 39,
   },
   {
-    src: clientSUBE,
+    src: "/clientSUBE.svg",
     alt: "SUBE",
+    width: 100,
+    height: 40,
+  },
+  {
+    src: "/clientMercadoPago.svg",
+    alt: "MercadoPago",
+    width: 170,
+    height: 44,
   },
 ];
 
 export default function HelpingSection() {
   const { t } = useTranslation("helpingSection");
+  const parallaxFirst = useParallax({
+    translateY: [-8, 25],
+  });
+  const parallaxSecond = useParallax({
+    translateY: [8, -10],
+  });
+
   return (
     <Section
       id="about"
       after={
         <Slider>
           {ITEMS.map((item) => (
-            <Image
-              key={item.alt}
-              className="logo-slider-img"
-              width={200}
-              objectFit="contain"
-              src={item.src}
-              alt={item.alt}
-            />
+            <div className="logo-slider-img" key={item.alt}>
+              <Image
+                width={item.width}
+                height={item.height}
+                objectFit="contain"
+                src={item.src}
+                alt={item.alt}
+              />
+            </div>
           ))}
         </Slider>
       }
@@ -61,15 +80,17 @@ export default function HelpingSection() {
         </div>
       </div>
       <h2 className="font-highlight">
-        <Parallax translateY={[-8, 25]}>
-          <p className="text-5xl md:text-7xl">{t("We enjoy")}</p>
-        </Parallax>
-        <Parallax translateY={[8, -10]}>
-          <p className="text-highlight text-6xl md:text-8xl">{t("Helping")}</p>
-          <p className="text-5xl md:text-6xl max-w-sm">
+        <span ref={parallaxFirst.ref} className="block text-5xl md:text-7xl">
+          {t("We enjoy")}
+        </span>
+        <span ref={parallaxSecond.ref} className="block">
+          <span className="block text-highlight text-6xl md:text-8xl">
+            {t("Helping")}
+          </span>
+          <span className="block text-5xl md:text-6xl max-w-sm">
             {t("startups and industry leaders")}
-          </p>
-        </Parallax>
+          </span>
+        </span>
       </h2>
       <p>{t("to build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
