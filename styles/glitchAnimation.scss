@@ -8,18 +8,18 @@ $keyFrame5: 30%;
 
 @keyframes flickerAnimationA {
   #{$keyFrame1} {
-    opacity: 1;
+    opacity: 0.5;
     filter: hue-rotate(0) saturate(0);
   }
   #{$keyFrame2} {
-    filter: hue-rotate(-60deg) saturate(80%) brightness(150%);
+    filter: hue-rotate(-60deg) saturate(80%) brightness(130%);
   }
   #{$keyFrame3} {
     opacity: 0;
   }
   #{$keyFrame4} {
-    opacity: 1;
-    filter: hue-rotate(-60deg) saturate(80%) brightness(150%);
+    opacity: 0.5;
+    filter: hue-rotate(-60deg) saturate(80%) brightness(130%);
   }
   #{$keyFrame5} {
     filter: hue-rotate(0) saturate(0);
@@ -27,30 +27,30 @@ $keyFrame5: 30%;
 }
 
 .animate-flicker-a {
-  opacity: 1;
-  animation: flickerAnimationA 6s infinite;
+  opacity: 0.5;
+  animation: flickerAnimationA 7s infinite;
 }
 
 @keyframes flickerAnimationB {
   #{$keyFrame1} {
-    opacity: 1;
+    opacity: 0.5;
     filter: hue-rotate(0) saturate(0);
   }
   #{$keyFrame2} {
-    filter: hue-rotate(180deg) saturate(80%) brightness(150%);
+    filter: hue-rotate(180deg) saturate(80%) brightness(130%);
   }
   #{$keyFrame3} {
     opacity: 0;
   }
   #{$keyFrame4} {
-    opacity: 1;
-    filter: hue-rotate(180deg) saturate(80%) brightness(150%);
+    opacity: 0.5;
+    filter: hue-rotate(180deg) saturate(80%) brightness(130%);
   }
   #{$keyFrame5} {
     filter: hue-rotate(0) saturate(0);
   }
 }
 .animate-flicker-b {
-  opacity: 1;
-  animation: flickerAnimationB 6s infinite;
+  opacity: 0.5;
+  animation: flickerAnimationB 7s infinite;
 }

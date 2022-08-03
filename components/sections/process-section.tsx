@@ -3,30 +3,45 @@ import Section from "../../components/section";
 import apolloStatueFull from "../../public/apolloStatueFull.png";
 import ProcessStep from "../../components/process-step";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "react-scroll-parallax";
 
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");
+  const parallaxFirst = useParallax({
+    translateY: [-10, 20],
+  });
+  const parallaxSecond = useParallax({
+    translateY: [10, -20],
+  });
+  const parallaxThird = useParallax({
+    translateY: [30, -30],
+  });
+
   return (
     <Section className="min-h-screen">
       <div className="absolute -z-10 bg-black top-20 md:top-30">
-        <GlitchedImage src={apolloStatueFull} />
+        <GlitchedImage src={apolloStatueFull} containerClassName="opacity-30" />
       </div>
       <div className="pt-40 pb-20 md:pt-96 md:pb-80 relative z-0">
         <h2 className="font-highlight">
-          <Parallax translateY={[-10, 20]}>
-            <p className="text-[2.4rem] md:text-7xl">{t("Product")}</p>
-          </Parallax>
-          <Parallax translateY={[10, -20]}>
-            <p className="text-highlight text-[2.5rem] md:text-[5.2rem] lg:text-[6.5rem] leading-none">
-              {t("development")}
-            </p>
-          </Parallax>
-          <Parallax translateY={[30, -30]}>
-            <p className="text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14">
-              {t("process")}
-            </p>
-          </Parallax>
+          <span
+            ref={parallaxFirst.ref}
+            className="block text-[2.4rem] md:text-7xl"
+          >
+            {t("Product")}
+          </span>
+          <span
+            ref={parallaxSecond.ref}
+            className="block text-highlight text-[2.5rem] md:text-[5.2rem] lg:text-[6.5rem] leading-none"
+          >
+            {t("development")}
+          </span>
+          <span
+            ref={parallaxThird.ref}
+            className="block text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
+          >
+            {t("process")}
+          </span>
         </h2>
         <Parallax translateY={[30, -100]}>
           <p>{t("We are an awesome team")}</p>

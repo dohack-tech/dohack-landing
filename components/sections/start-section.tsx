@@ -24,17 +24,23 @@ export default function StartSection() {
             onClose={() => setIsAboutOpen(false)}
           />
           <h1 className="font-highlight">
-            <Appear from="left">
-              <p className="text-5xl md:text-7xl">{t("Your Journey")}</p>
-              <p className="text-5xl md:text-7xl">{t("to the future")}</p>
+            <Appear Tag="span" from="left" className="text-5xl md:text-7xl">
+              {t("Your Journey")}
             </Appear>
-            <Appear from="bottom">
-              <p className="text-highlight text-7xl md:text-9xl -mt-7">
-                {t("starts")}
-              </p>
-              <p className="text-highlight text-7xl md:text-9xl -mt-7">
-                {t("here")}
-              </p>
+            <Appear Tag="span" from="left" className="text-5xl md:text-7xl">
+              {t("to the future")}
+            </Appear>
+            <Appear
+              from="bottom"
+              className="text-highlight text-7xl md:text-9xl -mt-7"
+            >
+              {t("starts")}
+            </Appear>
+            <Appear
+              from="bottom"
+              className="text-highlight text-7xl md:text-9xl -mt-7"
+            >
+              {t("here")}
             </Appear>
           </h1>
           <Appear from="bottom">
@@ -63,7 +69,7 @@ export default function StartSection() {
           </div>
         </div>
         <Appear>
-          <Parallax className="pt-24 pb-24" translateY={[-35, 35]}>
+          <Parallax className="pt-36 pb-24" translateY={[-25, 25]}>
             <Image src={verticalArrow} alt="" priority />
           </Parallax>
         </Appear>

@@ -14,7 +14,6 @@ export default function AboutDialog({
     <Dialog open={isOpen} onClose={onClose} className="relative z-50">
       {/* The backdrop, rendered as a fixed sibling to the panel container */}
       <div className="fixed inset-0 bg-black/30" aria-hidden="true" />
-
       {/* Full-screen scrollable container */}
       <div className="fixed inset-0 overflow-scroll flex items-start justify-center p-4">
         {/* Container to center the panel */}
@@ -31,12 +30,23 @@ export default function AboutDialog({
               </Dialog.Title>
               <div className="space-y-4 mb-4">
                 <p>{t(`paragraph1`)}</p>
-                <p>{t(`paragraph2`)}</p>
-                <p>{t(`paragraph3`)}</p>
-                <p>{t(`paragraph4`)}</p>
-                <p>{t(`paragraph5`)}</p>
+                <p>
+                  {t(`paragraph2`)}{" "}
+                  <span className="font-bold italic">{t(`ending2`)}</span>
+                </p>
+                <p>
+                  {t(`paragraph3`)}{" "}
+                  <span className="font-bold italic">{t(`ending3`)}</span>
+                </p>
+                <p>
+                  {t(`paragraph4`)}{" "}
+                  <span className="font-bold italic">{t(`ending4`)}</span>
+                </p>
+                <p>
+                  {t(`paragraph5`)}{" "}
+                  <span className="font-bold italic">{t(`ending5`)}</span>
+                </p>
                 <p>{t(`paragraph6`)}</p>
-                <p>{t(`paragraph7`)}</p>
               </div>
               <button
                 className="inline-block font-highlight text-highlight text-sm uppercase

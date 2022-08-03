@@ -17,11 +17,13 @@ export default function AcademySection() {
   return (
     <Section className="py-20" id="academy">
       <div className="absolute -z-10 bg-black -bottom-20">
-        <GlitchedImage src={apolloStatuePose} containerClassName="opacity-60" />
+        <GlitchedImage src={apolloStatuePose} />
       </div>
       <h2 className="font-highlight">
-        <p className="text-highlight text-4xl md:text-6xl">{t("do|hack|")}</p>
-        <p className="text-5xl md:text-8xl">{t("Academy")}</p>
+        <span className="block text-highlight text-4xl md:text-6xl">
+          {t("do|hack|")}
+        </span>
+        <span className="block text-5xl md:text-8xl">{t("Academy")}</span>
       </h2>
       <div className="flex flex-col md:flex-row items-start">
         <div className="flex flex-col items-start">
