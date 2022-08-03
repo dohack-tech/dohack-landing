@@ -63,7 +63,7 @@ export default async function handler(
 
 const SUBJECT = (formType: string) =>
   ({
-    "contact-us": "Sounds like you",
+    "sounds-like-you": "Sounds like you",
     budget: "Lets Work Together",
   }[formType] || "Unkown Form");
 

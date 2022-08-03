@@ -23,7 +23,7 @@ export default function ContactForm() {
   } = useFormContext<ContactFormData>();
   const router = useRouter();
   const [submitContactForm, isLoading, status, resetStatus] =
-    useSubmitContactForm<ContactFormData>("contact-us");
+    useSubmitContactForm<ContactFormData>("sounds-like-you");
 
   return (
     <>

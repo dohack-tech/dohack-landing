@@ -5,8 +5,8 @@ import FormProviderContext from "../components/forms/form-provider-context";
 import ContactForm from "../components/forms/contact-form";
 import { useTranslation } from "react-i18next";
 
-export default function ContactUs() {
-  const { t } = useTranslation("contactUs");
+export default function SoundsLikeYou() {
+  const { t } = useTranslation("soundsLikeYou");
   return (
     <Section className="py-5 min-h-[100vh] lg:py-0">
       <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:max-w-[804px] lg:mb-[45px]">
@@ -29,6 +29,6 @@ export default function ContactUs() {
   );
 }
 
-ContactUs.getLayout = function getLayout(page: React.ReactNode) {
+SoundsLikeYou.getLayout = function getLayout(page: React.ReactNode) {
   return <Layout simpleNavigation>{page}</Layout>;
 };

@@ -6,7 +6,7 @@ export default function useSubmitContactForm<
         file: FileList;
       }
     | { [key: string]: string }
->(formType: "contact-us" | "budget") {
+>(formType: "sounds-like-you" | "budget") {
   const [isLoading, setIsLoading] = useState(false);
   const [status, setStatus] = useState<"success" | "error" | null>(null);
   function submitContactForm({ file, ...data }: T) {
