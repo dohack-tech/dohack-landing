@@ -1,10 +1,10 @@
-export default function ButtonSubmit({
-  children,
-  light,
-}: {
-  children: React.ReactNode;
+import { ComponentProps } from "react";
+
+interface Props extends ComponentProps<"button"> {
   light?: boolean;
-}) {
+}
+
+export default function ButtonSubmit({ children, light, ...props }: Props) {
   return (
     <button
       type="submit"
@@ -16,6 +16,7 @@ export default function ButtonSubmit({
           ? "bg-[#7A73FF] text-white border-white shadow-white"
           : "bg-white text-black border-black shadow-black"
       }`}
+      {...props}
     >
       {children}
     </button>
