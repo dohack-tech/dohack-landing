@@ -55,7 +55,8 @@ export default async function handler(
     } else {
       res.status(404).send({});
     }
-  } catch {
+  } catch (error) {
+    logger.error(error);
     return res.status(429).send("Too Many Requests");
   }
 }
