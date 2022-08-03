@@ -3,6 +3,7 @@ import ButtonSubmit from "../button-submit";
 import FileInput from "./file-input";
 import { useTranslation } from "react-i18next";
 import { useFormContext } from "react-hook-form";
+import useSubmitContactForm from "./useSubmitContactForm";
 
 interface ContactFormData {
   name: string;
@@ -18,13 +19,13 @@ export default function ContactForm() {
     handleSubmit,
     formState: { errors },
   } = useFormContext<ContactFormData>();
-
-  const onSubmit = (data) => console.log(data);
+  const [submitContactForm] =
+    useSubmitContactForm<ContactFormData>("contact-us");
 
   return (
     <form
       className="w-full max-w-[924px] flex flex-wrap justify-between items-start"
-      onSubmit={handleSubmit(onSubmit)}
+      onSubmit={handleSubmit(submitContactForm)}
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label

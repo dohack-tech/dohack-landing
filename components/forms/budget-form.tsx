@@ -4,6 +4,7 @@ import NumberFormat from "react-number-format";
 import FileInput from "./file-input";
 import { useTranslation } from "react-i18next";
 import { useFormContext, Controller } from "react-hook-form";
+import useSubmitContactForm from "./useSubmitContactForm";
 
 interface BudgetFormData {
   name: string;
@@ -22,13 +23,12 @@ export default function BudgetForm() {
     formState: { errors },
     control,
   } = useFormContext<BudgetFormData>();
-
-  const onSubmit = (data) => console.log(data);
+  const [submitContactForm] = useSubmitContactForm<BudgetFormData>("budget");
 
   return (
     <form
       className="w-full flex flex-wrap justify-between items-start"
-      onSubmit={handleSubmit(onSubmit)}
+      onSubmit={handleSubmit(submitContactForm)}
     >
       <div className="w-full flex justify-between flex-wrap lg:w-[60%]">
         <label
