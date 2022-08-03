@@ -12,6 +12,12 @@ import teamBg1 from "../public/team-bg-1.png";
 import teamBg2 from "../public/team-bg-2.png";
 import teamBg3 from "../public/team-bg-3.png";
 import teamBg4 from "../public/team-bg-4.png";
+
+import lucas from "../public/lucas.png";
+import bautista from "../public/bautista.png";
+import martin from "../public/martin.png";
+import victor from "../public/victor.png";
+
 import dohackSticker from "../public/dohackSticker.png";
 import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
@@ -25,6 +31,7 @@ import CrewComment from "../components/crew-comment";
 import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
+import WindowContainer from "../components/window-container";
 
 const openPositions = [
   { title: "Ruby developer", area: "Engineering" },
@@ -33,6 +40,36 @@ const openPositions = [
   { title: "Product analyst", area: "Product" },
 ];
 
+const crewComments = [
+  {
+    photo: dohackSticker,
+    name: "Lucas Chiariza",
+    role: "Head of Product",
+    message:
+      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+  },
+  {
+    photo: dohackSticker,
+    name: "Lucas Chiariza 2",
+    role: "Head of Product",
+    message:
+      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+  },
+  {
+    photo: dohackSticker,
+    name: "Lucas Chiariza 3",
+    role: "Head of Product",
+    message:
+      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+  },
+  {
+    photo: dohackSticker,
+    name: "Lucas Chiariza 4",
+    role: "Head of Product",
+    message:
+      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+  },
+];
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
   return (
@@ -201,30 +238,15 @@ export default function AboutUs() {
         className="py-20 md:py-28 md:pt-96"
         after={
           <Slider>
-            <CrewComment
-              photo={dohackSticker}
-              name="Lucas Chiariza"
-              role="Head of Product"
-              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
-            />
-            <CrewComment
-              photo={dohackSticker}
-              name="Lucas Chiariza"
-              role="Head of Product"
-              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
-            />{" "}
-            <CrewComment
-              photo={dohackSticker}
-              name="Lucas Chiariza"
-              role="Head of Product"
-              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
-            />{" "}
-            <CrewComment
-              photo={dohackSticker}
-              name="Lucas Chiariza"
-              role="Head of Product"
-              message="I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning."
-            />
+            {crewComments.map(({ photo, name, role, message }) => (
+              <CrewComment
+                key={name}
+                photo={photo}
+                name={name}
+                role={role}
+                message={message}
+              />
+            ))}
           </Slider>
         }
       >
@@ -296,8 +318,8 @@ export default function AboutUs() {
           ))}
         </div>
       </Section>
-      <Section>
-        <div className="font-highlight pb-28 flex flex-row items-start">
+      <Section className="pb-28">
+        <div className="font-highlight pb-16 flex flex-row items-start">
           <div className="flex flex-col">
             <p className="text-[27px]">{t("There is no time to lose,")}</p>
             <p className="text-[40px] -mt-4">{t("we are waiting")}</p>
@@ -306,6 +328,30 @@ export default function AboutUs() {
             <p className="text-[50px] -mb-4">{t("for you")}</p>
             <Image alt="" src="/arrow-right.svg" height={20} width={257} />
           </div>
+        </div>
+        <div className="flex flex-row space-x-8">
+          <WindowContainer>
+            <Image alt="Lucas Chiarizia" src={lucas} width={210} height={365} />
+          </WindowContainer>
+          <WindowContainer>
+            <Image
+              alt="Bautista Blacker"
+              src={bautista}
+              width={210}
+              height={365}
+            />
+          </WindowContainer>
+          <WindowContainer>
+            <Image
+              alt="Martin Craviotto"
+              src={martin}
+              width={210}
+              height={365}
+            />
+          </WindowContainer>
+          <WindowContainer>
+            <Image alt="Victor Cedeño" src={victor} width={210} height={365} />
+          </WindowContainer>
         </div>
       </Section>
     </>
