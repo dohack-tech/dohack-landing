@@ -1,10 +1,5 @@
 import Image from "next/image";
 import Section from "../section";
-import clientSkydropx from "../../public/clientSkydropx.png";
-import clientBID from "../../public/clientBID.png";
-import clientIncrease from "../../public/clientIncrease.png";
-import clientATM from "../../public/clientATM.png";
-import clientSUBE from "../../public/clientSUBE.png";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
@@ -12,24 +7,40 @@ import { useParallax } from "react-scroll-parallax";
 
 const ITEMS = [
   {
-    src: clientSkydropx,
+    src: "/clientCCoins.svg",
+    alt: "ccoins",
+    width: 183,
+    height: 58,
+  },
+  {
+    src: "/clientSkydropx.svg",
     alt: "Skydropx",
+    width: 230,
+    height: 46,
   },
   {
-    src: clientBID,
-    alt: "BID",
-  },
-  {
-    src: clientIncrease,
+    src: "/clientIncrease.svg",
     alt: "Increase",
+    width: 197,
+    height: 45,
   },
   {
-    src: clientATM,
+    src: "/clientATM.svg",
     alt: "ATM",
+    width: 107,
+    height: 39,
   },
   {
-    src: clientSUBE,
+    src: "/clientSUBE.svg",
     alt: "SUBE",
+    width: 100,
+    height: 40,
+  },
+  {
+    src: "/clientMercadoPago.svg",
+    alt: "MercadoPago",
+    width: 170,
+    height: 44,
   },
 ];
 
@@ -53,7 +64,8 @@ export default function HelpingSection() {
               <Image
                 key={item.alt}
                 className="logo-slider-img"
-                width={200}
+                width={item.width}
+                height={item.height}
                 objectFit="contain"
                 src={item.src}
                 alt={item.alt}
@@ -65,7 +77,8 @@ export default function HelpingSection() {
               <Image
                 key={item.alt}
                 className="logo-slider-img"
-                width={200}
+                width={item.width}
+                height={item.height}
                 objectFit="contain"
                 src={item.src}
                 alt={item.alt}
