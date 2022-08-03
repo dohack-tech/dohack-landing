@@ -26,6 +26,13 @@ import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
 
+const openPositions = [
+  { title: "Ruby developer", area: "Engineering" },
+  { title: "Frontend developer", area: "Engineering" },
+  { title: "UX Design SR", area: "Design" },
+  { title: "Product analyst", area: "Product" },
+];
+
 export default function AboutUs() {
   const { t } = useTranslation("aboutUs");
   return (
@@ -280,10 +287,13 @@ export default function AboutUs() {
           {t("Take a look at\nour open positions")}
         </h2>
         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-          <JobPositionItem title="Ruby developer" area="Engineering" />
-          <JobPositionItem title="Frontend developer" area="Engineering" />
-          <JobPositionItem title="UX Design SR" area="Design" />
-          <JobPositionItem title="Product analyst" area="Product" />
+          {openPositions.map(({ title, area }) => (
+            <JobPositionItem
+              key={`${title} ${area}`}
+              title={title}
+              area={area}
+            />
+          ))}
         </div>
       </Section>
       <Section>
