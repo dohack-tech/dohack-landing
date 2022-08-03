@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import NavLinks from "./nav-links";
 import { Parallax } from "react-scroll-parallax";
+import ButtonLink from "./button-link";
 
 export default function Footer() {
   const { t } = useTranslation("footer");
@@ -74,11 +75,9 @@ export default function Footer() {
             <p>{t("Miami 🇺🇸")}​</p>
             <p>{t("Buenos Aires 🇦🇷​")}</p>
           </div>
-          {/* TODO: Placeholder for contact us button */}
-          <div></div>
-          {/* <ButtonLink light href="/contact-us">
+          <ButtonLink light href="/lets-work-together">
             {t("Contact Us 🖖 👽​")}​
-          </ButtonLink> */}
+          </ButtonLink>
         </div>
         <p className="text-xs">{t("Copyright © do|hack|® 2022")}</p>
       </div>

@@ -63,8 +63,8 @@ export default async function handler(
 
 const SUBJECT = (formType: string) =>
   ({
-    "contact-us": "Contact Us",
-    budget: "Budget",
+    "sounds-like-you": "Sounds like you",
+    budget: "Lets Work Together",
   }[formType] || "Unkown Form");
 
 function createFormData(fields: formidable.Fields, files: formidable.Files) {
@@ -79,7 +79,8 @@ function createFormData(fields: formidable.Fields, files: formidable.Files) {
     "text",
     `Name: ${fields.name as string}
 Email: ${fields.email as string}
-Message: ${fields.description as string}`
+Message: ${fields.description as string}
+Budget: ${fields.formType === "budget" ? (fields.budget as string) : "-"}`
   );
   if (files && !(files.file as unknown as File[])?.length) {
     formData.append(
