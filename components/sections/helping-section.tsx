@@ -61,28 +61,28 @@ export default function HelpingSection() {
         <div className="logo-slider py-16 md:pb-60">
           <div className="logo-slider-container">
             {ITEMS.map((item) => (
-              <Image
-                key={item.alt}
-                className="logo-slider-img"
-                width={item.width}
-                height={item.height}
-                objectFit="contain"
-                src={item.src}
-                alt={item.alt}
-              />
+              <div className="logo-slider-img" key={item.alt}>
+                <Image
+                  width={item.width}
+                  height={item.height}
+                  objectFit="contain"
+                  src={item.src}
+                  alt={item.alt}
+                />
+              </div>
             ))}
           </div>
           <div className="logo-slider-container">
             {ITEMS.map((item) => (
-              <Image
-                key={item.alt}
-                className="logo-slider-img"
-                width={item.width}
-                height={item.height}
-                objectFit="contain"
-                src={item.src}
-                alt={item.alt}
-              />
+              <div className="logo-slider-img" key={item.alt}>
+                <Image
+                  width={item.width}
+                  height={item.height}
+                  objectFit="contain"
+                  src={item.src}
+                  alt={item.alt}
+                />
+              </div>
             ))}
           </div>
         </div>
