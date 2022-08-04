@@ -22,7 +22,7 @@ export default function ScrollLink({
   }`;
 
   function renderLink() {
-    if (router.asPath === path) {
+    if (router.route === path) {
       return (
         <Scroll.Link
           className={className}

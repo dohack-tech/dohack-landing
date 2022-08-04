@@ -23,7 +23,7 @@ export default function NavLink({
         <a>
           <svg
             className={`group-hover:block absolute inset-1/2 -translate-x-1/2 -translate-y-1/2 ${
-              router.basePath === href ? "block" : "hidden"
+              router.route === href ? "block" : "hidden"
             }`}
             strokeDasharray="100"
             width="116"
