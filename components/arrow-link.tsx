@@ -1,3 +1,4 @@
+import Link from "next/link";
 import * as Scroll from "react-scroll";
 
 export default function ArrowLink({
@@ -12,7 +13,7 @@ export default function ArrowLink({
   scrollTo?: string;
 }) {
   const finalClassName =
-    "inline-block font-highlight text-highlight text-sm uppercase whitespace-pre origin-top-left transition-transform" +
+    "inline-block font-highlight text-highlight text-sm uppercase whitespace-pre origin-top-left transition-transform " +
     "hover:scale-110 after:font-numans after:text-2xl after:content-['_↗'] after:align-middle cursor-pointer " +
     className;
 
@@ -31,10 +32,9 @@ export default function ArrowLink({
     );
   }
 
-  // TODO: Use next js link
   return (
-    <a href={href} className={finalClassName}>
-      {children}
-    </a>
+    <Link href={href}>
+      <a className={finalClassName}>{children}</a>
+    </Link>
   );
 }
