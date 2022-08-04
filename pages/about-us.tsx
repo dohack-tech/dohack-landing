@@ -239,7 +239,7 @@ export default function AboutUs() {
       <Section
         className="py-20 md:py-28 md:pt-96"
         after={
-          <Slider containerClassName="min-w-min lg:min-w-full">
+          <Slider containerClassName="min-w-fit lg:min-w-full">
             {crewComments.map(({ photo, name, role, message }) => (
               <CrewComment
                 key={name}
