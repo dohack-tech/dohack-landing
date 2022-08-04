@@ -113,7 +113,7 @@ export default function AboutUs() {
         after={
           <div className="absolute bottom-0 right-0 -top-1/4 -z-10 w-1/2 md:w-auto">
             <motion.div
-              animate={{ opacity: [0.7, 1, 0.7] }}
+              animate={{ opacity: [0.3, 1, 0.3] }}
               transition={{
                 duration: 4,
                 repeat: Infinity,
