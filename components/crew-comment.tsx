@@ -15,14 +15,14 @@ export default function CrewComment({
 }) {
   return (
     <WindowContainer className="mr-5" containerClassName="p-6">
-      <p>{message}</p>
-      <div className="flex flex-row space-x-4 items-center">
-        <div className="mt-6">
+      <p className="md:text-sm lg:text-base">{message}</p>
+      <div className="flex flex-col lg:flex-row lg:space-x-4 items-center">
+        <div className="my-6 lg:mb-0">
           <Image width={90} height={90} className="" alt="" src={photo} />
         </div>
         <div className="flex flex-col justify-center">
-          <p className="font-highlight text-xl w-40">{name}</p>
-          <p className="text-[#A0A0A0] text-xl">{role}</p>
+          <p className="font-highlight md:text-xl w-40">{name}</p>
+          <p className="text-[#A0A0A0] md:text-lg lg:text-xl">{role}</p>
         </div>
       </div>
     </WindowContainer>
