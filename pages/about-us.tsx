@@ -368,6 +368,12 @@ export default function AboutUs() {
               "Share what you know! We encarouge monthly talks given by team members to show us what they are passionate about."
             )}
           />
+          {/* <BenefitBox
+            title={t("English\nLessons  🇬🇧​")}
+            body={t(
+              "Weekly English classes to keep a good communication with clients around the world."
+            )}
+          /> */}
           <BenefitBox
             title={t("Office\nDay 💻​")}
             body={t(
