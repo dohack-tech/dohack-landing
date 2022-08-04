@@ -48,6 +48,7 @@ export default function PortfolioSection() {
     [ccoins11, ccoins12, ccoins13].map((image, index) => (
       <div key={`ccoins1${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={107}
           height={231}
@@ -59,6 +60,7 @@ export default function PortfolioSection() {
     [ccoins21, ccoins22, ccoins23, ccoins24].map((image, index) => (
       <div key={`ccoins2${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={107}
           height={231}
@@ -70,6 +72,7 @@ export default function PortfolioSection() {
     [ccoins31, ccoins32, ccoins33].map((image, index) => (
       <div key={`ccoins3${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={371}
           height={202}
@@ -84,6 +87,7 @@ export default function PortfolioSection() {
     [skydropx33].map((image, index) => (
       <div key={`skydropx1${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={410}
           height={229}
@@ -95,6 +99,7 @@ export default function PortfolioSection() {
     [skydropx21, skydropx22, skydropx23].map((image, index) => (
       <div key={`skydropx2${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={409}
           height={230}
@@ -106,6 +111,7 @@ export default function PortfolioSection() {
     [skydropx31, skydropx32, skydropx33].map((image, index) => (
       <div key={`skydropx3${index + 1}`}>
         <Image
+          placeholder="blur"
           alt=""
           width={410}
           height={index === 1 ? 388 : 229}
@@ -142,10 +148,10 @@ export default function PortfolioSection() {
             image={
               <div className="flex flex-row">
                 <Parallax translateY={[-50, 50]} rotate={[-10, 10]}>
-                  <Image alt="" src={pezo1} />
+                  <Image placeholder="blur" alt="" src={pezo1} />
                 </Parallax>
                 <Parallax translateY={[50, -50]} rotate={[-10, 10]}>
-                  <Image alt="" src={pezo2} />
+                  <Image placeholder="blur" alt="" src={pezo2} />
                 </Parallax>
               </div>
             }
@@ -165,6 +171,7 @@ export default function PortfolioSection() {
                   rotate={[-10, 30]}
                 >
                   <Image
+                    placeholder="blur"
                     alt=""
                     width={505}
                     height={474}
@@ -178,6 +185,7 @@ export default function PortfolioSection() {
                   rotate={[30, -30]}
                 >
                   <Image
+                    placeholder="blur"
                     alt=""
                     width={415}
                     height={327}
@@ -191,6 +199,7 @@ export default function PortfolioSection() {
                   rotate={[20, -20]}
                 >
                   <Image
+                    placeholder="blur"
                     alt=""
                     width={533}
                     height={414}
@@ -204,6 +213,7 @@ export default function PortfolioSection() {
                   rotate={[10, -10]}
                 >
                   <Image
+                    placeholder="blur"
                     alt=""
                     width={479}
                     height={212}
@@ -280,6 +290,7 @@ export default function PortfolioSection() {
                 <div className="absolute inset-10">
                   <Parallax scale={[-0.5, 1.5]} opacity={[-0.5, 1.5]}>
                     <Image
+                      placeholder="blur"
                       alt=""
                       width={464}
                       height={413}
