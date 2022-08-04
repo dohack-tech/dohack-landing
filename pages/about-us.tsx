@@ -18,6 +18,12 @@ import bautista from "../public/bautista.png";
 import martin from "../public/martin.png";
 import victor from "../public/victor.png";
 
+import avatarLucas from "../public/avatarLucas.png";
+import avatarBautista from "../public/avatarBautista.png";
+import avatarVictor from "../public/avatarVictor.png";
+import avatarMartin from "../public/avatarMartin.png";
+import avatarOriana from "../public/avatarOriana.png";
+
 import dohackSticker from "../public/dohackSticker.png";
 import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
@@ -42,32 +48,39 @@ const openPositions = [
 
 const crewComments = [
   {
-    photo: dohackSticker,
+    photo: avatarLucas,
     name: "Lucas Chiariza",
-    role: "Head of Product",
+    role: "Product Leader",
     message:
-      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+      "When you work at do hack you are priciple motivated by the challenges your are trying to achive, but more importat by people you have arround who motivated you to jump to your next level.",
   },
   {
-    photo: dohackSticker,
-    name: "Lucas Chiariza 2",
-    role: "Head of Product",
+    photo: avatarBautista,
+    name: "Bautista Blacker",
+    role: "Technical Leader",
     message:
-      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+      "In DoHack you will find the perfect combination between friendship and professionalism. Every project its taken seriously, every step on the way is tried to be done perfectly, but above all, not forgetting to enjoy the ride.",
   },
   {
-    photo: dohackSticker,
-    name: "Lucas Chiariza 3",
-    role: "Head of Product",
+    photo: avatarVictor,
+    name: "Victor Cedeño",
+    role: "Technical Leader",
     message:
-      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+      "When you work at DoHack, you will find the perfect group to improve your skills, an open group with an incredible human quality and the technical potential to take us to the next level.",
   },
   {
-    photo: dohackSticker,
-    name: "Lucas Chiariza 4",
-    role: "Head of Product",
+    photo: avatarMartin,
+    name: "Martin Craviotto",
+    role: "Technical Leader",
     message:
-      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using last techs and we are always learning.",
+      "As a DoHacker I see in first person how a great culture is built. Being able to work with such talented people from around the world, sharing different cultures, is being reflected in our ability to build great products for the best companies in the industry.",
+  },
+  {
+    photo: avatarOriana,
+    name: "Oriana Gumiel",
+    role: "Product",
+    message:
+      "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using the latest techs and we are always learning.",
   },
 ];
 export default function AboutUs() {
@@ -239,7 +252,7 @@ export default function AboutUs() {
       <Section
         className="py-20 md:py-28 md:pt-96"
         after={
-          <Slider containerClassName="min-w-fit lg:min-w-full">
+          <Slider containerClassName="min-w-fit">
             {crewComments.map(({ photo, name, role, message }) => (
               <CrewComment
                 key={name}

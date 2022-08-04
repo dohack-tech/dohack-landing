@@ -17,7 +17,10 @@ export default function WindowContainer({
   ...props
 }: Props) {
   return (
-    <div className={`border border-white ${className}`} {...props}>
+    <div
+      className={`flex flex-col border border-white ${className}`}
+      {...props}
+    >
       <div className="flex flex-row p-2 bg-white items-center justify-between">
         <div className="flex flex-row space-x-1">
           <div className="h-2 w-2 rounded-full border border-black "></div>
@@ -26,7 +29,7 @@ export default function WindowContainer({
         </div>
         <Image src={videoIcon} alt="" />
       </div>
-      <div className="flex flex-col md:flex-row">
+      <div className="flex flex-col flex-1 md:flex-row">
         <div
           className={`m-auto w-full h-full p-2 relative ${containerClassName}`}
         >
