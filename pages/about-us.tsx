@@ -268,7 +268,85 @@ export default function AboutUs() {
           height={83}
         />
       </Section>
-      <Section className="py-20 md:py-28">
+      <Section
+        className="py-20 md:py-28"
+        after={
+          <Slider>
+            <div>
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div>
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div>
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div>
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div>
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div className="hidden md:block">
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div className="hidden md:block">
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div className="hidden md:block">
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+            <div className="hidden md:block">
+              <Image
+                alt={t("")}
+                src="/hiring-red.svg"
+                width={250}
+                height={44}
+              />
+            </div>
+          </Slider>
+        }
+      >
         <h2 className="font-highlight text-8xl pb-10">{t("Why join us?")}</h2>
         <p>{t("We love to keep our team happy, thats why,")}</p>
         <p className="mb-12">
@@ -321,15 +399,19 @@ export default function AboutUs() {
       <Section className="pb-28">
         <div className="font-highlight pb-16 flex flex-row items-start">
           <div className="flex flex-col">
-            <p className="text-[27px]">{t("There is no time to lose,")}</p>
-            <p className="text-[40px] -mt-4">{t("we are waiting")}</p>
+            <p className="text-xl md:text-[27px]">
+              {t("There is no time to lose,")}
+            </p>
+            <p className="text-3xl md:text-[40px] md:-mt-4">
+              {t("we are waiting")}
+            </p>
           </div>
           <div className="flex flex-col">
-            <p className="text-[50px] -mb-4">{t("for you")}</p>
+            <p className="text-5xl md:text-[50px] md:-mb-4">{t("for you")}</p>
             <Image alt="" src="/arrow-right.svg" height={20} width={257} />
           </div>
         </div>
-        <div className="flex flex-row space-x-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <WindowContainer>
             <Image alt="Lucas Chiarizia" src={lucas} width={210} height={365} />
           </WindowContainer>
