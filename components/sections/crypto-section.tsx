@@ -41,7 +41,7 @@ export default function CryptoSection() {
         <Image src={exp} alt="" />
       </Parallax>
       {/* <ButtonLink href="/blockchain">{t("View More")}</ButtonLink> */}
-      <div className="pt-24 md:pb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+      <div className="pt-24 w-full md:pb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
         <ProjectBox
           title={t("White Label Exchange Development")}
           body={t(

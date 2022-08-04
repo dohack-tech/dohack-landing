@@ -136,8 +136,8 @@ export default function PortfolioSection() {
           <span className="font-highlight text-highlight">{t("projects")}</span>
         </p>
       </Parallax>
-      <div className="flex flex-col md:flex-row md:space-x-20">
-        <div className="flex flex-col space-y-10">
+      <div className="flex flex-col md:flex-row md:space-x-[50px]">
+        <div className="flex flex-col space-y-[50px]">
           <PortfolioItem
             image={
               <div className="flex flex-row">
@@ -221,7 +221,7 @@ export default function PortfolioSection() {
             )}
           />
         </div>
-        <div className="flex flex-col space-y-10 pt-10 md:pt-40">
+        <div className="flex flex-col space-y-[50px] pt-[50px] md:pt-40">
           <PortfolioItem
             image={
               <div className="flex flex-row">
