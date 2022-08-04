@@ -80,11 +80,13 @@ export default function AboutUs() {
             <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
             <p className="text-4xl md:text-6xl">
               {t("Great work ")}
-              <span className="text-2xl md:text-4xl">{t("there is a")}</span>
+              <span className="block md:inline text-2xl md:text-4xl">
+                {t("there is a")}
+              </span>
             </p>
           </Appear>
           <Appear from="bottom">
-            <p className="text-highlight text-5xl md:text-8xl -mt-4 md:-mt-7">
+            <p className="text-highlight text-5xl md:text-8xl md:-mt-7">
               {t("great team")}
             </p>
           </Appear>
@@ -130,7 +132,7 @@ export default function AboutUs() {
           </div>
         }
       >
-        <div className="relative flex flex-row items-end space-x-4">
+        <div className="relative flex flex-col md:flex-row items-center md:items-end space-y-20 md:space-y-0 md:space-x-4">
           <div>
             <Parallax
               rotate={[-20, -15]}
@@ -180,7 +182,7 @@ export default function AboutUs() {
                   <p className="text-3xl md:text-[55px] leading-tight">
                     {t("We are")}
                   </p>
-                  <p className="text-3xl md:text-[38px]">{t("convinced")}</p>
+                  <p className="text-2xl md:text-[38px]">{t("convinced")}</p>
                 </div>
                 <div className="p-1 m-auto">
                   <Image src={team2} alt="" width={270} height={250} />
@@ -197,12 +199,12 @@ export default function AboutUs() {
                 </div>
               </div>
             </div>
-            <p className="text-highlight text-[45px] md:text-[55px] leading-none">
+            <p className="text-highlight text-[36px] md:text-[55px] leading-none">
               {t("extraordinary")}
             </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[30px] md:text-[55px] leading-none">
+                <p className="text-highlight text-[18px] md:text-[55px] leading-none">
                   {t("results")}
                 </p>
                 <p className="text-[30px] md:text-[51px] leading-none">
@@ -213,7 +215,7 @@ export default function AboutUs() {
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-highlight text-[80px] md:text-[105px] -mt-5 z-10 leading-none">
+            <p className="text-highlight text-[65px] md:text-[105px] -mt-5 z-10 leading-none">
               {t("passion")}
             </p>
           </div>
@@ -257,7 +259,7 @@ export default function AboutUs() {
             imageAClassName="blend-"
           />
         </div>
-        <h2 className="font-highlight whitespace-pre text-4xl">
+        <h2 className="font-highlight whitespace-pre-line text-4xl">
           {t("What's the crew saying\nabout working at")}
         </h2>
         <Image
