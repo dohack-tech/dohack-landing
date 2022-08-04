@@ -269,9 +269,9 @@ export default function AboutUs() {
         />
       </Section>
       <Section
-        className="py-20 md:py-28"
+        className="pt-20 md:pt-28"
         after={
-          <Slider>
+          <Slider className="pb-10 md:pb-12">
             <div>
               <Image
                 alt={t("")}
@@ -382,7 +382,7 @@ export default function AboutUs() {
           />
         </div>
       </Section>
-      <Section id="open-positions">
+      <Section id="open-positions" className="pb-20 md:pb-28">
         <h2 className="font-highlight uppercase whitespace-pre text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
           {t("Take a look at\nour open positions")}
         </h2>
