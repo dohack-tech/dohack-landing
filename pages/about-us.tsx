@@ -391,7 +391,7 @@ export default function AboutUs() {
         </div>
       </Section>
       <Section id="open-positions" className="pb-20 md:pb-28">
-        <h2 className="font-highlight uppercase whitespace-pre text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+        <h2 className="font-highlight uppercase whitespace-pre-line text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
           {t("Take a look at\nour open positions")}
         </h2>
         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
