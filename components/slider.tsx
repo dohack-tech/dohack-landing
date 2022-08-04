@@ -11,10 +11,18 @@ export default function Slider({
 }) {
   return (
     <div className={`logo-slider py-16 ${className}`}>
-      <div className={`logo-slider-container min-w-full ${containerClassName}`}>
+      <div
+        className={`logo-slider-container ${
+          containerClassName || "min-w-full"
+        }`}
+      >
         {children}
       </div>
-      <div className={`logo-slider-container min-w-full ${containerClassName}`}>
+      <div
+        className={`logo-slider-container ${
+          containerClassName || "min-w-full"
+        }`}
+      >
         {children}
       </div>
     </div>
