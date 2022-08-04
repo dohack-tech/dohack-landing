@@ -5,6 +5,7 @@ import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
 import Slider from "../slider";
 import { useParallax } from "react-scroll-parallax";
+import ArrowLink from "../arrow-link";
 
 const ITEMS = [
   {
@@ -94,6 +95,9 @@ export default function HelpingSection() {
       </h2>
       <p>{t("to build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
+      <ArrowLink className="md:hidden mt-4" href="/about-us">
+        {t("Know more about us!")}
+      </ArrowLink>
     </Section>
   );
 }

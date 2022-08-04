@@ -34,6 +34,7 @@ import skydropx23 from "../../public/portfolio/skydropx-2-3.png";
 import skydropx31 from "../../public/portfolio/skydropx-3-1.png";
 import skydropx32 from "../../public/portfolio/skydropx-3-2.png";
 import skydropx33 from "../../public/portfolio/skydropx-3-3.png";
+import ArrowLink from "../arrow-link";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
@@ -131,11 +132,14 @@ export default function PortfolioSection() {
       </h2>
       <Parallax translateY={[20, -60]}>
         <p>{t("The best way to tell what we do")}</p>
-        <p className="mb-24">
+        <p className="mb-1">
           {t("is through our ")}
           <span className="font-highlight text-highlight">{t("projects")}</span>
         </p>
       </Parallax>
+      <ArrowLink className="md:hidden mb-24" href="/lets-work-together">
+        {t("Work with us!")}
+      </ArrowLink>
       <div className="flex flex-col md:flex-row md:space-x-[50px]">
         <div className="flex flex-col space-y-[50px]">
           <PortfolioItem
