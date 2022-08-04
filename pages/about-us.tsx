@@ -209,11 +209,11 @@ export default function AboutUs() {
                   {t("without")}
                 </p>
               </div>
-              <div className="p-1 pr-3 m-auto">
+              <div className="p-1 pr-3 m-auto z-0">
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-highlight text-[80px] md:text-[105px] -mt-5 leading-none">
+            <p className="text-highlight text-[80px] md:text-[105px] -mt-5 z-10 leading-none">
               {t("passion")}
             </p>
           </div>
@@ -397,14 +397,12 @@ export default function AboutUs() {
         </div>
       </Section>
       <Section className="pb-28">
-        <div className="font-highlight pb-16 flex flex-row items-start">
+        <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
           <div className="flex flex-col">
             <p className="text-xl md:text-[27px]">
               {t("There is no time to lose,")}
             </p>
-            <p className="text-3xl md:text-[40px] md:-mt-4">
-              {t("we are waiting")}
-            </p>
+            <p className="text-3xl md:text-[40px]">{t("we are waiting")}</p>
           </div>
           <div className="flex flex-col">
             <p className="text-5xl md:text-[50px] md:-mb-4">{t("for you")}</p>

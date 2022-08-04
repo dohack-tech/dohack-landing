@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import styles from "./nav-link.module.css";
+import { useRouter } from "next/router";
 
 export default function NavLink({
   children,
@@ -11,7 +12,7 @@ export default function NavLink({
   href: string;
   light?: boolean;
 }) {
-  // TODO: Use next js link
+  const router = useRouter();
   return (
     <li
       className={`group p-1 relative flex items-center cursor-pointer ${
@@ -21,7 +22,9 @@ export default function NavLink({
       <Link href={href}>
         <a>
           <svg
-            className="hidden group-hover:block absolute inset-1/2 -translate-x-1/2 -translate-y-1/2"
+            className={`group-hover:block absolute inset-1/2 -translate-x-1/2 -translate-y-1/2 ${
+              router.asPath === href ? "block" : "hidden"
+            }`}
             strokeDasharray="100"
             width="116"
             height="54"

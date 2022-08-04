@@ -58,7 +58,7 @@ export default function HelpingSection() {
     <Section
       id="about"
       after={
-        <Slider>
+        <Slider className="md:pb-60">
           {ITEMS.map((item) => (
             <div className="logo-slider-img" key={item.alt}>
               <Image
