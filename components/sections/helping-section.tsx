@@ -93,7 +93,7 @@ export default function HelpingSection() {
           </span>
         </span>
       </h2>
-      <p>{t("to build products that are simple,")}</p>
+      <p>{t("build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
       <ArrowLink className="md:hidden mt-4" href="/about-us">
         {t("Know more about us!")}

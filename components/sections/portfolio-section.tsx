@@ -131,7 +131,7 @@ export default function PortfolioSection() {
         </span>
       </h2>
       <Parallax translateY={[20, -60]}>
-        <p>{t("The best way to tell what we do")}</p>
+        <p>{t("The best way to show what we do")}</p>
         <p className="mb-1">
           {t("is through our ")}
           <span className="font-highlight text-highlight">{t("projects")}</span>

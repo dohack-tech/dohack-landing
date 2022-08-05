@@ -45,7 +45,7 @@ export default function CryptoSection() {
         <ProjectBox
           title={t("White Label Exchange Development")}
           body={t(
-            "Smart trading underpinned by powerful trading engine. Our strategically designed services cater the need for differents exchange development."
+            "Smart trading underpinned by powerful trading engine. Our strategically designed services cater the need for different exchange development."
           )}
           action={t("Let's go!")}
         />
@@ -73,7 +73,7 @@ export default function CryptoSection() {
         <ProjectBox
           title={t("P2P lending platform development")}
           body={t(
-            "Our blockchain developmentoffers a white label P2P lending platform, enriched with market-leading features."
+            "Our blockchain development offers a white label P2P lending platform, enriched with market-leading features."
           )}
           action={t("OMG go go go!")}
         />
