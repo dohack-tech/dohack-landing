@@ -17,12 +17,12 @@ export default function CryptoSection() {
   return (
     <Section className="items-start z-10 pb-20 md:pb-40" id="blockchain">
       <h2 className="font-highlight">
-        <span ref={parallaxFirst.ref} className="block text-5xl md:text-7xl">
+        <span ref={parallaxFirst.ref} className="block text-[12vw] md:text-7xl">
           {t("Blockchain")}
         </span>
         <span className="block" ref={parallaxSecond.ref}>
           <span className="text-highlight text-7xl md:text-8xl">{t("&")}</span>
-          <span className="text-5xl md:text-7xl">{t("Crypto")}</span>
+          <span className="text-[14vw] md:text-7xl">{t("Crypto")}</span>
         </span>
       </h2>
       <p className="font-highlight text-highlight">

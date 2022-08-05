@@ -85,10 +85,10 @@ export default function HelpingSection() {
           {t("We enjoy")}
         </span>
         <span ref={parallaxSecond.ref} className="block">
-          <span className="block text-highlight text-6xl md:text-8xl">
+          <span className="block text-highlight text-[15vw] md:text-8xl">
             {t("Helping")}
           </span>
-          <span className="block text-5xl md:text-6xl max-w-sm">
+          <span className="block text-[14vw] md:text-6xl max-w-sm">
             {t("startups and industry leaders")}
           </span>
         </span>

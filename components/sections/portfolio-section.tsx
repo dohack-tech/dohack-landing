@@ -120,12 +120,12 @@ export default function PortfolioSection() {
   return (
     <Section id="projects">
       <h2 className="font-highlight">
-        <span ref={parallaxFirst.ref} className="block text-6xl md:text-7xl">
+        <span ref={parallaxFirst.ref} className="block text-[15vw] md:text-7xl">
           {t("Take a look at")}
         </span>
         <span
           ref={parallaxSecond.ref}
-          className="block text-highlight text-8xl md:text-[9rem] leading-none"
+          className="block text-highlight text-[22vw] md:text-[9rem] leading-none"
         >
           {t("our work")}
         </span>
