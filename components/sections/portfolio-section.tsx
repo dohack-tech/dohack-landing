@@ -155,7 +155,7 @@ export default function PortfolioSection() {
             }
             imageClassName="bg-[#453BD6]"
             textClassName="bg-[#292298]"
-            name={t("PEZO Dominicana ​🤑​")}
+            name={t("PZO Dominicana ​🤑​")}
             description={t(
               "We provide employees in the Dominican Republic with a simple way to access their salaries in advance, generating a positive impact on their personal economy and the economy of the country."
             )}
