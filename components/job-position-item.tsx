@@ -12,7 +12,7 @@ export default function JobPositionItem({
   return (
     <div className="border border-white p-5">
       <p className="font-highlight text-xl">{title}</p>
-      <div className="flex flex-row flex-1 items-end justify-between">
+      <div className="flex flex-col md:flex-row flex-1 items-start md:items-end justify-between">
         <p className="text-[#A0A0A0]">#{area}</p>
         <ArrowLink href="/sounds-like-you">{t("Sounds like me!")}</ArrowLink>
       </div>

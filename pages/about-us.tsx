@@ -409,7 +409,7 @@ export default function AboutUs() {
         </div>
       </Section>
       <Section id="open-positions" className="pb-20 md:pb-28">
-        <h2 className="font-highlight uppercase whitespace-pre-line text-5xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+        <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
           {t("Take a look at\nour open positions")}
         </h2>
         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -425,13 +425,15 @@ export default function AboutUs() {
       <Section className="pb-28">
         <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
           <div className="flex flex-col">
-            <p className="text-xl md:text-[27px]">
+            <p className="text-[6vw] md:text-[27px]">
               {t("There is no time to lose,")}
             </p>
-            <p className="text-3xl md:text-[40px]">{t("we are waiting")}</p>
+            <p className="text-[8vw] md:text-[40px]">{t("we are waiting")}</p>
           </div>
           <div className="flex flex-col">
-            <p className="text-5xl md:text-[50px] md:-mb-4">{t("for you")}</p>
+            <p className="text-[15vw] leading-tight md:text-[50px] md:-mb-4">
+              {t("for you")}
+            </p>
             <Image alt="" src="/arrow-right.svg" height={20} width={257} />
           </div>
         </div>
