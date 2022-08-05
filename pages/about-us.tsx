@@ -197,10 +197,10 @@ export default function AboutUs() {
             <div className="flex flex-row">
               <div className="flex flex-col">
                 <div className="p-1 flex flex-1 flex-col justify-between">
-                  <p className="text-3xl md:text-[55px] leading-tight">
+                  <p className="text-[8vw] md:text-[55px] leading-tight">
                     {t("We are")}
                   </p>
-                  <p className="text-2xl md:text-[38px]">{t("convinced")}</p>
+                  <p className="text-[5vw] md:text-[38px]">{t("convinced")}</p>
                 </div>
                 <div className="p-1 m-auto">
                   <Image src={team2} alt="" width={270} height={250} />
@@ -211,29 +211,29 @@ export default function AboutUs() {
                   <Image src={team1} alt="" width={270} height={87} />
                 </div>
                 <div className="p-1 flex flex-1 flex-col items-start justify-around">
-                  <p className="text-6xl md:text-[80px]">{t("that")}</p>
-                  <p className="text-5xl md:text-[64px]">{t("there")}</p>
-                  <p className="text-5xl md:text-[54px]">{t("are no")}</p>
+                  <p className="text-[10vw] md:text-[80px]">{t("that")}</p>
+                  <p className="text-[8vw] md:text-[64px]">{t("there")}</p>
+                  <p className="text-[8vw] md:text-[54px]">{t("are no")}</p>
                 </div>
               </div>
             </div>
-            <p className="text-highlight text-[36px] md:text-[55px] leading-none">
+            <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
               {t("extraordinary")}
             </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[18px] md:text-[55px] leading-none">
+                <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
                   {t("results")}
                 </p>
-                <p className="text-[30px] md:text-[51px] leading-none">
+                <p className="text-[7vw] md:text-[51px] leading-none">
                   {t("without")}
                 </p>
               </div>
-              <div className="p-1 pr-3 m-auto z-0">
+              <div className="flex-1 p-1 pr-3 m-auto z-0">
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-highlight text-[65px] md:text-[105px] -mt-5 z-10 leading-none">
+            <p className="text-highlight text-[15vw] md:text-[105px] -mt-5 z-10 leading-none">
               {t("passion")}
             </p>
           </div>
