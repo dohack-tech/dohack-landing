@@ -8,11 +8,13 @@ export default function VideoWindow({
   preview,
   videoSrc,
   children,
+  priority,
 }: {
   className?: string;
   preview?: ComponentProps<typeof Image>["src"];
   videoSrc?: string;
   children?: React.ReactNode;
+  priority?: boolean;
 }) {
   const [videoPlayed, setVideoPlayed] = useState(false);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -49,6 +51,7 @@ export default function VideoWindow({
         objectFit="fill"
         layout="responsive"
         src={preview}
+        priority={priority}
         alt=""
       />
     </WindowContainer>

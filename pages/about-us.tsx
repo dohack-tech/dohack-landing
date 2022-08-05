@@ -109,7 +109,12 @@ export default function AboutUs() {
           {t("achived when we all work ")}
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
-        <VideoWindow className="w-full" preview={team} videoSrc="team.mp4">
+        <VideoWindow
+          className="w-full"
+          preview={team}
+          priority
+          videoSrc="team.mp4"
+        >
           <div className="flex flex-col items-start justify-center p-9 pr-16">
             <h3 className="font-highlight text-xl">{t("Our Culture")}</h3>
             <p className="w-80 mb-4">
