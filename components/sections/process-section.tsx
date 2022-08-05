@@ -26,19 +26,19 @@ export default function ProcessSection() {
         <h2 className="font-highlight">
           <span
             ref={parallaxFirst.ref}
-            className="block text-[2.4rem] md:text-7xl"
+            className="block text-[15vw] md:text-7xl"
           >
             {t("Product")}
           </span>
           <span
             ref={parallaxSecond.ref}
-            className="block text-highlight text-[2.5rem] md:text-[5.2rem] lg:text-[6.5rem] leading-none"
+            className="block text-highlight text-[10vw] md:text-[5.2rem] lg:text-[6.5rem] leading-none"
           >
             {t("development")}
           </span>
           <span
             ref={parallaxThird.ref}
-            className="block text-[2.4rem] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
+            className="block text-[14vw] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
           >
             {t("process")}
           </span>

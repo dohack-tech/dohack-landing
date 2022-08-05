@@ -120,12 +120,12 @@ export default function PortfolioSection() {
   return (
     <Section id="projects">
       <h2 className="font-highlight">
-        <span ref={parallaxFirst.ref} className="block text-6xl md:text-7xl">
+        <span ref={parallaxFirst.ref} className="block text-[15vw] md:text-7xl">
           {t("Take a look at")}
         </span>
         <span
           ref={parallaxSecond.ref}
-          className="block text-highlight text-8xl md:text-[9rem] leading-none"
+          className="block text-highlight text-[22vw] md:text-[9rem] leading-none"
         >
           {t("our work")}
         </span>
@@ -155,7 +155,7 @@ export default function PortfolioSection() {
             }
             imageClassName="bg-[#453BD6]"
             textClassName="bg-[#292298]"
-            name={t("PEZO Dominicana ​🤑​")}
+            name={t("PZO Dominicana ​🤑​")}
             description={t(
               "We provide employees in the Dominican Republic with a simple way to access their salaries in advance, generating a positive impact on their personal economy and the economy of the country."
             )}
