@@ -3,7 +3,9 @@ import Section from "../section";
 import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
+import Slider from "../slider";
 import { useParallax } from "react-scroll-parallax";
+import ArrowLink from "../arrow-link";
 
 const ITEMS = [
   {
@@ -55,43 +57,27 @@ export default function HelpingSection() {
 
   return (
     <Section
-      className="z-10"
       id="about"
       after={
-        <div className="logo-slider py-16 md:pb-60">
-          <div className="logo-slider-container">
-            {ITEMS.map((item) => (
-              <div className="logo-slider-img" key={item.alt}>
-                <Image
-                  width={item.width}
-                  height={item.height}
-                  objectFit="contain"
-                  src={item.src}
-                  alt={item.alt}
-                />
-              </div>
-            ))}
-          </div>
-          <div className="logo-slider-container">
-            {ITEMS.map((item) => (
-              <div className="logo-slider-img" key={item.alt}>
-                <Image
-                  width={item.width}
-                  height={item.height}
-                  objectFit="contain"
-                  src={item.src}
-                  alt={item.alt}
-                />
-              </div>
-            ))}
-          </div>
-        </div>
+        <Slider className="md:pb-60">
+          {ITEMS.map((item) => (
+            <div className="logo-slider-img" key={item.alt}>
+              <Image
+                width={item.width}
+                height={item.height}
+                objectFit="contain"
+                src={item.src}
+                alt={item.alt}
+              />
+            </div>
+          ))}
+        </Slider>
       }
     >
       <div className="absolute left-1/3 top-5">
         <Image alt="" src={apolloStatueHeadClose} />
         <div className="absolute -right-10 top-20">
-          <Image className="" alt="" src={dohackSticker} />
+          <Image alt="" src={dohackSticker} />
         </div>
       </div>
       <h2 className="font-highlight">
@@ -107,8 +93,11 @@ export default function HelpingSection() {
           </span>
         </span>
       </h2>
-      <p>{t("to build products that are simple,")}</p>
+      <p>{t("build products that are simple,")}</p>
       <p>{t("beautiful, and easy to use.")}</p>
+      <ArrowLink className="md:hidden mt-4" href="/about-us">
+        {t("Know more about us!")}
+      </ArrowLink>
     </Section>
   );
 }

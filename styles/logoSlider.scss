@@ -1,11 +1,5 @@
 .logo-slider {
-  $min-image-size: 50px;
-  $max-image-size: 00px;
-
-  --image-size: #{$max-image-size};
-
   overflow: hidden;
-  // max-width: 900px;
   width: 100%;
   margin: 0 auto;
   position: relative;
@@ -20,13 +14,10 @@
     position: relative;
     animation: marquee 10s linear infinite;
     justify-content: space-around;
-    min-width: 100%;
   }
 
   .logo-slider-img {
     display: block;
-    min-width: var(--image-size);
-    height: var(--image-size);
     margin: 0 1vw;
   }
 
@@ -44,11 +35,6 @@
       rgba(black, 0) calc(100% - 80px),
       black
     );
-  }
-
-  @media (max-width: 900px) {
-    --image-size: #{$min-image-size};
-    --image-size: min(max(#{$min-image-size}, 10vw), #{$max-image-size});
   }
 }
 

@@ -15,7 +15,7 @@ export default function GlitchedImage({
 }) {
   return (
     <Appear
-      margin="-40%"
+      margin="-25%"
       className={`relative opacity-50 mix-blend-hard-light overflow-hidden ${containerClassName}`}
     >
       <Image

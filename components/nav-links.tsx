@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import NavLink from "./nav-link";
 import ButtonLink from "./button-link";
 import ScrollLink from "./scroll-link";
 
@@ -19,18 +20,18 @@ export default function NavLinks({
       <ul
         className={`mt-8 md:mt-0 flex flex-wrap flex-row space-x-16 ${className}`}
       >
-        <ScrollLink light={light} href="projects">
+        <ScrollLink light={light} href="projects" path="/">
           {t("Projects")}
         </ScrollLink>
-        <ScrollLink light={light} href="blockchain">
+        <ScrollLink light={light} href="blockchain" path="/">
           {t("Blockchain")}
         </ScrollLink>
-        <ScrollLink light={light} href="about">
-          {t("About Us")}
-        </ScrollLink>
-        <ScrollLink light={light} href="academy">
+        <ScrollLink light={light} href="academy" path="/">
           {t("Academy")}
         </ScrollLink>
+        <NavLink light={light} href="/about-us">
+          {t("About Us")}
+        </NavLink>
         {children}
       </ul>
     )
