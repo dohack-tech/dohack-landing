@@ -6,7 +6,7 @@ import "../styles/glitchAnimation.scss";
 import "../styles/logoSlider.scss";
 import "../config/i18n";
 
-const GA_MEASUREMENT_ID = process.env.GA_MEASUREMENT_ID;
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
 function MyApp({ Component, pageProps }) {
   const getLayout = Component.getLayout || ((page) => page);
