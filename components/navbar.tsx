@@ -1,18 +1,32 @@
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
+import useOnClickOutside from "./useOnClickOutside";
 
 export default function NavBar() {
-  const [isNavBarOpen, setIsNavBarOpen] = useState(true);
+  const navBarRef = useRef();
+  const [isNavBarOpen, setIsNavBarOpen] = useState(false);
+
+  useOnClickOutside(() => setIsNavBarOpen(false), navBarRef);
 
   const { t } = useTranslation("navbar");
   return (
-    <nav className="max-w-7xl m-auto flex flex-1 flex-col items-center md:flex-row p-6 pl-10 justify-between">
-      <button role="button" onClick={() => setIsNavBarOpen(true)}>
-        =
+    <nav className="relative max-w-7xl m-auto flex flex-1 flex-row items-center p-6 pl-10 justify-center md:justify-between">
+      <button
+        className="absolute md:hidden left-4 m-auto"
+        role="button"
+        onClick={() => setIsNavBarOpen(true)}
+      >
+        <Image
+          className="fill-white"
+          alt={t("Open navigation menu")}
+          src="/icons/menu.svg"
+          width={24}
+          height={24}
+        />
       </button>
       <Link href="/">
         <a>
@@ -28,13 +42,27 @@ export default function NavBar() {
       <div
         className={`transition-all duration-500 ${
           isNavBarOpen ? "left-0" : "-left-full"
-        } fixed top-0 bottom-0 p-6 bg-black z-50`}
+        } fixed top-0 bottom-0 p-6 bg-black z-50 shadow-md md:block`}
+        ref={navBarRef}
       >
         <button role="button" onClick={() => setIsNavBarOpen(false)}>
-          X
+          <Image
+            className="fill-white"
+            alt={t("Close navigation menu")}
+            src="/icons/window-close.svg"
+            width={24}
+            height={24}
+          />
         </button>
         <NavLinks
-          className="flex-col items-start space-y-10 space-x-0" /* classNameDesktop="hidden md:flex" */
+          className="flex flex-col items-start space-y-10 space-x-0"
+          onMouseUp={(event) => {
+            if (
+              (event.target as HTMLInputElement)?.tagName.toLowerCase() !== "ul"
+            ) {
+              setIsNavBarOpen(false);
+            }
+          }}
         >
           <li className="pt-20">
             <ButtonLink href="/lets-work-together">
