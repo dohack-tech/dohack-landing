@@ -54,6 +54,7 @@ export default function NavBar() {
           }
         }}
         dragConstraints={{ left: -200, right: 0 }}
+        dragMomentum={false}
         dragElastic={false}
         className={`bg-black transition-all duration-500 ${
           isNavBarOpen ? "left-0" : "-left-full"
