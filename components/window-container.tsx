@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ComponentProps, useRef, useState } from "react";
-import videoIcon from "../public/videoIcon.png";
+import videoIcon from "../public/videoIcon.svg";
 
 interface Props extends ComponentProps<"div"> {
   className?: string;
