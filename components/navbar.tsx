@@ -14,9 +14,9 @@ export default function NavBar() {
 
   const { t } = useTranslation("navbar");
   return (
-    <nav className="relative max-w-7xl m-auto flex flex-1 flex-row items-center p-6 pl-10 justify-center md:justify-between">
+    <nav className="relative max-w-7xl m-auto flex flex-1 flex-row items-center p-6 pl-10 justify-center sm:justify-between">
       <button
-        className="absolute md:hidden left-4 m-auto"
+        className="absolute sm:hidden left-4 m-auto"
         role="button"
         onClick={() => setIsNavBarOpen(true)}
       >
@@ -40,14 +40,17 @@ export default function NavBar() {
         </a>
       </Link>
       <div
-        className={`transition-all duration-500 ${
+        className={`bg-black transition-all duration-500 ${
           isNavBarOpen ? "left-0" : "-left-full"
-        } fixed top-0 bottom-0 p-6 bg-black z-50 shadow-md md:block`}
+        } fixed sm:relative sm:flex top-0 bottom-0 sm:inset-auto z-50 sm:z-auto p-6 sm:p-0`}
         ref={navBarRef}
       >
-        <button role="button" onClick={() => setIsNavBarOpen(false)}>
+        <button
+          role="button"
+          className="fill-white sm:hidden"
+          onClick={() => setIsNavBarOpen(false)}
+        >
           <Image
-            className="fill-white"
             alt={t("Close navigation menu")}
             src="/icons/window-close.svg"
             width={24}
@@ -55,7 +58,7 @@ export default function NavBar() {
           />
         </button>
         <NavLinks
-          className="flex flex-col items-start space-y-10 space-x-0"
+          className="flex flex-col items-start space-y-10 space-x-0 sm:items-center sm:space-y-0 sm:space-x-16 sm:flex-row"
           onMouseUp={(event) => {
             if (
               (event.target as HTMLInputElement)?.tagName.toLowerCase() !== "ul"
@@ -64,7 +67,7 @@ export default function NavBar() {
             }
           }}
         >
-          <li className="pt-20">
+          <li className="pt-20 sm:pt-0">
             <ButtonLink href="/lets-work-together">
               {t("Contact Us 🖖 👽")}​
             </ButtonLink>
