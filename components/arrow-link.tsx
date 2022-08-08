@@ -1,21 +1,40 @@
+import Link from "next/link";
+import * as Scroll from "react-scroll";
+
 export default function ArrowLink({
   children,
+  className = "",
   href,
-  light,
+  scrollTo,
 }: {
   children: React.ReactNode;
-  href: string;
-  light?: boolean;
+  className?: string;
+  href?: string;
+  scrollTo?: string;
 }) {
-  // TODO: Use next js link
+  const finalClassName =
+    "inline-block font-highlight text-highlight text-sm uppercase whitespace-pre origin-top-left transition-transform " +
+    "hover:scale-110 after:font-numans after:text-2xl after:content-['_↗'] after:align-middle cursor-pointer " +
+    className;
+
+  if (scrollTo) {
+    return (
+      <Scroll.Link
+        to={scrollTo}
+        spy={true}
+        smooth={true}
+        offset={50}
+        duration={500}
+        className={finalClassName}
+      >
+        {children}
+      </Scroll.Link>
+    );
+  }
+
   return (
-    <a
-      href={href}
-      className="inline-block font-highlight text-highlight text-sm uppercase
-                 origin-top-left transition-transform hover:scale-110
-                 after:font-numans after:text-2xl after:content-['_↗'] after:align-middle"
-    >
-      {children}
-    </a>
+    <Link href={href}>
+      <a className={finalClassName}>{children}</a>
+    </Link>
   );
 }

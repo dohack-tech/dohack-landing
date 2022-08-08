@@ -1,0 +1,42 @@
+import Image from "next/image";
+import { ComponentProps, useRef, useState } from "react";
+import videoIcon from "../public/videoIcon.png";
+
+interface Props extends ComponentProps<"div"> {
+  className?: string;
+  containerClassName?: string;
+  children?: React.ReactNode;
+  after?: React.ReactNode;
+}
+
+export default function WindowContainer({
+  className = "",
+  containerClassName = "",
+  children,
+  after,
+  ...props
+}: Props) {
+  return (
+    <div
+      className={`flex flex-col border border-white ${className}`}
+      {...props}
+    >
+      <div className="flex flex-row p-2 bg-white items-center justify-between">
+        <div className="flex flex-row space-x-1">
+          <div className="h-2 w-2 rounded-full border border-black "></div>
+          <div className="h-2 w-2 rounded-full border border-black "></div>
+          <div className="h-2 w-2 rounded-full border border-black "></div>
+        </div>
+        <Image src={videoIcon} alt="" />
+      </div>
+      <div className="flex flex-col flex-1 md:flex-row">
+        <div
+          className={`m-auto w-full h-full p-2 relative ${containerClassName}`}
+        >
+          {children}
+        </div>
+        {after}
+      </div>
+    </div>
+  );
+}
