@@ -1,12 +1,18 @@
+import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
+import useMediaQuery from "./useMediaQuery";
 import useOnClickOutside from "./useOnClickOutside";
 
+const CLOSE_VELOCITY = -60;
+const CLOSE_THRESHOLD = 140;
+
 export default function NavBar() {
+  const isSM = useMediaQuery("(max-width: 639px)");
   const navBarRef = useRef();
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
 
@@ -39,7 +45,16 @@ export default function NavBar() {
           />
         </a>
       </Link>
-      <div
+      <motion.div
+        drag={isSM ? "x" : false}
+        dragSnapToOrigin
+        onPanEnd={(_event, info) => {
+          if (info.velocity.x < -60 || info.point.x < CLOSE_THRESHOLD) {
+            setIsNavBarOpen(false);
+          }
+        }}
+        dragConstraints={{ left: -200, right: 0 }}
+        dragElastic={false}
         className={`bg-black transition-all duration-500 ${
           isNavBarOpen ? "left-0" : "-left-full"
         } fixed sm:relative sm:flex top-0 bottom-0 sm:inset-auto z-50 sm:z-auto p-6 sm:p-0`}
@@ -73,7 +88,7 @@ export default function NavBar() {
             </ButtonLink>
           </li>
         </NavLinks>
-      </div>
+      </motion.div>
     </nav>
   );
 }
