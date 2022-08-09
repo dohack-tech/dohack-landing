@@ -29,9 +29,9 @@ export default function WindowContainer({
         </div>
         <Image src={videoIcon} alt="" />
       </div>
-      <div className="flex flex-col flex-1 md:flex-row">
+      <div className="flex flex-col flex-1 md:flex-row h-full">
         <div
-          className={`m-auto w-full h-full p-2 relative ${containerClassName}`}
+          className={`m-auto w-full h-full p-2 border-box relative ${containerClassName}`}
         >
           {children}
         </div>

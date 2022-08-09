@@ -23,9 +23,9 @@ export default function NavLinks({
         <ScrollLink light={light} href="projects" path="/">
           {t("Projects")}
         </ScrollLink>
-        <ScrollLink light={light} href="blockchain" path="/">
+        <NavLink light={light} href="blockchain">
           {t("Blockchain")}
-        </ScrollLink>
+        </NavLink>
         <ScrollLink light={light} href="academy" path="/">
           {t("Academy")}
         </ScrollLink>
