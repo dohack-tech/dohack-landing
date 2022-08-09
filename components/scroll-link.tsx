@@ -2,8 +2,6 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import React, { ReactNode } from "react";
 import * as Scroll from "react-scroll";
-import NavLink from "./nav-link";
-import styles from "./nav-link.module.css";
 
 export default function ScrollLink({
   children,
