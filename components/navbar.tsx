@@ -38,7 +38,7 @@ export default function NavBar() {
         <a>
           <Image
             src="/dohackLogoWhite.svg"
-            alt="dohack"
+            alt="Do Hack"
             objectFit="contain"
             width={141}
             height={28}
