@@ -56,7 +56,7 @@ export default function ShiftBlockchainRevolution() {
           <h2 className="w-full font-highlight leading-[40px] text-[45px] lg:leading-[50px] lg:text-[60px] xl:leading-[60px] xl:text-[70px] 2xl:leading-[80px] 2xl:text-[90px]">
             {t("Shift to")} <br />
             {t("Blockchain")} <br />
-            <span className="text-highlight leading-[75px] text-[80px] lg:leading-[85px] lg:text-[90px] 2xl:leading-[100px] 2xl:text-[115px]">
+            <span className="text-highlight leading-[75px] text-[65px] lg:leading-[85px] lg:text-[90px] 2xl:leading-[100px] 2xl:text-[115px]">
               {t("Revolution")}
             </span>
           </h2>
@@ -79,7 +79,7 @@ export default function ShiftBlockchainRevolution() {
           </div>
         </div>
       </div>
-      <div className="grid grid-col-1 lg:grid-cols-3 mt-[200px] gap-20">
+      <div className="grid grid-col-1 lg:grid-cols-3 gap-20 mt-10 lg:mt-[140px]">
         {items.map((item) => (
           <ProjectBox
             title={t(item.title)}
