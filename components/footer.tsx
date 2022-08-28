@@ -28,7 +28,12 @@ export default function Footer() {
               <p className="text-purple-dohack text-2xl md:text-7xl">
                 {t("here")}
               </p>
-              <p className="text-2xl md:text-xl">{t("do|hack| ®")}</p>
+              <Image
+                alt="Do Hack ®"
+                src="/doHackLogoText.svg"
+                width={143}
+                height={24}
+              />
             </div>
           </div>
           <NavLinks className="flex-col items-end space-y-10" light />
