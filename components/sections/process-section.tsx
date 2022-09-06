@@ -71,7 +71,7 @@ export default function ProcessSection() {
             number={3}
             title={t("Product Design ✏️​")}
             description={t(
-              "Definition of identity and visual resources and UI design"
+              "Definition of identity & visual resources and UI design"
             )}
           />
           <ProcessStep
