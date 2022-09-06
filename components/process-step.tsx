@@ -31,7 +31,7 @@ export default function ProcessStep({
         <text className="text-[0]">{number.toString()}</text>
         <path className="fill-white" d={numberSVG[number - 1]} fill="white" />
       </svg>
-      <p className="font-highlight text-md">{title}</p>
+      <p className="font-highlight text-md md:whitespace-pre-line">{title}</p>
       <p className="text-xs">{description}</p>
     </div>
   );

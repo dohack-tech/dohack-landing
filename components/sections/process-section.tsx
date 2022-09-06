@@ -76,7 +76,7 @@ export default function ProcessSection() {
           />
           <ProcessStep
             number={4}
-            title={t("MVP Building 🛴")}
+            title={t("MVP\nBuilding 🛴")}
             description={t("Product development using agile methodologies")}
           />
           <ProcessStep
