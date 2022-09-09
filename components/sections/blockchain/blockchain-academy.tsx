@@ -4,9 +4,10 @@ import Section from "../../section";
 import Image from "next/image";
 import blockchainAcademy from "../../../public/Blockchain-academy.jpeg";
 import dohackSticker from "../../../public/dohackSticker.png";
-import { t } from "i18next";
+import { useTranslation } from "react-i18next";
 
 export default function BlockchainAcademy() {
+  const { t } = useTranslation("blockchain-academy");
   return (
     <Section>
       <div className="relative w-full">
@@ -29,14 +30,14 @@ export default function BlockchainAcademy() {
       <div className="z-10 mt-[-150px]">
         <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
           <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
-            Blockchain
+            {t("Blockchain")}
           </span>
-          academy
+          {t("academy")}
         </h2>
         <p className="mt-3 w-full font-numans inline-block text-xl lg:w-[511px] lg:ml-[19px] lg:mt-0">
-          Join us to achive the Blockchain revolution, The blockchain academy
-          will help you to acquire all the main tools to start building this new
-          world!
+          {t(
+            "Join us to achive the Blockchain revolution, The blockchain academy will help you to acquire all the main tools to start building this new world!"
+          )}
         </p>
       </div>
     </Section>
