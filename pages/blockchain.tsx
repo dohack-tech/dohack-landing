@@ -2,7 +2,7 @@ import Layout from "../components/layout";
 import React from "react";
 import BlockchainAndCrypto from "../components/sections/blockchain/blockchain-crypto";
 import ShiftBlockchainRevolution from "../components/sections/blockchain/shift-blockchain-revolution";
-import StatuaApollo from "../components/sections/blockchain/statua-apollo";
+import StatueApollo from "../components/sections/blockchain/statua-apollo";
 import TechnologicalStack from "../components/sections/blockchain/technological-stack";
 import BlockchainAcademy from "../components/sections/blockchain/blockchain-academy";
 
@@ -11,7 +11,7 @@ export default function Blockchain() {
     <>
       <BlockchainAndCrypto />
       <ShiftBlockchainRevolution />
-      <StatuaApollo />
+      <StatueApollo />
       <TechnologicalStack />
       <BlockchainAcademy />
     </>

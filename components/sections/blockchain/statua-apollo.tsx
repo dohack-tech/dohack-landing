@@ -5,7 +5,7 @@ import Image from "next/image";
 import apolloVectorWhite from "../../../public/apolloVectorWhite.svg";
 import { t } from "i18next";
 
-export default function StatuaApollo() {
+export default function StatueApollo() {
   return (
     <Section>
       <div className="w-full flex justify-center items-center h-[600px] 2xl:h-[100vh]">
@@ -15,6 +15,6 @@ export default function StatuaApollo() {
   );
 }
 
-StatuaApollo.getLayout = function getLayout(page: React.ReactNode) {
+StatueApollo.getLayout = function getLayout(page: React.ReactNode) {
   return <Layout>{page}</Layout>;
 };
