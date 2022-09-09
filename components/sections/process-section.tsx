@@ -62,7 +62,7 @@ export default function ProcessSection() {
           />
           <ProcessStep
             number={2}
-            title={t("Product definition ⚙️​")}
+            title={t("Product Definition ⚙️​")}
             description={t(
               "Research, strategy design Scope definition and UX analysis"
             )}
@@ -71,12 +71,12 @@ export default function ProcessSection() {
             number={3}
             title={t("Product Design ✏️​")}
             description={t(
-              "We design the value proposition and validate hypotheses"
+              "Definition of identity & visual resources and UI design"
             )}
           />
           <ProcessStep
             number={4}
-            title={t("MVP Product Building 🛴")}
+            title={t("MVP\nBuilding 🛴")}
             description={t("Product development using agile methodologies")}
           />
           <ProcessStep
