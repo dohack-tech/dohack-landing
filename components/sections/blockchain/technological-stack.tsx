@@ -9,19 +9,22 @@ export default function TechnologicalStack() {
 
   const items = [
     {
-      title: "Solidity development",
-      area: "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
-      action: "LET'S GO!",
+      title: t("Solidity development"),
+      area: t(
+        "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
+      ),
     },
     {
-      title: "Hyperledger",
-      area: "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
-      action: "ROCK THIS!",
+      title: t("Hyperledger"),
+      area: t(
+        "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
+      ),
     },
     {
-      title: "Etherum semart contracts",
-      area: "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
-      action: "I'M READY!",
+      title: t("Etherum semart contracts"),
+      area: t(
+        "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
+      ),
     },
   ];
 
@@ -29,12 +32,14 @@ export default function TechnologicalStack() {
     <Section>
       <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
         <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
-          Technological
+          {t("Technological")}
         </span>
-        stack
+        {t("stack")}
         <p className="mt-3 w-full font-numans inline-block text-xl lg:w-[355px] lg:ml-[19px] lg:mt-0">
-          Blockchain Offerings Enterprise blockchain services to build a{" "}
-          <span className="text-highlight font-highlight">better future</span>
+          {t("Blockchain Offerings Enterprise blockchain services to build a ")}
+          <span className="text-highlight font-highlight">
+            {t("better future")}
+          </span>
         </p>
       </h2>
       <div className="grid grid-col-1 lg:grid-cols-3 gap-5 mt-10 lg:mt-[140px]">
