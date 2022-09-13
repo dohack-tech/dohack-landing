@@ -10,19 +10,19 @@ export default function TechnologicalStack() {
   const items = [
     {
       title: t("Solidity development"),
-      area: t(
+      text: t(
         "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
       ),
     },
     {
       title: t("Hyperledger"),
-      area: t(
+      text: t(
         "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
       ),
     },
     {
       title: t("Etherum semart contracts"),
-      area: t(
+      text: t(
         "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
       ),
     },
@@ -31,7 +31,7 @@ export default function TechnologicalStack() {
   return (
     <Section>
       <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
-        <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
+        <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px]">
           {t("Technological")}
         </span>
         {t("stack")}
@@ -43,8 +43,8 @@ export default function TechnologicalStack() {
         </p>
       </h2>
       <div className="grid grid-col-1 lg:grid-cols-3 gap-5 mt-10 lg:mt-[140px]">
-        {items.map(({ title, area }) => (
-          <JobPositionItem key={`${title} ${area}`} title={title} area={area} />
+        {items.map(({ title, text }) => (
+          <JobPositionItem key={`${title} ${text}`} title={title} text={text} />
         ))}
       </div>
     </Section>
