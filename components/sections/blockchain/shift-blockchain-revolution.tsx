@@ -59,14 +59,14 @@ export default function ShiftBlockchainRevolution() {
     <Section>
       <div className="w-full flex flex-col lg:flex-row">
         <div className="w-full lg:w-[70%] 2xl:w-[868px] z-10">
-          <h2 className="w-full font-highlight leading-[40px] text-[45px] lg:leading-[50px] lg:text-[60px] xl:leading-[60px] xl:text-[70px] 2xl:leading-[80px] 2xl:text-[90px]">
+          <h2 className="w-full font-highlight leading-[40px] text-[45px] lg:leading-[50px] lg:text-[60px] xl:leading-[72.6px] xl:text-[66px]">
             {t("Shift to")} <br />
             {t("Blockchain")} <br />
-            <span className="text-highlight leading-[75px] text-[65px] lg:leading-[85px] lg:text-[90px] 2xl:leading-[100px] 2xl:text-[115px]">
+            <span className="text-highlight leading-[75px] text-[65px] lg:leading-[85px] lg:text-[90px] xl:leading-[126.5px] xl:text-[115px]">
               {t("Revolution")}
             </span>
           </h2>
-          <p className="w-full mt-[23px] text-base lg:w-[60%]">
+          <p className="w-full text-base lg:w-[60%]">
             {t(
               "Many organizations want to share data in a distributed database, but no single owner will be trusted by every user. Blockchain technologies enable direct transactions in a secure, transparent way, baking trust into systems that operate with the efficiency of apeer-to-peer network."
             )}

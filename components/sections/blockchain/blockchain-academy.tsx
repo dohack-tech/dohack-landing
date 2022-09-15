@@ -15,14 +15,14 @@ export default function BlockchainAcademy() {
   return (
     <Section>
       <div className="relative w-full">
-        <div className="w-full flex justify-center items-center h-[600px] 2xl:h-[100vh]">
+        <div className="w-full flex justify-center items-center">
           <Image
             src={blockchainAcademy}
             alt={t("Apollo white")}
             className="w-full"
           />
         </div>
-        <div className="hidden md:block absolute top-[62px] right-[-62px]">
+        <div className="hidden md:block absolute top-[-62px] right-[-62px]">
           <Image
             src={dohackSticker}
             width={124}
@@ -31,7 +31,7 @@ export default function BlockchainAcademy() {
           />
         </div>
       </div>
-      <div className="z-10 mt-[-150px] h-[60vh] md:h-[100vh]">
+      <div className="z-10 -mt-[40px] h-[60vh] md:h-[100vh]">
         <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
           <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
             {t("Blockchain")}

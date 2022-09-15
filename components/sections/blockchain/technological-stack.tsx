@@ -29,7 +29,7 @@ export default function TechnologicalStack() {
   ];
 
   return (
-    <Section>
+    <Section className="mb-[377px]">
       <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
         <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px]">
           {t("Technological")}
