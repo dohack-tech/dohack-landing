@@ -3,7 +3,7 @@ import Layout from "../../layout";
 import GlitchedImage from "../../glitched-image";
 import Section from "../../section";
 import { Parallax } from "react-scroll-parallax";
-import lightbulb from "../../../public/lightbulb.png";
+import lightbulbImage from "../../../public/lightbulb.png";
 import apoloAcademy from "../../../public/ApoloAcademy.png";
 import Image from "next/image";
 import blockchainAcademy from "../../../public/Blockchain-academy.jpeg";
@@ -50,7 +50,7 @@ export default function BlockchainAcademy() {
             translateX={[30, -300]}
             translateY={[-20, 20]}
           >
-            <Image src={lightbulb} alt="" />
+            <Image src={lightbulbImage} alt="" />
           </Parallax>
         </div>
         <div className="absolute -z-10 bg-black bottom-0 w-full lg:w-[70%] right-0">
