@@ -40,7 +40,7 @@ export default function BlockchainAcademy() {
         </h2>
         <p className="mt-3 w-full font-numans inline-block text-xl lg:w-[511px] lg:ml-[19px] lg:mt-0">
           {t(
-            "Join us to achive the Blockchain revolution, The blockchain academy will help you to acquire all the main tools to start building this new world!"
+            "Join us to achieve the Blockchain revolution, The blockchain academy will help you acquire all the main tools to start building this new world!"
           )}
         </p>
 
