@@ -21,7 +21,7 @@ export default function TechnologicalStack() {
       ),
     },
     {
-      title: t("Etherum semart contracts"),
+      title: t("Etherum smart contracts"),
       text: t(
         "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. "
       ),
