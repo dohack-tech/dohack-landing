@@ -29,9 +29,9 @@ export default function TechnologicalStack() {
   ];
 
   return (
-    <Section className="mb-[377px]">
-      <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
-        <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px]">
+    <Section className="mb-[263px]">
+      <h2 className="flex flex-wrap items-center font-highlight text-4xl md:text-5xl lg:text-[112px] lg:leading-[102px]">
+        <span className="flex w-full text-highlight text-4xl md:text-6xl lg:leading-[85px] lg:text-[90px] xl:leading-[126.5px] xl:text-[115px]">
           {t("Technological")}
         </span>
         {t("stack")}
@@ -42,7 +42,7 @@ export default function TechnologicalStack() {
           </span>
         </p>
       </h2>
-      <div className="grid grid-col-1 lg:grid-cols-3 gap-5 mt-10 lg:mt-[140px]">
+      <div className="grid grid-col-1 lg:grid-cols-3 gap-5 mt-10 lg:mt-[120px]">
         {items.map(({ title, text }) => (
           <JobPositionItem key={`${title} ${text}`} title={title} text={text} />
         ))}

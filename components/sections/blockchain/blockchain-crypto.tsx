@@ -9,13 +9,13 @@ import { useTranslation } from "react-i18next";
 export default function BlockchainAndCrypto() {
   const { t } = useTranslation("blockchain-crypto");
   return (
-    <Section className="mb-10 lg:mb-[208px]">
+    <Section className="mb-10 mt-[112px] lg:mb-[240px]">
       <div className="w-full flex flex-col lg:flex-row">
         <div className="w-full lg:w-[50%] 2xl:w-[700px]">
-          <h2 className="traking-[-4%] w-full font-highlight leading-[40px] text-[45px] lg:leading-[50px] lg:text-[60px] xl:leading-[60px] xl:text-[70px] 2xl:leading-[80px] 2xl:text-[90px]">
+          <h2 className="traking-[-4%] w-full font-highlight text-4xl	lg:leading-[50px] lg:text-[60px] xl:leading-[60px] xl:text-[70px] 2xl:leading-[80px] 2xl:text-[90px]">
             {t("Blockchain")}
             <br />
-            <span className="text-highlight leading-[65px] text-[70px] lg:leading-[70px] lg:text-[80px] 2xl:leading-[100px] 2xl:text-[118px]">
+            <span className="text-highlight text-4xl lg:leading-[70px] lg:text-[80px] 2xl:leading-[100px] 2xl:text-[118px]">
               {" & "}
             </span>
             {t("Crypto")}

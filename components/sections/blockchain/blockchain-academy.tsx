@@ -31,9 +31,9 @@ export default function BlockchainAcademy() {
           />
         </div>
       </div>
-      <div className="z-10 -mt-[40px] h-[60vh] md:h-[100vh]">
-        <h2 className="flex flex-wrap items-center font-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] lg:text-[112px] lg:leading-[102px]">
-          <span className="text-highlight leading-[30px] text-[35px]  sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
+      <div className="z-10 mt-10 md:-mt-10 h-[60vh] md:h-[100vh]">
+        <h2 className="flex flex-wrap items-center font-highlight text-3xl md:text-5xl lg:text-[112px] lg:leading-[102px]">
+          <span className="flex w-full text-highlight text-4xl sm:leading-[50px] sm:text-[55px] md:leading-[70px] md:text-[75px] lg:leading-[115px] lg:text-[125px] 2xl:text-[160px]">
             {t("Blockchain")}
           </span>
           {t("academy")}

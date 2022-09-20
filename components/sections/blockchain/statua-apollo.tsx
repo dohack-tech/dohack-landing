@@ -9,7 +9,7 @@ import { t } from "i18next";
 export default function StatueApollo() {
   return (
     <Section>
-      <div className="w-full flex justify-center items-center h-[600px] 2xl:h-[100vh]">
+      <div className="w-full flex justify-center items-center my-[200px]">
         <Image src={apolloVectorWhite} alt={t("Apollo white")} height={460} />
         <MovingHaloBlockchain className="block absolute left-0 top-0 z-20" />
       </div>
