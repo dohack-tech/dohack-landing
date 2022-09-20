@@ -27,7 +27,7 @@ export default function BlockchainAcademy() {
             src={dohackSticker}
             width={124}
             height={124}
-            alt={t("Sticker Dohack")}
+            alt={t("DoHack Sticker")}
           />
         </div>
       </div>
