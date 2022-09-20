@@ -18,7 +18,7 @@ export default function BlockchainAcademy() {
         <div className="w-full flex justify-center items-center">
           <Image
             src={blockchainAcademy}
-            alt={t("Apollo white")}
+            alt={t("Apollo statue")}
             className="w-full"
           />
         </div>
