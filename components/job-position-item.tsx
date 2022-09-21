@@ -1,20 +1,21 @@
 import { useTranslation } from "react-i18next";
+import { JobPosition } from "../constants/types";
 import ArrowLink from "./arrow-link";
 
 export default function JobPositionItem({
-  title,
-  area,
+  position,
 }: {
-  title: string;
-  area: string;
+  position: JobPosition;
 }) {
   const { t } = useTranslation();
   return (
     <div className="border border-white p-5">
-      <p className="font-highlight text-xl">{title}</p>
+      <p className="font-highlight text-xl">{position.name}</p>
       <div className="flex flex-col md:flex-row flex-1 items-start md:items-end justify-between">
-        <p className="text-[#A0A0A0]">#{area}</p>
-        <ArrowLink href="/sounds-like-you">{t("Sounds like me!")}</ArrowLink>
+        <p className="text-[#A0A0A0]">#{position.label}</p>
+        <ArrowLink href={`/open-positions/${position.id}`}>
+          {t("See details!")}
+        </ArrowLink>
       </div>
     </div>
   );

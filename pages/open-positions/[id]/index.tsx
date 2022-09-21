@@ -8,8 +8,8 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
   const { t } = useTranslation("openPosition");
   return (
     <Section>
-      <p>#{position.label}</p>
-      <h1>{position.name}</h1>
+      <p className="text-2xl text-[#A0A0A0]">#{position.label}</p>
+      <h1 className="text-[80px] font-highlight">{position.name}</h1>
       {position.remote && t("100% Remote 🌎")}
       <ButtonLink href="#">{t("Apply now 🚀")}</ButtonLink>
     </Section>
@@ -22,7 +22,6 @@ export async function getServerSideProps(context) {
     `https://dohack-landing-api.herokuapp.com/positions/${id}`
   );
   const data = await res.json();
-
   if (!data) {
     return {
       notFound: true,
@@ -31,7 +30,7 @@ export async function getServerSideProps(context) {
 
   return {
     props: {
-      position: data,
+      position: data.position,
     },
   };
 }

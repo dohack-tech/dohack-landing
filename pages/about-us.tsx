@@ -411,12 +411,8 @@ export default function AboutUs({
             {t("Take a look at\nour open positions")}
           </h2>
           <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-            {openPositions.map(({ name, label }) => (
-              <JobPositionItem
-                key={`${name} ${label}`}
-                title={name}
-                area={label}
-              />
+            {openPositions.map((position) => (
+              <JobPositionItem key={position.id} position={position} />
             ))}
           </div>
         </Section>
