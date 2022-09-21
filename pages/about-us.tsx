@@ -24,7 +24,6 @@ import avatarVictor from "../public/avatarVictor.png";
 import avatarMartin from "../public/avatarMartin.png";
 import avatarOriana from "../public/avatarOriana.png";
 
-import dohackSticker from "../public/dohackSticker.png";
 import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
 import redHalo from "../public/red-halo.png";
@@ -38,13 +37,7 @@ import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
 import WindowContainer from "../components/window-container";
-
-const openPositions = [
-  { title: "Ruby developer", area: "Engineering" },
-  { title: "Frontend developer", area: "Engineering" },
-  { title: "UX Design SR", area: "Design" },
-  { title: "Product analyst", area: "Product" },
-];
+import { JobPosition } from "../constants/types";
 
 const crewComments = [
   {
@@ -83,7 +76,11 @@ const crewComments = [
       "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using the latest techs and we are always learning.",
   },
 ];
-export default function AboutUs() {
+export default function AboutUs({
+  openPositions,
+}: {
+  openPositions: JobPosition[];
+}) {
   const { t } = useTranslation("aboutUs");
   return (
     <>
@@ -408,20 +405,22 @@ export default function AboutUs() {
           />
         </div>
       </Section>
-      <Section id="open-positions" className="pb-20 md:pb-28">
-        <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
-          {t("Take a look at\nour open positions")}
-        </h2>
-        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-          {openPositions.map(({ title, area }) => (
-            <JobPositionItem
-              key={`${title} ${area}`}
-              title={title}
-              area={area}
-            />
-          ))}
-        </div>
-      </Section>
+      {openPositions?.length > 0 && (
+        <Section id="open-positions" className="pb-20 md:pb-28">
+          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+            {t("Take a look at\nour open positions")}
+          </h2>
+          <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
+            {openPositions.map(({ name, label }) => (
+              <JobPositionItem
+                key={`${name} ${label}`}
+                title={name}
+                area={label}
+              />
+            ))}
+          </div>
+        </Section>
+      )}
       <Section className="pb-28">
         <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
           <div className="flex flex-col">
@@ -469,3 +468,14 @@ export default function AboutUs() {
 AboutUs.getLayout = function getLayout(page: React.ReactNode) {
   return <Layout>{page}</Layout>;
 };
+
+export async function getServerSideProps() {
+  const res = await fetch("https://dohack-landing-api.herokuapp.com/positions");
+  const data = await res.json();
+
+  return {
+    props: {
+      openPositions: data.positions || [],
+    },
+  };
+}

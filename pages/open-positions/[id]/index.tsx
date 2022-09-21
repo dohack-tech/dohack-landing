@@ -1,0 +1,41 @@
+import { useTranslation } from "react-i18next";
+import ButtonLink from "../../../components/button-link";
+import Layout from "../../../components/layout";
+import Section from "../../../components/section";
+import { JobPosition } from "../../../constants/types";
+
+export default function OpenPosition({ position }: { position: JobPosition }) {
+  const { t } = useTranslation("openPosition");
+  return (
+    <Section>
+      <p>#{position.label}</p>
+      <h1>{position.name}</h1>
+      {position.remote && t("100% Remote 🌎")}
+      <ButtonLink href="#">{t("Apply now 🚀")}</ButtonLink>
+    </Section>
+  );
+}
+
+export async function getServerSideProps(context) {
+  const { id } = context.query;
+  const res = await fetch(
+    `https://dohack-landing-api.herokuapp.com/positions/${id}`
+  );
+  const data = await res.json();
+
+  if (!data) {
+    return {
+      notFound: true,
+    };
+  }
+
+  return {
+    props: {
+      position: data,
+    },
+  };
+}
+
+OpenPosition.getLayout = function getLayout(page: React.ReactNode) {
+  return <Layout simpleNavigation>{page}</Layout>;
+};
