@@ -14,7 +14,7 @@ export default function JobPositionItem({
       <div className="flex flex-col md:flex-row flex-1 items-start md:items-end justify-between">
         <p className="text-[#A0A0A0]">#{position.label}</p>
         <ArrowLink href={`/open-positions/${position.id}`}>
-          {t("See details!")}
+          {t("See details")}
         </ArrowLink>
       </div>
     </div>

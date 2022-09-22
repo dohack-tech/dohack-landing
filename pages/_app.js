@@ -4,6 +4,7 @@ import "../styles/globals.css";
 import "../styles/fonts.css";
 import "../styles/glitchAnimation.scss";
 import "../styles/logoSlider.scss";
+import "../styles/markdown.scss";
 import "../config/i18n";
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
