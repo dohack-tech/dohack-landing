@@ -1,7 +1,7 @@
 import React from "react";
 import Layout from "../../layout";
 import Section from "../../section";
-import JobPositionItem from "../../job-position-item";
+import TechnologicalStackBox from "./technological-stackbox";
 import { useTranslation } from "react-i18next";
 
 export default function TechnologicalStack() {
@@ -44,7 +44,11 @@ export default function TechnologicalStack() {
       </h2>
       <div className="grid grid-col-1 lg:grid-cols-3 gap-5 mt-10 lg:mt-[120px]">
         {items.map(({ title, text }) => (
-          <JobPositionItem key={`${title} ${text}`} title={title} text={text} />
+          <TechnologicalStackBox
+            key={`${title} ${text}`}
+            title={title}
+            text={text}
+          />
         ))}
       </div>
     </Section>
