@@ -10,8 +10,10 @@ export default function StatueApollo() {
   return (
     <Section>
       <div className="w-full flex justify-center items-center my-[200px]">
-        <Image src={apolloVectorWhite} alt={t("Apollo white")} height={460} />
-        <MovingHaloBlockchain className="block absolute left-0 top-0 z-20" />
+        <div className="relative w-[307px] h-[460px]">
+          <Image src={apolloVectorWhite} alt={t("Apollo white")} height={460} />
+          <MovingHaloBlockchain className="block absolute z-20 -top-[100px] -left-[100px]" />
+        </div>
       </div>
     </Section>
   );
