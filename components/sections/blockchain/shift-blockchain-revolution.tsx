@@ -57,8 +57,8 @@ export default function ShiftBlockchainRevolution() {
 
   return (
     <Section>
-      <div className="w-full flex flex-col lg:flex-row">
-        <div className="w-full lg:w-[70%] 2xl:w-[868px] z-10">
+      <div className="w-full flex flex-col lg:flex-row lg:justify-between">
+        <div className="w-full lg:w-[80%] z-10">
           <h2 className="w-full font-highlight text-3xl lg:leading-[50px] lg:text-[60px] xl:leading-[72.6px] xl:text-[66px]">
             {t("Shift to")} <br />
             {t("Blockchain")} <br />
@@ -66,45 +66,22 @@ export default function ShiftBlockchainRevolution() {
               {t("Revolution")}
             </span>
           </h2>
-          <p className="w-full text-base lg:w-[60%]">
+          <p className="w-full text-base lg:w-[70%] 2xl:w-[75%]">
             {t(
               "Many organizations want to share data in a distributed database, but no single owner will be trusted by every user. Blockchain technologies enable direct transactions in a secure, transparent way, baking trust into systems that operate with the efficiency of apeer-to-peer network."
             )}
           </p>
         </div>
-        <div className="relative h-full w-full mt-6 lg:w-[621px] lg:-ml-[25%] 2xl:-ml-[20%] lg:mt-0">
-          <div className="w-full lg:max-w-[450px]">
+        <div className="relative h-full w-full mt-6 lg:w-[621px] lg:-ml-[25%] 2xl:-ml-[20%] lg:mt-auto">
+          <div className="w-full lg:max-w-[450px] flex lg:ml-[10%]">
             <Image
               src={apolloStatueHeadClose2}
               className="w-full"
               alt={t("Statue Apollo")}
             />
           </div>
-          <div
-            id="circle-orbit-container"
-            className="w-[300px] h-[300px] absolute z-10 top-0 left-0 lg:top-[-80px] lg:left-[-10%] scale-y-[0.6]"
-          >
-            <div
-              id="inner-orbit"
-              className="animate-[spin_10s_linear_infinite] absolute top-[75px] left-[75px] w-[150px] h-[150px] border-2 border-[#7A73FF] border-dashed rounded-full"
-            >
-              <div className="inner-orbit-cirlces absolute top-[62px] -left-[6px] h-[10px] w-[10px] rounded-full bg-[#7A73FF]"></div>
-              <div className="inner-orbit-cirlces absolute top-[62px] left-[136px] h-[25px] w-[25px] rounded-full bg-[#91EE75]"></div>
-            </div>
-            <div
-              id="middle-orbit"
-              className="animate-[spin_15s_linear_infinite] absolute top-[35px] left-[35px] w-[225px] h-[225px] border-2 border-[#7A73FF] border-dashed rounded-full"
-            >
-              <div className="middle-orbit-cirlces absolute top-[25px] left-[17px] h-[20px] w-[20px] rounded-full bg-[#FFF]"></div>
-              <div className="middle-orbit-cirlces absolute top-[210px] left-[117px] h-[25px] w-[25px] rounded-full bg-[#FFF]"></div>
-            </div>
-            <div
-              id="outer-orbit"
-              className="animate-[spin_20s_linear_infinite] absolute top-0 left-0 w-[294px] h-[294px] border-2 border-[#7A73FF] border-dashed rounded-full"
-            >
-              <div className="outer-orbit-cirlces absolute -top-[17px] left-[125px] h-[30px] w-[30px] rounded-full bg-[#7A73FF]"></div>
-              <div className="outer-orbit-cirlces absolute top-[220px] left-[17px] h-[10px] w-[10px] rounded-full bg-[#7A73FF]"></div>
-            </div>
+          <div className="w-full hidden lg:block absolute z-10 top-0 left-0 lg:top-[-50px] lg:left-[-8%] lg:max-w-[621px]">
+            <Image className="w-full" src={orbit} alt={t("Orbit Apollo")} />
           </div>
         </div>
       </div>
