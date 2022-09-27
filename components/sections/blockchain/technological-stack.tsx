@@ -35,8 +35,10 @@ export default function TechnologicalStack() {
           {t("Technological")}
         </span>
         {t("stack")}
-        <p className="mt-3 w-full font-numans inline-block text-xl lg:w-[355px] lg:ml-[19px] lg:mt-0">
-          {t("Blockchain Offerings Enterprise blockchain services to build a ")}
+        <p className="mt-3 w-full font-numans inline-block text-xl lg:w-[395px] lg:ml-[19px] lg:mt-0">
+          {t(
+            "Blockchain offerings for enterprises. Blockchain services to build a "
+          )}
           <span className="text-highlight font-highlight">
             {t("better future")}
           </span>
