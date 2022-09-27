@@ -12,9 +12,9 @@ export default function ShiftBlockchainRevolution() {
 
   const items = [
     {
-      title: t("White Label Exchange Development"),
+      title: t("Automated Payroll and Services"),
       body: t(
-        "Provide your users with a smart trading platform with our scalable and customized white label exchange underpinned by powerful trading engine, multi-layer security, high TPS (transactions per second) and liquidity, and self-explanatory admin panel and client dashboard. Our strategically designed services cater the need for centralized, decentralized and P2P exchange development."
+        "We help companies reduce their manual transaction times by 20x per transaction. Schedule recurring transactions with our Instant Multiple Transaction system and make them happen in a matter of seconds. We support multiple currencies, no minimum amounts and what we like most, no transaction limits. Let us handle all your Crypto Payroll with an easy-to-use admin panel. What are you waiting?"
       ),
       action: t("LET'S GO!"),
     },
@@ -26,7 +26,7 @@ export default function ShiftBlockchainRevolution() {
       action: t("ROCK THIS!"),
     },
     {
-      title: t("White Label Wallet Development"),
+      title: t("White Label Exchange Development"),
       body: t(
         "Our P2P cryptocurrency exchange provides secure, interactive and flexible trading environment, and intuitive interface for end users. The transactions are processed after the seller confirms of receiving the money equivalent to the value of crypto assets to be sold. The Escrow system then releases the crypto assets to the buyer, ensuring secure trading experience."
       ),
