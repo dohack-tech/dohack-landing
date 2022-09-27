@@ -1,6 +1,10 @@
 import { useTranslation } from "react-i18next";
 import ReactMarkdown from "react-markdown";
+import * as Scroll from "react-scroll";
+
 import ButtonLink from "../../../components/button-link";
+import ApplyForm from "../../../components/forms/apply-form";
+import FormProviderContext from "../../../components/forms/form-provider-context";
 import Layout from "../../../components/layout";
 import Section from "../../../components/section";
 import { JobPosition } from "../../../constants/types";
@@ -8,17 +12,68 @@ import { JobPosition } from "../../../constants/types";
 export default function OpenPosition({ position }: { position: JobPosition }) {
   const { t } = useTranslation("openPosition");
   return (
-    <Section>
-      <p className="text-2xl text-[#A0A0A0]">#{position.label}</p>
-      <h1 className="text-[80px] font-highlight">{position.name}</h1>
-      {position.remote && t("100% Remote 🌎")}
-      <ButtonLink href="#">{t("Apply now 🚀")}</ButtonLink>
-      {position.content && (
-        <ReactMarkdown className="md-content py-28">
-          {position.content}
-        </ReactMarkdown>
-      )}
-    </Section>
+    <>
+      <Section>
+        <p className="sm:text-[4vh] md:text-2xl text-[#A0A0A0]">
+          #{position.label}
+        </p>
+        <h1 className="text-[5vh] md:text-[80px] font-highlight">
+          {position.name}
+        </h1>
+        {position.remote && (
+          <p className="text-2xl mb-10">{t("100% Remote 🌎")}</p>
+        )}
+        <Scroll.Link
+          to="apply-form"
+          spy={true}
+          smooth={true}
+          offset={-200}
+          duration={500}
+          className={`inline-block font-highlight text-sm uppercase px-9 py-4
+          border border-white shadow-[3px_3px_0px_0px_#FFFFFF] cursor-pointer
+          origin-top-left transition-transform hover:scale-110 bg-[#7A73FF] text-whit shadow-white`}
+        >
+          {t("Apply now 🚀")}
+        </Scroll.Link>
+        {position.content && (
+          <ReactMarkdown className="md-content pt-28 pb-10">
+            {position.content}
+          </ReactMarkdown>
+        )}
+        <div className="md-content">
+          {position.benefits?.length > 0 && (
+            <>
+              <h2>{t("Benefits")}</h2>
+              <ul>
+                {position.benefits.map((benefit) => (
+                  <li key={benefit.id}>{benefit.description}</li>
+                ))}
+              </ul>
+            </>
+          )}
+        </div>
+      </Section>
+      <Section className="py-5 min-h-[100vh] lg:py-0">
+        <div className="w-full mb-4 flex flex-col lg:items-end lg:flex-row lg:max-w-[804px] lg:mb-[45px]">
+          <h2 className="font-highlight font-[600] mr-[20px] text-2xl md:text-5xl lg:text-7xl lg:w-[479px]">
+            {t("Sounds like you?")}
+          </h2>
+          <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
+            <p className="font-highlight mt-[5px] lg:w-[235px]">
+              {t("There is no time to lose,")}
+            </p>
+            <p className="font-highlight text-highlight text-5xl">
+              {t("apply now")}
+            </p>
+          </div>
+        </div>
+        <div id="apply-form">
+          <FormProviderContext>
+            <ApplyForm positionSlug={position.slug} />
+          </FormProviderContext>
+        </div>
+      </Section>
+    </>
   );
 }
 

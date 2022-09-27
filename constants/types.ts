@@ -10,5 +10,5 @@ export interface JobPosition {
   benefits: {
     id: string;
     description: string;
-  };
+  }[];
 }
