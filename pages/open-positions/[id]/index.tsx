@@ -1,20 +1,44 @@
+import { motion } from "framer-motion";
+import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import ReactMarkdown from "react-markdown";
 import * as Scroll from "react-scroll";
 
-import ButtonLink from "../../../components/button-link";
 import ApplyForm from "../../../components/forms/apply-form";
 import FormProviderContext from "../../../components/forms/form-provider-context";
 import Layout from "../../../components/layout";
 import NavBarSimple from "../../../components/navbar-simple";
 import Section from "../../../components/section";
 import { JobPosition } from "../../../constants/types";
+import blueHalo from "../../../public/blue-halo.png";
 
 export default function OpenPosition({ position }: { position: JobPosition }) {
   const { t } = useTranslation("openPosition");
+
   return (
     <>
-      <Section>
+      <Section
+        className="z-0 relative"
+        after={
+          <div className="absolute bottom-0 right-0 top-0 -z-10 w-1/2 md:w-auto">
+            <motion.div
+              animate={{ opacity: [0.3, 1, 0.3] }}
+              transition={{
+                duration: 4,
+                repeat: Infinity,
+              }}
+            >
+              <Image
+                src={blueHalo}
+                alt=""
+                height={1500}
+                width={530}
+                objectFit="contain"
+              />
+            </motion.div>
+          </div>
+        }
+      >
         <p className="sm:text-[4vh] md:text-2xl text-[#A0A0A0]">
           #{position.label}
         </p>
