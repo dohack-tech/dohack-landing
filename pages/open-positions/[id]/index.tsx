@@ -21,7 +21,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
           {position.name}
         </h1>
         {position.remote && (
-          <p className="text-2xl mb-10">{t("100% Remote 🌎")}</p>
+          <p className="text-2xl mb-10">{t("100% Remoto 🌎")}</p>
         )}
         <Scroll.Link
           to="apply-form"
@@ -43,7 +43,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
         <div className="md-content">
           {position.benefits?.length > 0 && (
             <>
-              <h2>{t("Benefits")}</h2>
+              <h2>{t("Beneficios")}</h2>
               <ul>
                 {position.benefits.map((benefit) => (
                   <li key={benefit.id}>{benefit.description}</li>
