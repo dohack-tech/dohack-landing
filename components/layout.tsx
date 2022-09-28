@@ -8,7 +8,7 @@ export default function Layout({
   navBar,
 }: {
   children?: React.ReactNode;
-  navBar: React.ReactNode;
+  navBar?: React.ReactNode;
 }) {
   return (
     <div className="w-full">
