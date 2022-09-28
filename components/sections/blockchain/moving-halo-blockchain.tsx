@@ -4,21 +4,20 @@ import { motion, useAnimationControls } from "framer-motion";
 import halo from "../../../public/halo.png";
 
 const HALO_STEPS = [
-  { time: 0.05, opacity: 1 },
-  { time: 0.075, opacity: 0 },
-  { time: 0.1, x: "0%", y: "0%" },
-  { time: 0.16, x: "20%", y: "20%" },
-  { time: 0.22, x: "30%", y: "30%" },
-  { time: 0.28, x: "50%", y: "60%" },
-  { time: 0.34, x: "60%", y: "90%" },
-  { time: 0.4, x: "70%", y: "110%" },
-  { time: 0.46, x: "50%", y: "135%" },
-  { time: 0.52, x: "30%", y: "150%" },
-  { time: 0.6, x: "0%", y: "130%" },
-  { time: 0.66, x: "20%", y: "110%" },
-  { time: 0.72, x: "45%", y: "90%" },
-  { time: 0.78, x: "72%", y: "60%" },
-  { time: 0.84, x: "68%", y: "40%" },
+  { time: 0, x: "0%", y: "0%" },
+  { time: 0.28, x: "10%", y: "10%" },
+  { time: 0.36, x: "20%", y: "20%" },
+  { time: 0.43, x: "30%", y: "30%" },
+  { time: 0.48, x: "50%", y: "60%" },
+  { time: 0.54, x: "60%", y: "80%" },
+  { time: 0.58, x: "70%", y: "90%" },
+  { time: 0.64, x: "50%", y: "115%" },
+  { time: 0.68, x: "30%", y: "130%" },
+  { time: 0.72, x: "0%", y: "150%" },
+  { time: 0.76, x: "20%", y: "130%" },
+  { time: 0.78, x: "45%", y: "110%" },
+  { time: 0.84, x: "72%", y: "80%" },
+  { time: 0.88, x: "68%", y: "30%" },
   { time: 0.9, x: "32%", y: "20%" },
   { time: 1, x: "0%", y: "0%" },
 ];
@@ -26,10 +25,6 @@ const HALO_STEPS = [
 const HALO_ANIMATION = (restart = false) => ({
   x: [...(restart ? [null] : []), ...HALO_STEPS.map((step) => step.x || "0%")],
   y: [...(restart ? [null] : []), ...HALO_STEPS.map((step) => step.y || "0%")],
-  opacity: [
-    ...(restart ? [null] : []),
-    ...HALO_STEPS.map((step) => step.opacity ?? 1),
-  ],
 });
 
 const TIMES = (restart = false) => [
@@ -57,6 +52,7 @@ export default function MovingHaloBlockchain({
         duration: 25,
         ease: "linear",
         repeat: Infinity,
+        delay: 5.5,
         repeatDelay: 1,
         times: TIMES(),
       }}
