@@ -6,6 +6,7 @@ import ButtonLink from "../../../components/button-link";
 import ApplyForm from "../../../components/forms/apply-form";
 import FormProviderContext from "../../../components/forms/form-provider-context";
 import Layout from "../../../components/layout";
+import NavBarSimple from "../../../components/navbar-simple";
 import Section from "../../../components/section";
 import { JobPosition } from "../../../constants/types";
 
@@ -99,5 +100,5 @@ export async function getServerSideProps(context) {
 }
 
 OpenPosition.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout simpleNavigation>{page}</Layout>;
+  return <Layout navBar={<NavBarSimple href="/about-us" />}>{page}</Layout>;
 };

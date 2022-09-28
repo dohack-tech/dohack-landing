@@ -4,6 +4,7 @@ import Layout from "../components/layout";
 import FormProviderContext from "../components/forms/form-provider-context";
 import BudgetForm from "../components/forms/budget-form";
 import { useTranslation } from "react-i18next";
+import NavBarSimple from "../components/navbar-simple";
 
 export default function LetsWorkTogether() {
   const { t } = useTranslation("letsWorkTogether");
@@ -30,5 +31,5 @@ export default function LetsWorkTogether() {
 }
 
 LetsWorkTogether.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout simpleNavigation>{page}</Layout>;
+  return <Layout navBar={<NavBarSimple />}>{page}</Layout>;
 };
