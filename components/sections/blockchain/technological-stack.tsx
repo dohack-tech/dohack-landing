@@ -1,5 +1,4 @@
 import React from "react";
-import Layout from "../../layout";
 import Section from "../../section";
 import TechnologicalStackBox from "./technological-stackbox";
 import { useTranslation } from "react-i18next";
@@ -56,7 +55,3 @@ export default function TechnologicalStack() {
     </Section>
   );
 }
-
-TechnologicalStack.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout>{page}</Layout>;
-};

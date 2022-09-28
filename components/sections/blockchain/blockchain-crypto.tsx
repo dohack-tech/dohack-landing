@@ -1,5 +1,4 @@
 import React from "react";
-import Layout from "../../layout";
 import Section from "../../section";
 import VideoWindow from "../../video-window";
 import WindowContainer from "../../window-container";
@@ -49,7 +48,3 @@ export default function BlockchainAndCrypto() {
     </Section>
   );
 }
-
-BlockchainAndCrypto.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout>{page}</Layout>;
-};

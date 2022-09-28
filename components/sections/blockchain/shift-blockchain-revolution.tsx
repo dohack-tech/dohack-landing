@@ -1,5 +1,4 @@
 import React from "react";
-import Layout from "../../layout";
 import Section from "../../section";
 import ProjectBox from "../../project-box";
 import { useTranslation } from "react-i18next";
@@ -98,9 +97,3 @@ export default function ShiftBlockchainRevolution() {
     </Section>
   );
 }
-
-ShiftBlockchainRevolution.getLayout = function getLayout(
-  page: React.ReactNode
-) {
-  return <Layout>{page}</Layout>;
-};

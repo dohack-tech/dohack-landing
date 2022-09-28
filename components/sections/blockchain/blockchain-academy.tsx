@@ -1,5 +1,4 @@
 import React from "react";
-import Layout from "../../layout";
 import GlitchedImage from "../../glitched-image";
 import Section from "../../section";
 import { Parallax } from "react-scroll-parallax";
@@ -60,7 +59,3 @@ export default function BlockchainAcademy() {
     </Section>
   );
 }
-
-BlockchainAcademy.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout>{page}</Layout>;
-};
