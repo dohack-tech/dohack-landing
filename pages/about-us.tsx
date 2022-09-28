@@ -45,7 +45,7 @@ const crewComments = [
     name: "Lucas Chiariza",
     role: "Product Leader",
     message:
-      "When you work at do hack you are priciple motivated by the challenges your are trying to achive, but more importat by people you have arround who motivated you to jump to your next level.",
+      "When you work at do hack you are mainly motivated by the challenges your are trying to achieve, but more important by people you have around who motivated you to jump to your next level.",
   },
   {
     photo: avatarBautista,
@@ -103,7 +103,7 @@ export default function AboutUs({
         </h1>
         <p>{t("We believe that full potential can only be")}</p>
         <p className="mb-12">
-          {t("achived when we all work ")}
+          {t("achieved when we all work ")}
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
         <VideoWindow
@@ -376,7 +376,7 @@ export default function AboutUs({
           <BenefitBox
             title={t("Extra\nweek off 🏖️​")}
             body={t(
-              "Resting is as important as archieving successful outcomes, that’s why we offer an extra week for holidays."
+              "Resting is as important as achieving successful outcomes, that’s why we offer an extra week for holidays."
             )}
           />
           <BenefitBox
@@ -394,13 +394,13 @@ export default function AboutUs({
           <BenefitBox
             title={t("Office\nDay 💻​")}
             body={t(
-              "Altough we fully support remote work, there is nothing like sharing a cup of coffee or maybe a beer between meetings."
+              "Although we fully support remote work, there is nothing like sharing a cup of coffee or maybe a beer between meetings."
             )}
           />
           <BenefitBox
             title={t("Learning\ncourses 📚​​")}
             body={t(
-              "We love learning new stuff, that’s why we offer many courses to keep the team up to date with the latests techinologies."
+              "We love learning new stuff, that’s why we offer many courses to keep the team up to date with the latests technologies."
             )}
           />
         </div>

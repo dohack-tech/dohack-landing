@@ -66,7 +66,7 @@ const SUBJECT = (formType: string) =>
     "sounds-like-you": "Sounds like you",
     budget: "Lets Work Together",
     apply: "Job Position",
-  }[formType] || "Unkown Form");
+  }[formType] || "Unknown Form");
 
 function createFormData(fields: formidable.Fields, files: formidable.Files) {
   var formData = new FormData();
