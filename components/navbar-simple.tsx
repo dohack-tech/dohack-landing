@@ -10,7 +10,7 @@ export default function NavBarSimple({ href = "/" }: { href?: string }) {
   const backURL = router.query["backURL"];
   return (
     <nav className="mx-auto w-full flex items-center h-[92px] md:max-w-7xl p-4 md:p-12 md:pl-10 ">
-      <Link href={typeof backURL === "string" ? backURL : href}>
+      <Link href={backURL && typeof backURL === "string" ? backURL : href}>
         <a>
           <Image
             src={backIcon}
