@@ -5,7 +5,6 @@ import FormProviderContext from "../components/forms/form-provider-context";
 import BudgetForm from "../components/forms/budget-form";
 import { useTranslation } from "react-i18next";
 import NavBarSimple from "../components/navbar-simple";
-import { useRouter } from "next/router";
 
 export default function LetsWorkTogether() {
   const { t } = useTranslation("letsWorkTogether");
@@ -32,13 +31,5 @@ export default function LetsWorkTogether() {
 }
 
 LetsWorkTogether.getLayout = function getLayout(page: React.ReactNode) {
-  const router = useRouter();
-  const backURL = router.query["backURL"];
-  if (backURL) {
-    return (
-      <Layout navBar={<NavBarSimple href={`${backURL}`} />}>{page}</Layout>
-    );
-  } else {
-    return <Layout navBar={<NavBarSimple />}>{page}</Layout>;
-  }
+  return <Layout navBar={<NavBarSimple />}>{page}</Layout>;
 };
