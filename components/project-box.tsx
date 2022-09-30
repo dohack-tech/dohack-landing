@@ -4,10 +4,12 @@ export default function ProjectBox({
   title,
   body,
   action,
+  href = "/sounds-like-you",
 }: {
   title: string;
   body: string;
   action: string;
+  href?: string;
 }) {
   return (
     <div className="flex-1">
@@ -15,7 +17,7 @@ export default function ProjectBox({
         {title}
       </p>
       <p className="mb-5 text-sm">{body}</p>
-      <ArrowLink href="/sounds-like-you">{action}</ArrowLink>
+      <ArrowLink href={href}>{action}</ArrowLink>
     </div>
   );
 }

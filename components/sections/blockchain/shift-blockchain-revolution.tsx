@@ -91,6 +91,7 @@ export default function ShiftBlockchainRevolution() {
             body={t(item.body)}
             action={t(item.action)}
             key={index}
+            href="/sounds-like-you?backURL=/blockchain"
           />
         ))}
       </div>

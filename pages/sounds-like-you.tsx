@@ -4,6 +4,7 @@ import Layout from "../components/layout";
 import FormProviderContext from "../components/forms/form-provider-context";
 import ContactForm from "../components/forms/contact-form";
 import { useTranslation } from "react-i18next";
+import NavBarSimple from "../components/navbar-simple";
 
 export default function SoundsLikeYou() {
   const { t } = useTranslation("soundsLikeYou");
@@ -30,5 +31,5 @@ export default function SoundsLikeYou() {
 }
 
 SoundsLikeYou.getLayout = function getLayout(page: React.ReactNode) {
-  return <Layout simpleNavigation>{page}</Layout>;
+  return <Layout navBar={<NavBarSimple />}>{page}</Layout>;
 };

@@ -49,6 +49,7 @@ export default function TechnologicalStack() {
             key={`${title} ${text}`}
             title={title}
             text={text}
+            href="/lets-work-together?backURL=/blockchain"
           />
         ))}
       </div>

@@ -4,9 +4,11 @@ import ArrowLink from "../../arrow-link";
 export default function TechnologicalStackBox({
   title,
   text,
+  href = "/lets-work-together",
 }: {
   title: string;
   text?: string;
+  href?: string;
 }) {
   const { t } = useTranslation();
   return (
@@ -14,7 +16,7 @@ export default function TechnologicalStackBox({
       <p className="font-highlight text-lg">{title}</p>
       <div className="flex-wrap flex flex-col md:flex-row flex-1 items-start md:items-end justify-between">
         {!!text && <p className="my-3">{text}</p>}
-        <ArrowLink href="/lets-work-together">{t("CONTACT US")}</ArrowLink>
+        <ArrowLink href={href}>{t("CONTACT US")}</ArrowLink>
       </div>
     </div>
   );
