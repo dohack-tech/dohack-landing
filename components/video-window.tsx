@@ -36,7 +36,7 @@ export default function VideoWindow({
       {videoSrc && (
         <video
           ref={videoRef}
-          className="absolute inset-2 w-[calc(100%-1rem)]"
+          className="m-auto absolute inset-2 w-[calc(100%-1rem)]"
           muted
           loop
         >
@@ -45,7 +45,7 @@ export default function VideoWindow({
         </video>
       )}
       <Image
-        className={`transition-opacity duration-700 ${
+        className={`m-auto transition-opacity duration-700 ${
           videoPlayed ? "opacity-0" : "opacity-1"
         }`}
         objectFit="fill"

@@ -1,0 +1,77 @@
+import { useEffect } from "react";
+import Image from "next/image";
+import { motion, useAnimationControls } from "framer-motion";
+import halo from "../../../public/halo.png";
+
+const HALO_STEPS = [
+  { time: 0, x: "0%", y: "0%" },
+  { time: 0.28, x: "10%", y: "10%" },
+  { time: 0.36, x: "20%", y: "20%" },
+  { time: 0.43, x: "30%", y: "30%" },
+  { time: 0.48, x: "50%", y: "60%" },
+  { time: 0.54, x: "60%", y: "80%" },
+  { time: 0.58, x: "70%", y: "90%" },
+  { time: 0.64, x: "50%", y: "115%" },
+  { time: 0.68, x: "30%", y: "130%" },
+  { time: 0.72, x: "0%", y: "150%" },
+  { time: 0.76, x: "20%", y: "130%" },
+  { time: 0.78, x: "45%", y: "110%" },
+  { time: 0.84, x: "72%", y: "80%" },
+  { time: 0.88, x: "68%", y: "30%" },
+  { time: 0.9, x: "32%", y: "20%" },
+  { time: 1, x: "0%", y: "0%" },
+];
+
+const HALO_ANIMATION = (restart = false) => ({
+  x: [...(restart ? [null] : []), ...HALO_STEPS.map((step) => step.x || "0%")],
+  y: [...(restart ? [null] : []), ...HALO_STEPS.map((step) => step.y || "0%")],
+});
+
+const TIMES = (restart = false) => [
+  ...(restart ? [1] : []),
+  ...HALO_STEPS.map((step) => step.time ?? 1),
+];
+
+export default function MovingHaloBlockchain({
+  className,
+}: {
+  className?: string;
+}) {
+  const controls = useAnimationControls();
+
+  useEffect(() => {
+    controls.start(HALO_ANIMATION());
+  }, [controls]);
+
+  return (
+    <motion.div
+      aria-hidden
+      className={className}
+      animate={controls}
+      transition={{
+        duration: 25,
+        ease: "linear",
+        repeat: Infinity,
+        delay: 5.5,
+        repeatDelay: 1,
+        times: TIMES(),
+      }}
+    >
+      <motion.div
+        animate={{ opacity: [0.7, 1, 0.7] }}
+        transition={{
+          duration: 1.5,
+          repeat: Infinity,
+        }}
+      >
+        <Image
+          className="pointer-events-none select-none"
+          width={300}
+          height={300}
+          src={halo}
+          alt=""
+        />
+      </motion.div>
+    </motion.div>
+  );
+}
