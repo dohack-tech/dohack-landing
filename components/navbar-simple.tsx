@@ -14,7 +14,7 @@ export default function NavBarSimple({ href = "/" }: { href?: string }) {
         <a>
           <Image
             src={backIcon}
-            alt={t("back button icon")}
+            alt={t("Back")}
             objectFit="contain"
             width={34}
             height={34}
