@@ -1,4 +1,7 @@
 {
+  "footer": {
+    "Copyright © do|hack|® {{year}}": "Copyright © do|hack|® {{year}}"
+  },
   "startSection": {
     "Your Journey": "Your Journey"
   },
