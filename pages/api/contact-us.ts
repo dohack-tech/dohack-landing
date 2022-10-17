@@ -65,7 +65,8 @@ const SUBJECT = (formType: string) =>
   ({
     "sounds-like-you": "Sounds like you",
     budget: "Lets Work Together",
-  }[formType] || "Unkown Form");
+    apply: "Job Position",
+  }[formType] || "Unknown Form");
 
 function createFormData(fields: formidable.Fields, files: formidable.Files) {
   var formData = new FormData();
@@ -80,6 +81,13 @@ function createFormData(fields: formidable.Fields, files: formidable.Files) {
     `Name: ${fields.name as string}
 Email: ${fields.email as string}
 Message: ${fields.description as string}
+${
+  fields.formType === "apply"
+    ? `
+LinkedIn: ${fields.linkedin as string}
+Posición: ${fields.positionID as string}`
+    : ""
+}
 Budget: ${fields.formType === "budget" ? (fields.budget as string) : "-"}`
   );
   if (files && !(files.file as unknown as File[])?.length) {

@@ -24,7 +24,6 @@ import avatarVictor from "../public/avatarVictor.png";
 import avatarMartin from "../public/avatarMartin.png";
 import avatarOriana from "../public/avatarOriana.png";
 
-import dohackSticker from "../public/dohackSticker.png";
 import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
 import redHalo from "../public/red-halo.png";
@@ -38,13 +37,7 @@ import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
 import WindowContainer from "../components/window-container";
-
-const openPositions = [
-  { title: "Ruby developer", area: "Engineering" },
-  { title: "Frontend developer", area: "Engineering" },
-  { title: "UX Design SR", area: "Design" },
-  { title: "Product analyst", area: "Product" },
-];
+import { JobPosition } from "../constants/types";
 
 const crewComments = [
   {
@@ -52,7 +45,7 @@ const crewComments = [
     name: "Lucas Chiariza",
     role: "Product Leader",
     message:
-      "When you work at do hack you are priciple motivated by the challenges your are trying to achive, but more importat by people you have arround who motivated you to jump to your next level.",
+      "When you work at do hack you are mainly motivated by the challenges your are trying to achieve, but more important by people you have around who motivated you to jump to your next level.",
   },
   {
     photo: avatarBautista,
@@ -83,7 +76,11 @@ const crewComments = [
       "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using the latest techs and we are always learning.",
   },
 ];
-export default function AboutUs() {
+export default function AboutUs({
+  openPositions,
+}: {
+  openPositions: JobPosition[];
+}) {
   const { t } = useTranslation("aboutUs");
   return (
     <>
@@ -106,7 +103,7 @@ export default function AboutUs() {
         </h1>
         <p>{t("We believe that full potential can only be")}</p>
         <p className="mb-12">
-          {t("achived when we all work ")}
+          {t("achieved when we all work ")}
           <span className="font-highlight text-highlight">{t("together")}</span>
         </p>
         <VideoWindow
@@ -379,7 +376,7 @@ export default function AboutUs() {
           <BenefitBox
             title={t("Extra\nweek off 🏖️​")}
             body={t(
-              "Resting is as important as archieving successful outcomes, that’s why we offer an extra week for holidays."
+              "Resting is as important as achieving successful outcomes, that’s why we offer an extra week for holidays."
             )}
           />
           <BenefitBox
@@ -397,31 +394,29 @@ export default function AboutUs() {
           <BenefitBox
             title={t("Office\nDay 💻​")}
             body={t(
-              "Altough we fully support remote work, there is nothing like sharing a cup of coffee or maybe a beer between meetings."
+              "Although we fully support remote work, there is nothing like sharing a cup of coffee or maybe a beer between meetings."
             )}
           />
           <BenefitBox
             title={t("Learning\ncourses 📚​​")}
             body={t(
-              "We love learning new stuff, that’s why we offer many courses to keep the team up to date with the latests techinologies."
+              "We love learning new stuff, that’s why we offer many courses to keep the team up to date with the latests technologies."
             )}
           />
         </div>
       </Section>
-      <Section id="open-positions" className="pb-20 md:pb-28">
-        <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
-          {t("Take a look at\nour open positions")}
-        </h2>
-        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
-          {openPositions.map(({ title, area }) => (
-            <JobPositionItem
-              key={`${title} ${area}`}
-              title={title}
-              area={area}
-            />
-          ))}
-        </div>
-      </Section>
+      {openPositions?.length > 0 && (
+        <Section id="open-positions" className="pb-20 md:pb-28">
+          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+            {t("Take a look at\nour open positions")}
+          </h2>
+          <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
+            {openPositions.map((position) => (
+              <JobPositionItem key={position.id} position={position} />
+            ))}
+          </div>
+        </Section>
+      )}
       <Section className="pb-28">
         <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
           <div className="flex flex-col">
@@ -469,3 +464,14 @@ export default function AboutUs() {
 AboutUs.getLayout = function getLayout(page: React.ReactNode) {
   return <Layout>{page}</Layout>;
 };
+
+export async function getServerSideProps() {
+  const res = await fetch("https://dohack-landing-api.herokuapp.com/positions");
+  const data = await res.json();
+
+  return {
+    props: {
+      openPositions: data.positions || [],
+    },
+  };
+}

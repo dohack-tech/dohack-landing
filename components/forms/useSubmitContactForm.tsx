@@ -6,7 +6,10 @@ export default function useSubmitContactForm<
         file: FileList;
       }
     | { [key: string]: string }
->(formType: "sounds-like-you" | "budget") {
+>(
+  formType: "sounds-like-you" | "budget" | "apply",
+  ...extraFields: { field: string; value: string }[]
+) {
   const [isLoading, setIsLoading] = useState(false);
   const [status, setStatus] = useState<"success" | "error" | null>(null);
   function submitContactForm({ file, ...data }: T) {
@@ -16,6 +19,9 @@ export default function useSubmitContactForm<
     });
     formData.append("file", file[0]);
     formData.append("formType", formType);
+    extraFields.forEach((extraField) => {
+      formData.append(extraField.field, extraField.value);
+    });
 
     setIsLoading(true);
     setStatus(null);

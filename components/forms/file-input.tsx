@@ -4,7 +4,13 @@ import documentIcon from "../../public/icons/document.svg";
 import { useTranslation } from "react-i18next";
 import { useFormContext } from "react-hook-form";
 
-export default function FileInput({ name }: { name: string }) {
+export default function FileInput({
+  name,
+  label,
+}: {
+  name: string;
+  label?: string;
+}) {
   const {
     register,
     setValue,
@@ -58,7 +64,7 @@ export default function FileInput({ name }: { name: string }) {
   return (
     <div className="w-full mb-5 lg:ml-[32px] lg:w-[35%] lg:mb-0">
       <h3 className="font-regular mb-[10px] text-2xl lg:text-3xl">
-        {t("Add your Doc👇")}
+        {label || t("Add your Doc👇")}
       </h3>
       <p className="text-base font-regular">{t("We accept")}</p>
       <p className="text-base font-regular">

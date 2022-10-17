@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .md-content {
+    * {
+      @apply text-[#A0A0A0] leading-10;
+    }
+
+    p,
+    ul {
+      @apply mb-8;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      @apply font-highlight text-highlight text-[23px] leading-3 mb-2;
+    }
+
+    ul {
+      @apply list-disc list-inside;
+    }
+  }
+}

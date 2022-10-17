@@ -66,7 +66,7 @@ export default function BudgetForm() {
               className={`input-white ${
                 errors?.email?.message ? "input-with-error " : ""
               }`}
-              placeholder={t("ejemplo@mail.com")}
+              placeholder={t("example@mail.com")}
               type="text"
               {...register("email", {
                 required: t("This field is required"),

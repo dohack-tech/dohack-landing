@@ -84,7 +84,11 @@ export default function Footer() {
             {t("Contact Us 🖖 👽​")}​
           </ButtonLink>
         </div>
-        <p className="text-xs">{t("Copyright © do|hack|® 2022")}</p>
+        <p className="text-xs">
+          {t("Copyright © do|hack|® {{year}}", {
+            year: new Date().getFullYear(),
+          })}
+        </p>
       </div>
     </footer>
   );

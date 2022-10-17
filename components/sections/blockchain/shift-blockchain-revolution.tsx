@@ -80,7 +80,7 @@ export default function ShiftBlockchainRevolution() {
             />
           </div>
           <div className="w-full hidden lg:block absolute z-10 top-0 left-0 lg:top-[-50px] lg:left-[-8%] lg:max-w-[621px]">
-            <Image className="w-full" src={orbit} alt={t("Orbit Apollo")} />
+            <Image className="w-full" src={orbit} alt="" />
           </div>
         </div>
       </div>
