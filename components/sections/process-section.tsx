@@ -3,7 +3,7 @@ import Section from "../../components/section";
 import apolloStatueFull from "../../public/apolloStatueFull.png";
 import ProcessStep from "../../components/process-step";
 import { useTranslation } from "react-i18next";
-import { Parallax, useParallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "../Parallax";
 
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import NavLinks from "./nav-links";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax } from "./Parallax";
 import ButtonLink from "./button-link";
 
 export default function Footer() {

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax } from "../Parallax";
 import verticalArrow from "../../public/verticalArrow.png";
 import apolloStatuePose from "../../public/apolloStatuePose.png";
 import videoPreview1 from "../../public/videos/videoPreview1.png";

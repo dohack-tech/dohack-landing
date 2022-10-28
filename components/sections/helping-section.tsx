@@ -4,7 +4,7 @@ import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
 import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
 import Slider from "../slider";
-import { useParallax } from "react-scroll-parallax";
+import { useParallax } from "../Parallax";
 import ArrowLink from "../arrow-link";
 
 const ITEMS = [

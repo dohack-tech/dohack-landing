@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax } from "../Parallax";
 import apolloStatueHead from "../../public/apolloStatueHead.png";
 import verticalArrow from "../../public/verticalArrow.png";
 import Section from "../section";

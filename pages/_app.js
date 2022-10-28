@@ -1,5 +1,4 @@
 import Script from "next/script";
-import { ParallaxProvider } from "react-scroll-parallax";
 import "../styles/globals.css";
 import "../styles/fonts.css";
 import "../styles/glitchAnimation.scss";
@@ -31,9 +30,7 @@ function MyApp({ Component, pageProps }) {
           </Script>
         </>
       )}
-      <ParallaxProvider>
-        {getLayout(<Component {...pageProps} />)}
-      </ParallaxProvider>
+      {getLayout(<Component {...pageProps} />)}
     </>
   );
 }

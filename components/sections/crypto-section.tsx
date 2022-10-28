@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Section from "../section";
 import exp from "../../public/exp.png";
-import { Parallax, useParallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "../Parallax";
 import ButtonLink from "../button-link";
 import ProjectBox from "../project-box";
 import { useTranslation } from "react-i18next";

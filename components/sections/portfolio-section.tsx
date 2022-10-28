@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
-import { Parallax, useParallax } from "react-scroll-parallax";
+import { Parallax, useParallax } from "../Parallax";
 import PortfolioItem from "../../components/portfolio-item";
 import Section from "../../components/section";
 

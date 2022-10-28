@@ -30,7 +30,7 @@ import redHalo from "../public/red-halo.png";
 import team from "../public/team.png";
 import VideoWindow from "../components/video-window";
 import ArrowLink from "../components/arrow-link";
-import { Parallax } from "react-scroll-parallax";
+import { Parallax } from "../components/Parallax";
 import GlitchedImage from "../components/glitched-image";
 import CrewComment from "../components/crew-comment";
 import Slider from "../components/slider";
