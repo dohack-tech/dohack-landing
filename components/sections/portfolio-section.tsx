@@ -36,6 +36,48 @@ import skydropx32 from "../../public/portfolio/skydropx-3-2.png";
 import skydropx33 from "../../public/portfolio/skydropx-3-3.png";
 import ArrowLink from "../arrow-link";
 
+const ccoinsImages = [
+  [ccoins11, ccoins12, ccoins13].map((image, index) => (
+    <div key={`ccoins1${index + 1}`}>
+      <Image alt="" width={107} height={231} objectFit="contain" src={image} />
+    </div>
+  )),
+  [ccoins21, ccoins22, ccoins23, ccoins24].map((image, index) => (
+    <div key={`ccoins2${index + 1}`}>
+      <Image alt="" width={107} height={231} objectFit="contain" src={image} />
+    </div>
+  )),
+  [ccoins31, ccoins32, ccoins33].map((image, index) => (
+    <div key={`ccoins3${index + 1}`}>
+      <Image alt="" width={371} height={202} objectFit="contain" src={image} />
+    </div>
+  )),
+];
+
+const skydropxImages = [
+  [skydropx33].map((image, index) => (
+    <div key={`skydropx1${index + 1}`}>
+      <Image alt="" width={410} height={229} objectFit="contain" src={image} />
+    </div>
+  )),
+  [skydropx21, skydropx22, skydropx23].map((image, index) => (
+    <div key={`skydropx2${index + 1}`}>
+      <Image alt="" width={409} height={230} objectFit="contain" src={image} />
+    </div>
+  )),
+  [skydropx31, skydropx32, skydropx33].map((image, index) => (
+    <div key={`skydropx3${index + 1}`}>
+      <Image
+        alt=""
+        width={410}
+        height={index === 1 ? 388 : 229}
+        objectFit="contain"
+        src={image}
+      />
+    </div>
+  )),
+];
+
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
   const parallaxFirst = useParallax({
@@ -44,78 +86,6 @@ export default function PortfolioSection() {
   const parallaxSecond = useParallax({
     translateY: [20, -30],
   });
-
-  const ccoinsImages = [
-    [ccoins11, ccoins12, ccoins13].map((image, index) => (
-      <div key={`ccoins1${index + 1}`}>
-        <Image
-          alt=""
-          width={107}
-          height={231}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-    [ccoins21, ccoins22, ccoins23, ccoins24].map((image, index) => (
-      <div key={`ccoins2${index + 1}`}>
-        <Image
-          alt=""
-          width={107}
-          height={231}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-    [ccoins31, ccoins32, ccoins33].map((image, index) => (
-      <div key={`ccoins3${index + 1}`}>
-        <Image
-          alt=""
-          width={371}
-          height={202}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-  ];
-
-  const skydropxImages = [
-    [skydropx33].map((image, index) => (
-      <div key={`skydropx1${index + 1}`}>
-        <Image
-          alt=""
-          width={410}
-          height={229}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-    [skydropx21, skydropx22, skydropx23].map((image, index) => (
-      <div key={`skydropx2${index + 1}`}>
-        <Image
-          alt=""
-          width={409}
-          height={230}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-    [skydropx31, skydropx32, skydropx33].map((image, index) => (
-      <div key={`skydropx3${index + 1}`}>
-        <Image
-          alt=""
-          width={410}
-          height={index === 1 ? 388 : 229}
-          objectFit="contain"
-          src={image}
-        />
-      </div>
-    )),
-  ];
 
   return (
     <Section id="projects">
