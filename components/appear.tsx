@@ -1,4 +1,4 @@
-import { useInView } from "framer-motion";
+// import { useInView } from "framer-motion";
 import React, { ComponentProps, useRef } from "react";
 
 type Direction = "top" | "right" | "bottom" | "left";
@@ -26,8 +26,8 @@ export default function Appear({
   ...props
 }: Props) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin });
-
+  // const isInView = useInView(ref, { once: true, margin });
+  const isInView = true;
   return (
     <Tag
       ref={ref}
