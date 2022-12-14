@@ -119,9 +119,11 @@ export default function AboutUs({
                 "There are no good results without a good environment. We encourage ownership of tasks, proactivity in solutions, passion for what we do, and having fun while doing it."
               )}
             </p>
-            <ArrowLink scrollTo="open-positions">
-              {t("Take a look at\nour open positions")}
-            </ArrowLink>
+            {openPositions.length > 0 && (
+              <ArrowLink scrollTo="open-positions">
+                {t("Take a look at\nour open positions")}
+              </ArrowLink>
+            )}
           </div>
         </VideoWindow>
       </Section>
@@ -183,9 +185,11 @@ export default function AboutUs({
               />
             </Parallax>
           </div>
-          <ArrowLink scrollTo="open-positions">
-            {t("Take a look at\nour open positions")}
-          </ArrowLink>
+          {openPositions.length > 0 && (
+            <ArrowLink scrollTo="open-positions">
+              {t("Take a look at\nour open positions")}
+            </ArrowLink>
+          )}
         </div>
       </Section>
       <Section className="font-highlight relative z-10">
@@ -466,12 +470,22 @@ AboutUs.getLayout = function getLayout(page: React.ReactNode) {
 };
 
 export async function getServerSideProps() {
-  const res = await fetch("https://dohack-landing-api.herokuapp.com/positions");
-  const data = await res.json();
+  try {
+    const res = await fetch(
+      "https://dohack-landing-api.herokuapp.com/positions"
+    );
+    const data = await res.json();
 
-  return {
-    props: {
-      openPositions: data.positions || [],
-    },
-  };
+    return {
+      props: {
+        openPositions: data.positions || [],
+      },
+    };
+  } catch (e) {
+    return {
+      props: {
+        openPositions: [],
+      },
+    };
+  }
 }
