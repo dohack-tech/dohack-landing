@@ -12,6 +12,7 @@ import "../config/i18n";
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const GADDS_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GADDS_MEASUREMENT_ID;
 const PIXEL_META_ID = process.env.NEXT_PUBLIC_PIXEL_META_ID;
+const FACEBOOK_DOMAIN_ID = process.env.NEXT_PUBLIC_FACEBOOK_DOMAIN_ID;
 
 function MyApp({ Component, pageProps }) {
   const getLayout = Component.getLayout || ((page) => page);
@@ -82,6 +83,15 @@ function MyApp({ Component, pageProps }) {
           </Head>
         </>
       )}
+      {FACEBOOK_DOMAIN_ID && (
+        <Head>
+          <meta
+            name="facebook-domain-verification"
+            content={FACEBOOK_DOMAIN_ID}
+          />
+        </Head>
+      )}
+
       <ParallaxProvider>
         {getLayout(<Component {...pageProps} />)}
       </ParallaxProvider>
