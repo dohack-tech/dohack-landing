@@ -52,7 +52,7 @@ export default function BlockchainAcademy() {
             <Image src={lightbulbImage} alt="" />
           </Parallax>
         </div>
-        <div className="absolute -z-10 bg-black bottom-0 w-full lg:w-[70%] right-0">
+        <div className="absolute -z-10 bg-white bottom-0 w-full lg:w-[70%] right-0">
           <GlitchedImage src={apoloAcademy} containerClassName="opacity-10" />
         </div>
       </div>

@@ -36,10 +36,10 @@ export default function BlockchainAndCrypto() {
           </p>
         </div>
         <div className="flex items-center justify-center relative mt-10 w-full lg:ml-auto lg:my-0 lg:w-[40%] 2xl:w-[468px]">
-          <WindowContainer className="hidden w-full lg:block max-w-[468px] absolute top-0 ml-[46px] mt-[30px] bg-black h-full" />
-          <WindowContainer className="hidden w-full lg:block max-w-[468px] absolute top-0 ml-[22px] mt-[15px] bg-black h-full" />
+          <WindowContainer className="hidden w-full lg:block max-w-[468px] absolute top-0 ml-[46px] mt-[30px] bg-white h-full" />
+          <WindowContainer className="hidden w-full lg:block max-w-[468px] absolute top-0 ml-[22px] mt-[15px] bg-white h-full" />
           <VideoWindow
-            className="w-full bg-black lg:max-w-[468px] lg:absolute lg:top-0 h-full"
+            className="w-full bg-white lg:max-w-[468px] lg:absolute lg:top-0 h-full"
             preview={videoPreview4}
             videoSrc="videos/video4.mp4"
           />

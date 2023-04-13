@@ -271,7 +271,7 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <div className="absolute -z-10 bg-black w-[650px] bottom-10 left-[430px]">
+        <div className="absolute -z-10 bg-white w-[650px] bottom-10 left-[430px]">
           <GlitchedImage
             src={apolloStatuePose}
             containerClassName="opacity-30"

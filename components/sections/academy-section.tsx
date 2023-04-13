@@ -20,7 +20,7 @@ export default function AcademySection() {
       containerClassName="overflow-y-hidden"
       id="academy"
     >
-      <div className="absolute -z-10 bg-black -bottom-10 sm:-bottom-20">
+      <div className="absolute -z-10 bg-white -bottom-10 sm:-bottom-20">
         <GlitchedImage src={apolloStatuePose} />
       </div>
       <h2 className="font-highlight">

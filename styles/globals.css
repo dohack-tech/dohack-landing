@@ -8,7 +8,7 @@
   }
 
   .label-col span {
-    @apply inline-flex bg-black z-10 ml-[23px] px-2 text-sm md:text-base;
+    @apply inline-flex bg-white z-10 ml-[23px] px-2 text-sm md:text-base;
   }
 
   .input-white {
@@ -26,8 +26,8 @@
 
 html,
 body {
-  background-color: black;
-  color: white;
+  background-color: white;
+  color: black;
   padding: 0;
   margin: 0;
   width: 100%;
