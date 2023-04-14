@@ -1,9 +1,7 @@
-import GlitchedImage from "../../components/glitched-image";
-import Section from "../../components/section";
-import apolloStatueFull from "../../public/apolloStatueFull.png";
-import ProcessStep from "../../components/process-step";
 import { useTranslation } from "react-i18next";
 import { Parallax, useParallax } from "react-scroll-parallax";
+import Section from "../../../components/section";
+import ProcessStep from "../../../components/process-step";
 
 export default function ProcessSection() {
   const { t } = useTranslation("processSection");

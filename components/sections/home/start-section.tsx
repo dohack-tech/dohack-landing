@@ -1,11 +1,10 @@
-import { useState } from "react";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
-import apolloStatueHeadLines from "../../public/apolloStatueHeadLines.svg";
-import verticalArrow from "../../public/verticalArrow.png";
-import Section from "../section";
-import Appear from "../appear";
+
+import apolloStatueHeadLines from "../../../public/apolloStatueHeadLines.svg";
+import verticalArrow from "../../../public/verticalArrow.png";
+import Section from "../../section";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");

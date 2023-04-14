@@ -1,11 +1,11 @@
-import Image from "next/image";
-import Section from "../section";
-import apolloStatueHeadClose from "../../public/apolloStatueHeadClose.png";
-import dohackSticker from "../../public/dohackSticker.png";
 import { useTranslation } from "react-i18next";
-import Slider from "../slider";
 import { useParallax } from "react-scroll-parallax";
-import ArrowLink from "../arrow-link";
+import Image from "next/image";
+
+import Section from "../../section";
+import apolloStatueHeadClose from "../../../public/apolloStatueHeadClose.png";
+import dohackStickerGreen from "../../../public/dohackStickerGreen.png";
+import Slider from "../../slider";
 
 const ITEMS = [
   {
@@ -74,30 +74,36 @@ export default function HelpingSection() {
         </Slider>
       }
     >
-      <div className="absolute left-1/3 top-5">
-        <Image alt="" src={apolloStatueHeadClose} />
-        <div className="absolute -right-10 top-20">
-          <Image alt="" src={dohackSticker} />
-        </div>
-      </div>
       <h2 className="font-highlight">
         <span ref={parallaxFirst.ref} className="block text-5xl md:text-7xl">
           {t("We enjoy")}
         </span>
         <span ref={parallaxSecond.ref} className="block">
           <span className="block text-highlight text-[15vw] md:text-8xl">
-            {t("Helping")}
+            {t("Empowering")}
           </span>
-          <span className="block text-[14vw] md:text-6xl max-w-sm">
-            {t("startups and industry leaders")}
-          </span>
+          <div className="flex row relative -z-10 -mt-2">
+            <span className="block text-[14vw] md:text-[55px] leading-none max-w-sm">
+              {t("startups and industry leaders")}
+            </span>
+            <div className="relative">
+              <Image
+                className="rounded-3xl"
+                alt=""
+                src={apolloStatueHeadClose}
+              />
+              <div className="absolute -right-10 top-20">
+                <Image alt="" src={dohackStickerGreen} />
+              </div>
+            </div>
+          </div>
         </span>
       </h2>
-      <p>{t("build products that are simple,")}</p>
-      <p>{t("beautiful, and easy to use.")}</p>
-      <ArrowLink className="md:hidden mt-4" href="/about-us">
-        {t("Know more about us!")}
-      </ArrowLink>
+      <p>
+        {t(
+          "to build digital products that are simple, beautiful, and easy to use."
+        )}
+      </p>
     </Section>
   );
 }

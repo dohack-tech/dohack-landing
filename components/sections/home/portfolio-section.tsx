@@ -1,40 +1,42 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { Parallax, useParallax } from "react-scroll-parallax";
-import PortfolioItem from "../../components/portfolio-item";
-import Section from "../../components/section";
 
-import pezo1 from "../../public/portfolio/pezo-1.png";
-import pezo2 from "../../public/portfolio/pezo-2.png";
+import PortfolioItem from "../../../components/portfolio-item";
+import Section from "../../../components/section";
 
-import ccoins11 from "../../public/portfolio/ccoins-1-1.png";
-import ccoins12 from "../../public/portfolio/ccoins-1-2.png";
-import ccoins13 from "../../public/portfolio/ccoins-1-3.png";
+import pezo1 from "../../../public/portfolio/pezo-1.png";
+import pezo2 from "../../../public/portfolio/pezo-2.png";
 
-import ccoins21 from "../../public/portfolio/ccoins-2-1.png";
-import ccoins22 from "../../public/portfolio/ccoins-2-2.png";
-import ccoins23 from "../../public/portfolio/ccoins-2-3.png";
-import ccoins24 from "../../public/portfolio/ccoins-2-4.png";
+import ccoins11 from "../../../public/portfolio/ccoins-1-1.png";
+import ccoins12 from "../../../public/portfolio/ccoins-1-2.png";
+import ccoins13 from "../../../public/portfolio/ccoins-1-3.png";
 
-import ccoins31 from "../../public/portfolio/ccoins-3-1.png";
-import ccoins32 from "../../public/portfolio/ccoins-3-2.png";
-import ccoins33 from "../../public/portfolio/ccoins-3-3.png";
+import ccoins21 from "../../../public/portfolio/ccoins-2-1.png";
+import ccoins22 from "../../../public/portfolio/ccoins-2-2.png";
+import ccoins23 from "../../../public/portfolio/ccoins-2-3.png";
+import ccoins24 from "../../../public/portfolio/ccoins-2-4.png";
 
-import increase1 from "../../public/portfolio/increase-1.png";
-import increase2 from "../../public/portfolio/increase-2.png";
-import increase3 from "../../public/portfolio/increase-3.png";
-import increase4 from "../../public/portfolio/increase-4.png";
+import ccoins31 from "../../../public/portfolio/ccoins-3-1.png";
+import ccoins32 from "../../../public/portfolio/ccoins-3-2.png";
+import ccoins33 from "../../../public/portfolio/ccoins-3-3.png";
 
-import skydropxOvals from "../../public/portfolio/skydropx-ovals.png";
+import increase1 from "../../../public/portfolio/increase-1.png";
+import increase2 from "../../../public/portfolio/increase-2.png";
+import increase3 from "../../../public/portfolio/increase-3.png";
+import increase4 from "../../../public/portfolio/increase-4.png";
 
-import skydropx21 from "../../public/portfolio/skydropx-2-1.png";
-import skydropx22 from "../../public/portfolio/skydropx-2-2.png";
-import skydropx23 from "../../public/portfolio/skydropx-2-3.png";
+import skydropxOvals from "../../../public/portfolio/skydropx-ovals.png";
 
-import skydropx31 from "../../public/portfolio/skydropx-3-1.png";
-import skydropx32 from "../../public/portfolio/skydropx-3-2.png";
-import skydropx33 from "../../public/portfolio/skydropx-3-3.png";
-import ArrowLink from "../arrow-link";
+import skydropx21 from "../../../public/portfolio/skydropx-2-1.png";
+import skydropx22 from "../../../public/portfolio/skydropx-2-2.png";
+import skydropx23 from "../../../public/portfolio/skydropx-2-3.png";
+
+import skydropx31 from "../../../public/portfolio/skydropx-3-1.png";
+import skydropx32 from "../../../public/portfolio/skydropx-3-2.png";
+import skydropx33 from "../../../public/portfolio/skydropx-3-3.png";
+
+import ArrowLink from "../../arrow-link";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
