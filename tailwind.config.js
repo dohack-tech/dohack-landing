@@ -7,8 +7,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        highlight: "#91EE75",
+        highlight: "#7A73FF",
         "purple-dohack": "#7A73FF",
+        "green-dohack": "#91EE75",
       },
       fontFamily: {
         highlight: ["Neue Metana Next", "Georgia", "serif"],

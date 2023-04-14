@@ -19,8 +19,8 @@ export default function WindowDialog({
       <div className="fixed inset-0 overflow-scroll flex items-start justify-center p-4">
         {/* Container to center the panel */}
         <div className="flex min-h-full items-center justify-center">
-          <Dialog.Panel className="mx-auto border border-white w-full max-w-6xl bg-white">
-            <div className="flex flex-row p-2 bg-white items-center justify-end">
+          <Dialog.Panel className="mx-auto border border-black w-full max-w-6xl bg-black">
+            <div className="flex flex-row p-2 bg-black items-center justify-end">
               <button onClick={onClose}>
                 <p className="text-black">X</p>
               </button>

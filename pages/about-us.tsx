@@ -271,13 +271,6 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <div className="absolute -z-10 bg-white w-[650px] bottom-10 left-[430px]">
-          <GlitchedImage
-            src={apolloStatuePose}
-            containerClassName="opacity-30"
-            imageAClassName="blend-"
-          />
-        </div>
         <h2 className="font-highlight whitespace-pre-line text-4xl">
           {t("What's the crew saying\nabout working at")}
         </h2>

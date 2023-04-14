@@ -20,9 +20,6 @@ export default function AcademySection() {
       containerClassName="overflow-y-hidden"
       id="academy"
     >
-      <div className="absolute -z-10 bg-white -bottom-10 sm:-bottom-20">
-        <GlitchedImage src={apolloStatuePose} />
-      </div>
       <h2 className="font-highlight">
         <span className="block text-highlight text-4xl md:text-6xl">
           {t("do|hack|")}

@@ -12,11 +12,11 @@
   }
 
   .input-white {
-    @apply appearance-none outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
+    @apply appearance-none outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-black -mt-3 focus:border-green-dohack text-sm md:text-base;
   }
 
   .textarea-white {
-    @apply appearance-none	 outline-none transition-all py-3 pl-[23px] h-[88px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
+    @apply appearance-none	 outline-none transition-all py-3 pl-[23px] h-[88px] flex items-center w-full bg-transparent border border-black -mt-3 focus:border-green-dohack text-sm md:text-base;
   }
 
   .input-with-error {

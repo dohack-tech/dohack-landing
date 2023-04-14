@@ -10,56 +10,36 @@ import Appear from "../appear";
 export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
-    <Section className="pt-28">
-      <div className="relative z-10">
-        <h1 className="font-highlight">
-          <Appear Tag="span" from="left" className="text-5xl md:text-7xl">
-            {t("Your Journey")}
-          </Appear>
-          <Appear Tag="span" from="left" className="text-5xl md:text-7xl">
-            {t("to the future")}
-          </Appear>
-          <Appear
-            from="bottom"
-            className="text-highlight text-7xl md:text-9xl -mt-7"
-          >
-            {t("starts")}
-          </Appear>
-          <Appear
-            from="bottom"
-            className="text-highlight text-7xl md:text-9xl -mt-7"
-          >
-            {t("here")}
-          </Appear>
-        </h1>
-        <Appear from="bottom">
-          <p>{t("We design software solutions")}</p>
-          <p>
-            {t("to grow your business ")}
-            <span className="font-highlight text-highlight">{t("robust")}</span>
-          </p>
-        </Appear>
-        <div className="absolute -z-10 bottom-0 left-48">
-          <Appear>
-            <div>
-              <Image
-                priority
-                alt=""
-                layout="fixed"
-                objectFit="contain"
-                width={349}
-                height={349}
-                src={apolloStatueHeadLines}
-              />
-            </div>
-          </Appear>
+    <Section className="pt-28" containerClassName="items-center">
+      <div>
+        <div className="flex row mb-4">
+          <div className="mr-7">
+            <Image
+              priority
+              alt=""
+              width={240}
+              height={360}
+              src={apolloStatueHeadLines}
+            />
+          </div>
+          <h1 className="font-highlight text-[48px] md:text-[48px] whitespace-pre leading-none mt-auto">
+            {t("Your ")}
+            <span className="text-highlight">{t("strategic partner")}</span>
+            {t("\nin digital product")}
+            <p className="text-highlight text-[75px] md:text-[75px]">
+              {t("design and\ndevelopment.")}
+            </p>
+          </h1>
         </div>
+        <p className="text-2xl">
+          {t(
+            "Beyond software development: expertise, knowledge and experience at your service."
+          )}
+        </p>
       </div>
-      <Appear>
-        <Parallax className="pt-36 pb-24" translateY={[-25, 25]}>
-          <Image src={verticalArrow} alt="" priority />
-        </Parallax>
-      </Appear>
+      <Parallax className="pt-36 pb-24 self-start" translateY={[-25, 25]}>
+        <Image src={verticalArrow} alt="" priority />
+      </Parallax>
     </Section>
   );
 }
