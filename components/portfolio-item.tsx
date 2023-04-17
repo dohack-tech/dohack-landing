@@ -14,15 +14,17 @@ export default function PortfolioItem({
   image: React.ReactNode;
 }) {
   return (
-    <div className="max-w-[571px]">
+    <div className="m-5 w-[30vw] h-[520px]">
       <div
-        className={`${imageClassName} overflow-hidden h-[400px] md:h-[526px]`}
+        className={`${imageClassName} overflow-hidden h-[300px] md:h-[350px] rounded-t-[45px]`}
       >
         {image}
       </div>
-      <div className={`${textClassName} p-7`}>
+      <div
+        className={`${textClassName} text-white px-7 py-4 h-[152px] box-content rounded-b-[45px]`}
+      >
         <p className="font-highlight text-xl mb-1">{name}</p>
-        <p className="text-sm mb-4">{description}</p>
+        <p className="text-sm mb-2 whitespace-pre-wrap">{description}</p>
         <ArrowPlaceholder>Case coming soon</ArrowPlaceholder>
       </div>
     </div>

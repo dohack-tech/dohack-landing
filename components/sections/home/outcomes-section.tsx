@@ -27,7 +27,7 @@ const ITEMS = [
 export default function OutcomesSection() {
   const { t } = useTranslation("OutcomesSection");
   return (
-    <Section className="py-10">
+    <Section className="pt-10 pb-52">
       <p className="text-highlight font-highlight">
         {t("Focusing on clear outcomes for our clients pains")}
       </p>

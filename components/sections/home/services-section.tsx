@@ -1,10 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { Parallax, useParallax } from "react-scroll-parallax";
-import Section from "../../../components/section";
-import ProcessStep from "../../../components/process-step";
+import Section from "../../section";
+import ProcessStep from "../../process-step";
 
-export default function ProcessSection() {
-  const { t } = useTranslation("processSection");
+export default function ServicesSection() {
+  const { t } = useTranslation("servicesSection");
   const parallaxFirst = useParallax({
     translateY: [-10, 20],
   });
@@ -27,7 +27,7 @@ export default function ProcessSection() {
           </span>
           <span
             ref={parallaxSecond.ref}
-            className="block text-highlight text-[10vw] md:text-[5.2rem] lg:text-[6.5rem] leading-none"
+            className="block text-green-dohack text-[10vw] md:text-[5.2rem] lg:text-[6.5rem] leading-none"
           >
             {t("development")}
           </span>
@@ -35,49 +35,51 @@ export default function ProcessSection() {
             ref={parallaxThird.ref}
             className="block text-[14vw] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
           >
-            {t("process")}
+            {t("services")}
           </span>
         </h2>
         <Parallax translateY={[30, -100]}>
-          <p>{t("We are an awesome team")}</p>
-          <p>
-            {t("for your ")}
-            <span className="font-highlight text-highlight">
-              {t("business dream")}
-            </span>
+          <p className="whitespace-pre-wrap">
+            {t(
+              "We walk alongside you trough all your business model development,\nhelping you generating impact trought technology."
+            )}
           </p>
         </Parallax>
         <div className="flex flex-col md:flex-row px-10 md:px-0 space-y-4 md:space-y-0 md:space-x-8 mt-10 md:mt-24">
           <ProcessStep
             number={1}
-            title={t("Product Validation 💡​")}
+            title={t("Web Development")}
             description={t(
-              "We design the value proposition and validate hypotheses"
+              "We build cool and simple user interfaces around our designs for every product that needs a web channel for its users.."
             )}
           />
           <ProcessStep
             number={2}
-            title={t("Product Definition ⚙️​")}
+            title={t("App Development")}
             description={t(
               "Research, strategy design Scope definition and UX analysis"
             )}
           />
           <ProcessStep
             number={3}
-            title={t("Product Design ✏️​")}
+            title={t("Product Direction​")}
             description={t(
-              "Definition of identity & visual resources and UI design"
+              "We have true senior product managers, with extensive experience in leading development teams. Aligning to the vision and strategy of the company."
             )}
           />
           <ProcessStep
             number={4}
-            title={t("MVP\nBuilding 🛴")}
-            description={t("Product development using agile methodologies")}
+            title={t("UX - UI\nDesign")}
+            description={t(
+              "We love art and it is part of our essence, we develop world class designs."
+            )}
           />
           <ProcessStep
             number={5}
-            title={t("Product Iteration 🚀​​")}
-            description={t("Product iteration with real data")}
+            title={t("Team augmentation")}
+            description={t(
+              "We get into ongoing projects as a team, we want to be part of your team. We are the extra muscle your development team needs."
+            )}
           />
         </div>
       </div>

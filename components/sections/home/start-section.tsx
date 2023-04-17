@@ -1,15 +1,39 @@
+import { motion } from "framer-motion";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 
 import apolloStatueHeadLines from "../../../public/apolloStatueHeadLines.svg";
 import verticalArrow from "../../../public/verticalArrow.png";
+import blueHalo from "../../../public/blue-halo.png";
 import Section from "../../section";
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
-    <Section className="pt-28" containerClassName="items-center">
+    <Section
+      className="pt-28"
+      containerClassName="items-center"
+      after={
+        <div className="absolute -bottom-[120%] -right-20 w-1/2 md:w-auto">
+          <motion.div
+            animate={{ opacity: [0.3, 1, 0.3] }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+            }}
+          >
+            <Image
+              src={blueHalo}
+              alt=""
+              height={1500}
+              width={530}
+              objectFit="contain"
+            />
+          </motion.div>
+        </div>
+      }
+    >
       <div>
         <div className="flex row mb-4">
           <div className="mr-7">
