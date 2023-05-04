@@ -36,10 +36,10 @@ export default function OutcomesSection() {
           "Your full-service digital partner, expertise, knowledge and experience at your service."
         )}
       </p>
-      <div className="flex flex-row space-x-14">
+      <div className="flex flex-col md:flex-row space-y-14 md:space-y-0 md:space-x-14">
         {ITEMS.map((item) => (
           <div
-            className="relative flex flex-col flex-1 border-dashed border border-black p-5 after:content-[''] last:after:content-none  after:h-[71px] after:w-[130px] after:bg-contain after:bg-no-repeat after:bg-[url('/highlight-arrow.png')] after:absolute after:-bottom-[80px] after:-right-[110px]"
+            className="relative flex flex-col flex-1 border-dashed border max-w-sm md:max-w-none border-black p-5 after:content-none md:after:content-[''] md:last:after:content-none after:h-[71px] after:w-[130px] after:bg-contain after:bg-no-repeat after:bg-[url('/highlight-arrow.png')] after:absolute after:-bottom-[80px] after:-right-[110px]"
             key={item.id}
           >
             <p className="font-highlight mb-5">{item.title}</p>

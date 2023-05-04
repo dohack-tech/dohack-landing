@@ -15,23 +15,22 @@ export default function StartSection() {
       className="pt-28"
       containerClassName="items-center"
       after={
-        <div className="absolute -bottom-[120%] -right-20 w-1/2 md:w-auto">
-          <motion.div
-            animate={{ opacity: [0.3, 1, 0.3] }}
-            transition={{
-              duration: 4,
-              repeat: Infinity,
-            }}
-          >
-            <Image
-              src={blueHalo}
-              alt=""
-              height={1500}
-              width={530}
-              objectFit="contain"
-            />
-          </motion.div>
-        </div>
+        <motion.div
+          className="absolute -bottom-[120%] -right-20 w-1/2 md:w-auto"
+          animate={{ opacity: [0.3, 1, 0.3] }}
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+          }}
+        >
+          <Image
+            src={blueHalo}
+            alt=""
+            height={1500}
+            width={530}
+            objectFit="contain"
+          />
+        </motion.div>
       }
     >
       <div>
