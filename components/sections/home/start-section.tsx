@@ -35,7 +35,7 @@ export default function StartSection() {
     >
       <div>
         <div className="flex flex-col md:flex-row mb-4">
-          <div className="mr-7 w-24">
+          <div className="mr-7 w-24 sm:w-auto">
             <Image
               priority
               alt=""
