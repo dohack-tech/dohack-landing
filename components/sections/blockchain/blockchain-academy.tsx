@@ -1,9 +1,7 @@
 import React from "react";
-import GlitchedImage from "../../glitched-image";
 import Section from "../../section";
 import { Parallax } from "react-scroll-parallax";
 import lightbulbImage from "../../../public/Lightbulb.png";
-import apoloAcademy from "../../../public/ApoloAcademy.png";
 import Image from "next/image";
 import blockchainAcademy from "../../../public/Blockchain-academy.jpeg";
 import dohackSticker from "../../../public/dohackSticker.png";

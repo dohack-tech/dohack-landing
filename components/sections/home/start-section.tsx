@@ -12,11 +12,11 @@ export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
     <Section
-      className="pt-28"
+      className="pt-4 sm:pt-28"
       containerClassName="items-center"
       after={
         <motion.div
-          className="absolute -bottom-[120%] -right-20 w-1/2 md:w-auto"
+          className="hidden md:block absolute -bottom-[120%] -right-20 w-1/2 md:w-auto"
           animate={{ opacity: [0.3, 1, 0.3] }}
           transition={{
             duration: 4,
@@ -34,8 +34,8 @@ export default function StartSection() {
       }
     >
       <div>
-        <div className="flex row mb-4">
-          <div className="mr-7">
+        <div className="flex flex-col md:flex-row mb-4">
+          <div className="mr-7 w-24">
             <Image
               priority
               alt=""
@@ -44,16 +44,16 @@ export default function StartSection() {
               src={apolloStatueHeadLines}
             />
           </div>
-          <h1 className="font-highlight text-[48px] md:text-[48px] whitespace-pre leading-none mt-auto">
+          <h1 className="font-highlight text-[5.5vw] md:text-[48px] whitespace-pre leading-none mt-auto">
             {t("Your ")}
             <span className="text-highlight">{t("strategic partner")}</span>
             {t("\nin digital product")}
-            <p className="text-highlight text-[75px] md:text-[75px]">
+            <p className="text-highlight text-[8vw] md:text-[75px]">
               {t("design and\ndevelopment.")}
             </p>
           </h1>
         </div>
-        <p className="text-2xl">
+        <p className="text-[5vw] md:text-2xl">
           {t(
             "Beyond software development: expertise, knowledge and experience at your service."
           )}

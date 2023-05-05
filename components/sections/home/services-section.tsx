@@ -1,7 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { Parallax, useParallax } from "react-scroll-parallax";
+import Image from "next/image";
 import Section from "../../section";
 import ProcessStep from "../../process-step";
+import developmentServicesBG from "../../../public/development-services-bg.png";
+import developmentServicesCirclesBG from "../../../public/development-services-circles-bg.png";
 
 export default function ServicesSection() {
   const { t } = useTranslation("servicesSection");
@@ -17,11 +20,21 @@ export default function ServicesSection() {
 
   return (
     <Section className="min-h-screen mb-[145px]">
-      <div className="pt-40 pb-20 md:pt-96 md:pb-80 relative z-0">
+      <div className="pt-40 pb-20 md:pt-96 relative z-0">
+        <div className="opacity-40 md:opacity-100  absolute -right-5 bottom-10 md:bottom-0">
+          <Image src={developmentServicesBG} alt="" className="w-full" />
+          <div className="absolute right-60 -top-20">
+            <Image
+              src={developmentServicesCirclesBG}
+              alt=""
+              className="w-full"
+            />
+          </div>
+        </div>
         <h2 className="font-highlight">
           <span
             ref={parallaxFirst.ref}
-            className="block text-[15vw] md:text-7xl"
+            className="block text-[10vw] md:text-7xl"
           >
             {t("Product")}
           </span>
@@ -33,12 +46,12 @@ export default function ServicesSection() {
           </span>
           <span
             ref={parallaxThird.ref}
-            className="block text-[14vw] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
+            className="block text-[10vw] md:text-[5rem] lg:text-[6.2rem] md:-mt-14"
           >
             {t("services")}
           </span>
         </h2>
-        <Parallax translateY={[30, -100]}>
+        <Parallax translateY={[30, -50]}>
           <p className="whitespace-pre-wrap">
             {t(
               "We walk alongside you trough all your business model development,\nhelping you generating impact trought technology."
