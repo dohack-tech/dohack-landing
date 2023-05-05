@@ -262,7 +262,7 @@ export default function AboutUs({
                 key={name}
                 photo={photo}
                 name={name}
-                role={role}
+                subtitle={role}
                 message={message}
               />
             ))}
