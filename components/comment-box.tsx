@@ -24,7 +24,7 @@ export default function CommentBox({
       className="mr-5"
       containerClassName="w-[80vw] sm:w-auto p-8 flex flex-col space-y-6"
     >
-      <p className="flex-1 min-w-[200px] md:text-sm lg:text-base md:min-w-[400px]">{`"${message}"`}</p>
+      <p className="flex-1 min-w-[200px] md:text-sm lg:text-base md:min-w-[350px]">{`"${message}"`}</p>
       <div className="flex flex-col flex-1 md:flex-row space-y-5 space-x-4 items-center">
         {photo && <Image alt={alt} width={90} height={90} src={photo} />}
         <div className="flex flex-col justify-center">

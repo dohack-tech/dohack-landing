@@ -83,9 +83,8 @@ export default function HelpingSection() {
   return (
     <Section
       id="about"
-      //className="py-20 md:py-28 md:pt-96"
       after={
-        <Slider containerClassName="min-w-fit">
+        <Slider containerClassName="min-w-fit -mt-12">
           {CLIENT_COMENTS.map(({ logo, name, alt, message }) => (
             <CommentBox
               key={name}
@@ -99,18 +98,18 @@ export default function HelpingSection() {
       }
     >
       <h2 className="font-highlight">
-        <span ref={parallaxFirst.ref} className="block text-[9vw] md:text-7xl">
+        <span ref={parallaxFirst.ref} className="block text-[9vw] md:text-5xl">
           {t("We enjoy")}
         </span>
         <span ref={parallaxSecond.ref} className="block">
-          <span className="block text-highlight text-[10vw] md:text-8xl">
+          <span className="block text-highlight text-[10vw] md:text-7xl">
             {t("Empowering")}
           </span>
           <div className="flex row relative -z-10 -mt-2">
-            <span className="block text-[9vw] md:text-[55px] leading-none max-w-sm">
+            <span className="block text-[9vw] md:text-[40px] leading-none max-w-sm">
               {t("startups and industry leaders")}
             </span>
-            <div className="relative">
+            <div className="relative w-96">
               <Image
                 className="rounded-3xl"
                 alt=""
