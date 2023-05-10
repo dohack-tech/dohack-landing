@@ -12,7 +12,7 @@ export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
     <Section
-      className="pt-4 sm:pt-28"
+      className="pt-4 sm:pt-20"
       containerClassName="items-center"
       // after={
       //   <motion.div
@@ -35,7 +35,7 @@ export default function StartSection() {
     >
       <div>
         <div className="flex flex-col md:flex-row mb-4">
-          <div className="mr-7 w-24 sm:w-auto">
+          <div className="mr-7 w-24 sm:w-52">
             <Image
               priority
               alt=""
@@ -44,22 +44,22 @@ export default function StartSection() {
               src={apolloStatueHeadLines}
             />
           </div>
-          <h1 className="font-highlight text-[5.5vw] md:text-[48px] whitespace-pre leading-none mt-auto">
+          <h1 className="font-highlight text-[5.5vw] md:text-[32px] whitespace-pre leading-none mt-auto">
             {t("Your ")}
             <span className="text-highlight">{t("strategic partner")}</span>
             {t("\nin digital product")}
-            <p className="text-highlight text-[8vw] md:text-[75px]">
+            <p className="text-highlight text-[8vw] md:text-[60px]">
               {t("design and\ndevelopment.")}
             </p>
           </h1>
         </div>
-        <p className="text-[5vw] md:text-2xl">
+        <p className="text-[5vw] md:text-[17px]">
           {t(
             "Beyond software development: expertise, knowledge and experience at your service."
           )}
         </p>
       </div>
-      <Parallax className="pt-36 pb-24 self-start" translateY={[-25, 25]}>
+      <Parallax className="pt-36 pb-14 self-start" translateY={[-25, 25]}>
         <Image src={verticalArrow} alt="" priority />
       </Parallax>
     </Section>
