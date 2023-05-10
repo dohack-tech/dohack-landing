@@ -25,15 +25,9 @@ export default function NavLinks({
         className={`mt-8 md:mt-0 flex flex-wrap flex-row space-x-16 ${className}`}
         {...props}
       >
-        <ScrollLink light={light} href="projects" path="/">
-          {t("Projects")}
+        <ScrollLink light={light} href="open-positions" path="/about-us">
+          {t("Careers")}
         </ScrollLink>
-        <ScrollLink light={light} href="academy" path="/">
-          {t("Academy")}
-        </ScrollLink>
-        <NavLink light={light} href="/blockchain">
-          {t("Blockchain")}
-        </NavLink>
         <NavLink light={light} href="/about-us">
           {t("About Us")}
         </NavLink>

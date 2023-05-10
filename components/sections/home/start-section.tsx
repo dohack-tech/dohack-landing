@@ -1,11 +1,11 @@
-import { motion } from "framer-motion";
+// import { motion } from "framer-motion";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { Parallax } from "react-scroll-parallax";
 
 import apolloStatueHeadLines from "../../../public/apolloStatueHeadLines.svg";
 import verticalArrow from "../../../public/verticalArrow.png";
-import blueHalo from "../../../public/blue-halo.png";
+// import blueHalo from "../../../public/blue-halo.png";
 import Section from "../../section";
 
 export default function StartSection() {
@@ -14,24 +14,24 @@ export default function StartSection() {
     <Section
       className="pt-4 sm:pt-28"
       containerClassName="items-center"
-      after={
-        <motion.div
-          className="hidden md:block absolute -bottom-[120%] -right-20 w-1/2 md:w-auto"
-          animate={{ opacity: [0.3, 1, 0.3] }}
-          transition={{
-            duration: 4,
-            repeat: Infinity,
-          }}
-        >
-          <Image
-            src={blueHalo}
-            alt=""
-            height={1500}
-            width={530}
-            objectFit="contain"
-          />
-        </motion.div>
-      }
+      // after={
+      //   <motion.div
+      //     className="hidden md:block absolute -bottom-[120%] -right-20 w-1/2 md:w-auto"
+      //     animate={{ opacity: [0.3, 1, 0.3] }}
+      //     transition={{
+      //       duration: 4,
+      //       repeat: Infinity,
+      //     }}
+      //   >
+      //     <Image
+      //       src={blueHalo}
+      //       alt=""
+      //       height={1500}
+      //       width={530}
+      //       objectFit="contain"
+      //     />
+      //   </motion.div>
+      // }
     >
       <div>
         <div className="flex flex-col md:flex-row mb-4">
