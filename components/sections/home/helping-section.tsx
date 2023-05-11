@@ -102,11 +102,11 @@ export default function HelpingSection() {
           {t("We enjoy")}
         </span>
         <span ref={parallaxSecond.ref} className="block">
-          <span className="block text-highlight text-[10vw] md:text-7xl">
+          <span className="block text-highlight text-[10vw] md:text-[70px] leading-none">
             {t("Empowering")}
           </span>
           <div className="flex row relative -z-10 -mt-2">
-            <span className="block text-[9vw] md:text-[40px] leading-none max-w-sm">
+            <span className="block text-[9vw] md:text-[43px] leading-none max-w-sm">
               {t("startups and industry leaders")}
             </span>
             <div className="relative w-96">
