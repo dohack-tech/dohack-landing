@@ -221,7 +221,7 @@ export default function AboutUs({
             </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
+                <p className="text-highlight text-[7vw] md:text-[50px] leading-none">
                   {t("results")}
                 </p>
                 <p className="text-[7vw] md:text-[51px] leading-none">
@@ -273,7 +273,7 @@ export default function AboutUs({
           {t("What's the crew saying\nabout working at")}
         </h2>
         <Image
-          src="/dohackLogoWhite.svg"
+          src="/dohackLogoBlack.svg"
           alt="dohack"
           objectFit="contain"
           width={413}

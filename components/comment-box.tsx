@@ -22,7 +22,7 @@ export default function CommentBox({
   return (
     <WindowContainer
       className="mr-5"
-      containerClassName="w-[80vw] sm:w-[32vw] p-8 flex flex-col space-y-6"
+      containerClassName="w-[80vw] sm:w-[32vw] p-[20px] flex flex-col space-y-6"
     >
       <p className="flex-1 min-w-[200px] md:text-sm lg:text-base md:min-w-[350px]">{`"${message}"`}</p>
       <div className="flex flex-col flex-1 md:flex-row space-y-5 space-x-4 items-center">
