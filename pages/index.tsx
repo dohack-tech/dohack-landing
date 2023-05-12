@@ -1,21 +1,23 @@
-import StartSection from "../components/sections/start-section";
-import PortfolioSection from "../components/sections/portfolio-section";
-import ProcessSection from "../components/sections/process-section";
-import CryptoSection from "../components/sections/crypto-section";
-import HelpingSection from "../components/sections/helping-section";
-import AcademySection from "../components/sections/academy-section";
+import StartSection from "../components/sections/home/start-section";
+import PortfolioSection from "../components/sections/home/portfolio-section";
+import ServicesSection from "../components/sections/home/services-section";
+import HelpingSection from "../components/sections/home/helping-section";
 import Layout from "../components/layout";
 import React from "react";
+import OutcomesSection from "../components/sections/home/outcomes-section";
+import WaitingForYouSection from "../components/sections/home/wating-for-you-section";
+import ApolloSection from "../components/sections/home/apollo-section";
 
 export default function Home() {
   return (
     <>
       <StartSection />
-      <PortfolioSection />
-      <ProcessSection />
-      <CryptoSection />
+      <OutcomesSection />
       <HelpingSection />
-      <AcademySection />
+      <ApolloSection />
+      <PortfolioSection />
+      <ServicesSection />
+      <WaitingForYouSection />
     </>
   );
 }

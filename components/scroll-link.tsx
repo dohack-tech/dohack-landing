@@ -15,9 +15,7 @@ export default function ScrollLink({
   path: string;
 }) {
   const router = useRouter();
-  const className = `hover:scale-110 transition-all ${
-    light ? "text-gray-800" : "text-gray-400"
-  }`;
+  const className = "hover:scale-110 transition-all text-black";
 
   function renderLink() {
     if (router.route === path) {

@@ -18,14 +18,14 @@ export default function WindowContainer({
 }: Props) {
   return (
     <div
-      className={`flex flex-col border border-white ${className}`}
+      className={`flex flex-col border border-black ${className}`}
       {...props}
     >
-      <div className="flex flex-row p-2 bg-white items-center justify-between">
+      <div className="flex flex-row p-2 bg-black items-center justify-between">
         <div className="flex flex-row space-x-1">
-          <div className="h-2 w-2 rounded-full border border-black "></div>
-          <div className="h-2 w-2 rounded-full border border-black "></div>
-          <div className="h-2 w-2 rounded-full border border-black "></div>
+          <div className="h-2 w-2 rounded-full border border-white "></div>
+          <div className="h-2 w-2 rounded-full border border-white "></div>
+          <div className="h-2 w-2 rounded-full border border-white "></div>
         </div>
         <Image src={videoIcon} alt="" />
       </div>

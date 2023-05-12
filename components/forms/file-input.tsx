@@ -71,8 +71,8 @@ export default function FileInput({
         {t("PDF, DOC, DOCX, JPG and PNG files")}
       </p>
       <button
-        className={`outline-none cursor-pointer transition-all flex items-center justify-center w-full h-[156px] border-[2px] border-dashed border-white mt-[25px] hover:border-[#91EE75] focus:border-[#91EE75] lg:w-[108px] ${
-          isDraggingOver ? "border-[#91EE75]" : ""
+        className={`outline-none cursor-pointer transition-all flex items-center justify-center w-full h-[156px] border-[2px] border-dashed border-black mt-[25px] hover:border-green-dohack focus:border-green-dohack lg:w-[108px] ${
+          isDraggingOver ? "border-green-dohack" : ""
         }`}
         type="button"
         onClick={openFileUploader}

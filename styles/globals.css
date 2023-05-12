@@ -8,15 +8,15 @@
   }
 
   .label-col span {
-    @apply inline-flex bg-black z-10 ml-[23px] px-2 text-sm md:text-base;
+    @apply inline-flex bg-white z-10 ml-[23px] px-2 text-sm md:text-base;
   }
 
   .input-white {
-    @apply appearance-none outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
+    @apply appearance-none outline-none transition-all pl-[23px] h-[48px] flex items-center w-full bg-transparent border border-black -mt-3 focus:border-green-dohack text-sm md:text-base;
   }
 
   .textarea-white {
-    @apply appearance-none	 outline-none transition-all py-3 pl-[23px] h-[88px] flex items-center w-full bg-transparent border border-white -mt-3 focus:border-[#91EE75] text-sm md:text-base;
+    @apply appearance-none	 outline-none transition-all py-3 pl-[23px] h-[88px] flex items-center w-full bg-transparent border border-black -mt-3 focus:border-green-dohack text-sm md:text-base;
   }
 
   .input-with-error {
@@ -26,8 +26,8 @@
 
 html,
 body {
-  background-color: black;
-  color: white;
+  background-color: white;
+  color: black;
   padding: 0;
   margin: 0;
   width: 100%;

@@ -24,15 +24,13 @@ import avatarVictor from "../public/avatarVictor.png";
 import avatarMartin from "../public/avatarMartin.png";
 import avatarOriana from "../public/avatarOriana.png";
 
-import apolloStatuePose from "../public/apolloStatuePose.png";
 import teamSticker from "../public/team-sticker.png";
 import redHalo from "../public/red-halo.png";
 import team from "../public/team.png";
 import VideoWindow from "../components/video-window";
 import ArrowLink from "../components/arrow-link";
 import { Parallax } from "react-scroll-parallax";
-import GlitchedImage from "../components/glitched-image";
-import CrewComment from "../components/crew-comment";
+import CommentBox from "../components/comment-box";
 import Slider from "../components/slider";
 import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
@@ -223,7 +221,7 @@ export default function AboutUs({
             </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
+                <p className="text-highlight text-[7vw] md:text-[50px] leading-none">
                   {t("results")}
                 </p>
                 <p className="text-[7vw] md:text-[51px] leading-none">
@@ -260,29 +258,22 @@ export default function AboutUs({
         after={
           <Slider containerClassName="min-w-fit">
             {crewComments.map(({ photo, name, role, message }) => (
-              <CrewComment
+              <CommentBox
                 key={name}
                 photo={photo}
                 name={name}
-                role={role}
+                subtitle={role}
                 message={message}
               />
             ))}
           </Slider>
         }
       >
-        <div className="absolute -z-10 bg-black w-[650px] bottom-10 left-[430px]">
-          <GlitchedImage
-            src={apolloStatuePose}
-            containerClassName="opacity-30"
-            imageAClassName="blend-"
-          />
-        </div>
         <h2 className="font-highlight whitespace-pre-line text-4xl">
           {t("What's the crew saying\nabout working at")}
         </h2>
         <Image
-          src="/dohackLogoWhite.svg"
+          src="/dohackLogoBlack.svg"
           alt="dohack"
           objectFit="contain"
           width={413}

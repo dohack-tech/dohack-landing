@@ -55,7 +55,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
           offset={-200}
           duration={500}
           className={`inline-block font-highlight text-sm uppercase px-9 py-4
-          border border-white shadow-[3px_3px_0px_0px_#FFFFFF] cursor-pointer
+          border border-black shadow-[3px_3px_0px_0px_#FFFFFF] cursor-pointer
           origin-top-left transition-transform hover:scale-110 bg-[#7A73FF] text-whit shadow-white`}
         >
           {t("Apply now 🚀")}

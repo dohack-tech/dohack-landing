@@ -8,7 +8,6 @@ import NavLinks from "./nav-links";
 import useMediaQuery from "./useMediaQuery";
 import useOnClickOutside from "./useOnClickOutside";
 
-const CLOSE_VELOCITY = -60;
 const CLOSE_THRESHOLD = 140;
 
 export default function NavBar() {
@@ -37,7 +36,7 @@ export default function NavBar() {
       <Link href="/">
         <a>
           <Image
-            src="/dohackLogoWhite.svg"
+            src="/dohackLogoBlack.svg"
             alt="Do Hack"
             objectFit="contain"
             width={141}
@@ -56,7 +55,7 @@ export default function NavBar() {
         dragConstraints={{ left: -200, right: 0 }}
         dragMomentum={false}
         dragElastic={false}
-        className={`bg-black transition-all duration-500 ${
+        className={`bg-white transition-all duration-500 ${
           isNavBarOpen ? "left-0" : "-left-full"
         } fixed sm:relative sm:flex top-0 bottom-0 sm:inset-auto z-50 sm:z-auto p-6 sm:p-0`}
         ref={navBarRef}

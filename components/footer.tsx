@@ -7,7 +7,7 @@ import ButtonLink from "./button-link";
 export default function Footer() {
   const { t } = useTranslation("footer");
   return (
-    <footer className="bg-highlight text-black p-4 md:p-20 overflow-hidden">
+    <footer className="bg-green-dohack text-black p-4 md:p-20 overflow-hidden">
       <div className="md:max-w-7xl m-auto ">
         <div className="flex flex-row items-center md:items-end justify-between mb-20">
           <div className="flex flex-col md:flex-row md:items-end space-x-5">
@@ -80,7 +80,7 @@ export default function Footer() {
             <p>{t("Miami 🇺🇸")}​</p>
             <p>{t("Buenos Aires 🇦🇷​")}</p>
           </div>
-          <ButtonLink light href="/lets-work-together">
+          <ButtonLink href="/lets-work-together">
             {t("Contact Us 🖖 👽​")}​
           </ButtonLink>
         </div>

@@ -12,7 +12,7 @@
   .logo-slider-container {
     display: flex;
     position: relative;
-    animation: marquee 10s linear infinite;
+    animation: marquee 60s linear infinite;
     justify-content: space-around;
   }
 
@@ -21,7 +21,7 @@
     margin: 0 1vw;
   }
 
-  &:after {
+  &.logo-slider-fade:after {
     content: "";
     position: absolute;
     width: 100%;
@@ -30,10 +30,10 @@
     top: 0;
     background: linear-gradient(
       to right,
-      black,
-      rgba(black, 0) 80px,
-      rgba(black, 0) calc(100% - 80px),
-      black
+      white,
+      rgba(white, 0) 80px,
+      rgba(white, 0) calc(100% - 80px),
+      white
     );
   }
 }

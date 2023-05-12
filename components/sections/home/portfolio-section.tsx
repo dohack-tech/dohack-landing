@@ -1,40 +1,43 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { Parallax, useParallax } from "react-scroll-parallax";
-import PortfolioItem from "../../components/portfolio-item";
-import Section from "../../components/section";
 
-import pezo1 from "../../public/portfolio/pezo-1.png";
-import pezo2 from "../../public/portfolio/pezo-2.png";
+import PortfolioItem from "../../../components/portfolio-item";
+import Section from "../../../components/section";
 
-import ccoins11 from "../../public/portfolio/ccoins-1-1.png";
-import ccoins12 from "../../public/portfolio/ccoins-1-2.png";
-import ccoins13 from "../../public/portfolio/ccoins-1-3.png";
+import pezo1 from "../../../public/portfolio/pezo-1.png";
+import pezo2 from "../../../public/portfolio/pezo-2.png";
 
-import ccoins21 from "../../public/portfolio/ccoins-2-1.png";
-import ccoins22 from "../../public/portfolio/ccoins-2-2.png";
-import ccoins23 from "../../public/portfolio/ccoins-2-3.png";
-import ccoins24 from "../../public/portfolio/ccoins-2-4.png";
+import ccoins11 from "../../../public/portfolio/ccoins-1-1.png";
+import ccoins12 from "../../../public/portfolio/ccoins-1-2.png";
+import ccoins13 from "../../../public/portfolio/ccoins-1-3.png";
 
-import ccoins31 from "../../public/portfolio/ccoins-3-1.png";
-import ccoins32 from "../../public/portfolio/ccoins-3-2.png";
-import ccoins33 from "../../public/portfolio/ccoins-3-3.png";
+import ccoins21 from "../../../public/portfolio/ccoins-2-1.png";
+import ccoins22 from "../../../public/portfolio/ccoins-2-2.png";
+import ccoins23 from "../../../public/portfolio/ccoins-2-3.png";
+import ccoins24 from "../../../public/portfolio/ccoins-2-4.png";
 
-import increase1 from "../../public/portfolio/increase-1.png";
-import increase2 from "../../public/portfolio/increase-2.png";
-import increase3 from "../../public/portfolio/increase-3.png";
-import increase4 from "../../public/portfolio/increase-4.png";
+import ccoins31 from "../../../public/portfolio/ccoins-3-1.png";
+import ccoins32 from "../../../public/portfolio/ccoins-3-2.png";
+import ccoins33 from "../../../public/portfolio/ccoins-3-3.png";
 
-import skydropxOvals from "../../public/portfolio/skydropx-ovals.png";
+import increase1 from "../../../public/portfolio/increase-1.png";
+import increase2 from "../../../public/portfolio/increase-2.png";
+import increase3 from "../../../public/portfolio/increase-3.png";
+import increase4 from "../../../public/portfolio/increase-4.png";
 
-import skydropx21 from "../../public/portfolio/skydropx-2-1.png";
-import skydropx22 from "../../public/portfolio/skydropx-2-2.png";
-import skydropx23 from "../../public/portfolio/skydropx-2-3.png";
+import skydropxOvals from "../../../public/portfolio/skydropx-ovals.png";
 
-import skydropx31 from "../../public/portfolio/skydropx-3-1.png";
-import skydropx32 from "../../public/portfolio/skydropx-3-2.png";
-import skydropx33 from "../../public/portfolio/skydropx-3-3.png";
-import ArrowLink from "../arrow-link";
+import skydropx21 from "../../../public/portfolio/skydropx-2-1.png";
+import skydropx22 from "../../../public/portfolio/skydropx-2-2.png";
+import skydropx23 from "../../../public/portfolio/skydropx-2-3.png";
+
+import skydropx31 from "../../../public/portfolio/skydropx-3-1.png";
+import skydropx32 from "../../../public/portfolio/skydropx-3-2.png";
+import skydropx33 from "../../../public/portfolio/skydropx-3-3.png";
+
+import ArrowLink from "../../arrow-link";
+import Slider from "../../slider";
 
 export default function PortfolioSection() {
   const { t } = useTranslation("portfolioSection");
@@ -118,30 +121,10 @@ export default function PortfolioSection() {
   ];
 
   return (
-    <Section id="projects">
-      <h2 className="font-highlight">
-        <span ref={parallaxFirst.ref} className="block text-[15vw] md:text-7xl">
-          {t("Take a look at")}
-        </span>
-        <span
-          ref={parallaxSecond.ref}
-          className="block text-highlight text-[22vw] md:text-[9rem] leading-none"
-        >
-          {t("our work")}
-        </span>
-      </h2>
-      <Parallax translateY={[20, -60]}>
-        <p>{t("The best way to show what we do")}</p>
-        <p className="mb-1">
-          {t("is through our ")}
-          <span className="font-highlight text-highlight">{t("projects")}</span>
-        </p>
-      </Parallax>
-      <ArrowLink className="md:hidden mb-24" href="/lets-work-together">
-        {t("Work with us!")}
-      </ArrowLink>
-      <div className="flex flex-col md:flex-row md:space-x-[50px]">
-        <div className="flex flex-col space-y-[50px]">
+    <Section
+      id="projects"
+      after={
+        <Slider hideFade containerClassName="min-w-fit">
           <PortfolioItem
             image={
               <div className="flex flex-row">
@@ -155,7 +138,7 @@ export default function PortfolioSection() {
             }
             imageClassName="bg-[#453BD6]"
             textClassName="bg-[#292298]"
-            name={t("PZO Dominicana ​🤑​")}
+            name={t("PZO")}
             description={t(
               "We provide employees in the Dominican Republic with a simple way to access their salaries in advance, generating a positive impact on their personal economy and the economy of the country."
             )}
@@ -224,8 +207,6 @@ export default function PortfolioSection() {
               "We help Latam merchants manage multi-acquisition payments from acquirers, allowing them to make better decisions, optimize their time and recognize the hidden costs of receiving payments."
             )}
           />
-        </div>
-        <div className="flex flex-col space-y-[50px] pt-[50px] md:pt-40">
           <PortfolioItem
             image={
               <div className="flex flex-row">
@@ -296,13 +277,35 @@ export default function PortfolioSection() {
             }
             imageClassName="bg-[#5233EA]"
             textClassName="bg-[#26118A]"
-            name={t("Skydropx  📦​")}
+            name={t("Skydropx   📦​")}
             description={t(
               "Shipping and product management platform in one place, providing businesses with a logistics infrastructure with state-of-the-art technology."
             )}
           />
-        </div>
-      </div>
+        </Slider>
+      }
+    >
+      <h2 className="font-highlight">
+        <span ref={parallaxFirst.ref} className="block text-[10vw] md:text-7xl">
+          {t("Take a look at")}
+        </span>
+        <span
+          ref={parallaxSecond.ref}
+          className="block text-highlight text-[12vw] md:text-[9rem] leading-none"
+        >
+          {t("our work")}
+        </span>
+      </h2>
+      <Parallax translateY={[20, -60]}>
+        <p>{t("The best way to show what we do")}</p>
+        <p className="mb-1">
+          {t("is through our ")}
+          <span className="font-highlight text-highlight">{t("projects")}</span>
+        </p>
+      </Parallax>
+      <ArrowLink className="md:hidden mb-24" href="/lets-work-together">
+        {t("Work with us!")}
+      </ArrowLink>
     </Section>
   );
 }

@@ -9,7 +9,7 @@ export default function JobPositionItem({
 }) {
   const { t } = useTranslation();
   return (
-    <div className="border border-white p-5">
+    <div className="border border-black p-5">
       <p className="font-highlight text-xl">{position.name}</p>
       <div className="flex flex-col md:flex-row flex-1 items-start md:items-end justify-between">
         <p className="text-[#A0A0A0]">#{position.label}</p>
