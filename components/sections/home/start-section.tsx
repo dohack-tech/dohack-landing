@@ -12,7 +12,7 @@ export default function StartSection() {
   const { t } = useTranslation("startSection");
   return (
     <Section
-      className="pt-4 sm:pt-20"
+      className="pt-20 sm:pt-32 bg-gray_01"
       containerClassName="items-center"
       // after={
       //   <motion.div

@@ -22,15 +22,30 @@ export default function NavLinks({
   return (
     ENABLE_LINKS && (
       <ul
-        className={`mt-8 md:mt-0 flex flex-wrap flex-row space-x-16 ${className}`}
+        className={`mt-8 md:mt-0 flex flex-wrap flex-row md:space-x-1 lg:space-x-4 ${className} `}
         {...props}
       >
-        <ScrollLink light={light} href="open-positions" path="/about-us">
-          {t("Careers")}
-        </ScrollLink>
         <NavLink light={light} href="/about-us">
-          {t("About Us")}
+          <text className="font-inter font-normal text-sm">
+            {t("Digital Studios")}
+          </text>
         </NavLink>
+
+        <NavLink light={light} href="/about-us">
+          <text className="font-inter font-normal text-sm">
+            {t("Projects")}
+          </text>
+        </NavLink>
+
+        <NavLink light={light} href="/about-us">
+          <text className="font-inter font-normal text-sm">
+            {t("About Us")}
+          </text>
+        </NavLink>
+
+        <ScrollLink light={light} href="open-positions" path="/about-us">
+          <text className="font-inter font-normal text-sm">{t("Careers")}</text>
+        </ScrollLink>
         {children}
       </ul>
     )

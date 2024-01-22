@@ -9,9 +9,13 @@ module.exports = {
       colors: {
         highlight: "#7A73FF",
         "purple-dohack": "#7A73FF",
-        "green-dohack": "#91EE75",
+        "green-dohack": "#7CDD5F",
+        "green-dark": "#1E4F1E",
+        gray_01: "#F8F6F4",
+        gray_02: "#EFEDEB",
       },
       fontFamily: {
+        inter: ["Inter", "sans-serif"],
         highlight: ["Neue Metana Next", "Georgia", "serif"],
         numans: [
           "Numans",
