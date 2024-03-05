@@ -15,7 +15,7 @@ export default function Slider({
     <div
       className={`logo-slider ${
         hideFade ? "" : "logo-slider-fade"
-      } py-16 ${className}`}
+      } ${className}`}
     >
       <div
         className={`logo-slider-container ${
