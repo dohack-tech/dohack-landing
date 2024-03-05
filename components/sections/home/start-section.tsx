@@ -47,22 +47,25 @@ export default function StartSection() {
   const { t } = useTranslation("startSection");
 
   return (
-    <Section className="pt-32 bg-gray_01" containerClassName="items-center">
+    <Section
+      className="pt-32 bg-gray_01"
+      containerClassName="items-center overflow-hidden"
+    >
       <>
-        <div className="flex flex-col items-center justify-center">
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl mb-2 text-center">
+        <div className="flex flex-col items-center justify-center mx-2 md:mx-10 lg:mx-20">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-2 text-center">
             {t("Your Strategic Partner")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl  md:text-7xl mb-2 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-2 text-center">
             {t("In Digital Product")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl  md:text-7xl mb-4 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-4 text-center">
             {t("Development")}
           </h1>
-          <h1 className="font-inter font-light text-center">
+          <h1 className="font-inter font-light text-center md:text-lg">
             {t("Beyond software development & design:")}
           </h1>
-          <h1 className="font-inter font-light text-center">
+          <h1 className="font-inter font-light text-center md:text-lg">
             {t("Expertise, knowledge and experience at your service.")}
           </h1>
         </div>

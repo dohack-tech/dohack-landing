@@ -49,3 +49,43 @@ a {
   word-break: normal;
   overflow-wrap: anywhere;
 }
+
+.solutions-app-mobile {
+  background-color: #5da647;
+  transition: background-color 0.2s;
+}
+.solutions-app-mobile:hover {
+  background-color: #1e4f1e;
+  color: #fff;
+}
+
+.solutions-web-platform {
+  background-color: #7cdd5f;
+  color: #1e4f1e;
+  transition: background-color 0.2s;
+}
+
+.solutions-web-platform:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.solutions-integrations {
+  background-color: #413d88;
+  transition: background-color 0.2s;
+}
+
+.solutions-integrations:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.solutions-team-augmentation {
+  background-color: #de7ba5;
+  transition: background-color 0.2s;
+}
+
+.solutions-team-augmentation:hover {
+  background-color: #fff;
+  color: #000;
+}
