@@ -10,7 +10,7 @@ import Layout from "../../../components/layout";
 import NavBarSimple from "../../../components/navbar-simple";
 import Section from "../../../components/section";
 import { JobPosition } from "../../../constants/types";
-import blueHalo from "../../../public/blue-halo.png";
+import greenHalo from "../../../public/green-halo.png";
 
 export default function OpenPosition({ position }: { position: JobPosition }) {
   const { t } = useTranslation("openPosition");
@@ -29,7 +29,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
               }}
             >
               <Image
-                src={blueHalo}
+                src={greenHalo}
                 alt=""
                 height={1500}
                 width={530}
@@ -42,7 +42,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
         <p className="sm:text-[4vh] md:text-2xl text-[#A0A0A0]">
           #{position.label}
         </p>
-        <h1 className="text-[5vh] md:text-[80px] font-highlight">
+        <h1 className="text-[5vh] md:text-[80px] font-fira font-[600]">
           {position.name}
         </h1>
         {position.remote && (
