@@ -78,7 +78,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="bg-green-dohack text-black mb-4 px-4 md:px-8 pb-1 pt-12 mx-2 md:mx-10 lg:mx-20 rounded-[50px]">
+    <footer className="bg-green-dohack text-black mb-4 px-10 md:px-20 pb-1 pt-16 mx-2 md:mx-10 lg:mx-20 rounded-[50px]">
       <div className="flex flex-col md:flex-row items-start md:items-end mb-4 h-full">
         <Image
           alt="Apollo"
@@ -94,7 +94,7 @@ export default function Footer() {
             <p className="text-3xl md:text-4xl">{t("In Digital Product")}</p>
             <p className="text-3xl md:text-4xl">{t("Development")}</p>
           </div>
-          <div className="flex flex-row space-x-2 md:space-x-4 font-numans uppercase mt-4 md:mt-10 justify-around md:justify-start">
+          <div className="flex flex-row space-x-4 font-numans uppercase mt-4 md:mt-10 justify-start">
             {socialMediaItems.map((item, index) => (
               <SocialMediaButton {...item} key={`socialItem-${index}`} />
             ))}
@@ -110,7 +110,7 @@ export default function Footer() {
           </div>
         </div>
       ) : (
-        <div className="flex flex-row mb-6 justify-between items-center font-inter w-full">
+        <div className="flex flex-row mb-8 justify-between items-center font-inter w-full">
           <Copyright />
           <div className="flex items-center">
             <Countries />

@@ -13,7 +13,7 @@ export default function NavbarMobile() {
 
   return (
     <nav>
-      <div className="flex flex-1 justify-between items-start bg-white z-10 rounded-3xl top-6 mx-2 px-2 py-2 fixed right-0 left-0">
+      <div className="flex flex-1 justify-between items-start bg-white z-10 rounded-full top-6 mx-2 px-4 py-4 fixed right-0 left-0">
         <div className="flex items-center">
           <button
             className={`flex bg-gray_02 rounded-full ${

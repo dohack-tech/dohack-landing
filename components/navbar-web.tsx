@@ -12,7 +12,7 @@ export default function NavbarWeb() {
 
   const imageSrc = isMD ? "/dohackLogoBlackSmall.svg" : "/dohackLogoBlack.svg";
   return (
-    <nav className="flex flex-1 justify-between items-center bg-white z-50 rounded-3xl fixed left-0 right-0 top-6 mx-2 md:mx-10 lg:mx-20 px-2 py-2">
+    <nav className="flex flex-1 justify-between items-center bg-white z-50 rounded-full fixed left-0 right-0 top-6 mx-2 md:mx-10 lg:mx-20 px-4 py-4">
       <div className="flex items-center">
         <Link href="/">
           <a className="flex ml-2">
