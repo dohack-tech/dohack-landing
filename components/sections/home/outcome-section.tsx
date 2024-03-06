@@ -22,10 +22,10 @@ export default function OutcomeSection() {
       <div
         className={`flex flex-col bg-[#1f3b1f] mx-10 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack ${containerClassname}`}
       >
-        <h3 className="font-extrabold text-2xl md:text-lg lg:text-2xl mb-2">
+        <h3 className="font-extrabold text-2xl md:text-2xl lg:text-4xl mb-2">
           {title}
         </h3>
-        <p className="font-inter">{content}</p>
+        <p className="font-inter text-lg">{content}</p>
       </div>
     );
   }
@@ -35,9 +35,10 @@ export default function OutcomeSection() {
       <>
         <OutcomeCard
           title="Delivering Your Proyect On Time, Every Time"
-          content="Supported by effective roadmaps and an expert team."
+          content="Supported by effective roadmaps and an expert team"
           containerClassname={
-            isMobile && `z-10 w-96 absolute -top-14 left-[10vw] 2xl:left-[20vw]`
+            isMobile &&
+            `z-10 w-[36%] 2xl:w-[24%] absolute -top-28 left-[10vw] 2xl:left-[14vw]`
           }
         />
         <OutcomeCard
@@ -45,21 +46,23 @@ export default function OutcomeSection() {
           content="Team is ready to go just few days after discovery."
           containerClassname={
             isMobile &&
-            `z-10 w-80 absolute -top-20 right-[10vw] 2xl:right-[20vw]`
+            `z-10 w-[36%] 2xl:w-[24%] absolute -top-[130px] right-[8vw] 2xl:right-[14vw]`
           }
         />
         <OutcomeCard
           title="Backing Your Digital Products With Experience"
           content="Different studios with expertise in specific industries."
           containerClassname={
-            isMobile && `z-10 w-80 absolute top-96 left-[12vw] 2xl:left-[22vw]`
+            isMobile &&
+            `z-10 w-[36%] 2xl:w-[24%] absolute top-[340px] left-[10vw] 2xl:left-[18vw]`
           }
         />
         <OutcomeCard
           title={`Optimizing Your\nBudget`}
           content="Smart resources usage to soft land on your project as soon as possible"
           containerClassname={
-            isMobile && `z-10 w-80 absolute top-96 right-[8vw] 2xl:right-[18vw]`
+            isMobile &&
+            `z-10 w-[36%] 2xl:w-[26%] absolute top-[320px] right-[8vw] 2xl:right-[10vw]`
           }
         />
       </>
@@ -68,30 +71,29 @@ export default function OutcomeSection() {
 
   return (
     <Section
-      className="bg-green-dark pt-32 pb-44 mb-8"
+      className="bg-green-dark pt-32 pb-20 lg:pb-44"
       containerClassName="items-center"
     >
-      <div className="flex flex-col items-center justify-center font-firaSansCondensed font-extrabold text-green-dohack mb-0 lg:mb-10">
-        <h2 className="text-center text-4xl lg:text-6xl">{t("Focusing On")}</h2>
-        <h2 className="text-center text-4xl lg:text-6xl">
+      <div className="flex flex-col items-center justify-center font-firaSansCondensed font-extrabold text-green-dohack mb-0 px-4">
+        <h2 className="text-center text-5xl lg:text-8xl uppercase">
           {t("Clear Outcomes For Our")}
         </h2>
-        <h2 className="text-center text-4xl lg:text-6xl">
+        <h2 className="text-center text-5xl lg:text-8xl uppercase">
           {t("Clients Pains")}
         </h2>
-        <h2 className="text-center font-inter font-light mt-4">
+        <h2 className="text-center font-inter font-light mt-4 text-white">
           {t("Your full-service digital partner, expertise,")}
         </h2>
-        <h2 className="text-center font-inter font-light">
+        <h2 className="text-center font-inter font-light text-white">
           {t("knowledge and experience at your service.")}
         </h2>
       </div>
-      <div className="flex relative w-full h-[60vw] md:w-[480px] md:h-[320px] lg:w-[680px] lg:h-[420px] mt-10 lg:mt-64 items-center justify-center">
+      <div className="flex relative w-full h-[60vw] md:h-[50vw] lg:w-[680px] lg:h-[420px] mt-8 lg:mt-44">
         <Image
           src="/outcome-section-image.png"
           alt="outcome-section-image"
           layout="fill"
-          style={{ borderRadius: isSM ? 0 : 40 }}
+          style={{ borderRadius: isMD ? 0 : 40 }}
         />
       </div>
       <div className="relative w-full lg:absolute lg:left-0 lg:right-0">
