@@ -5,19 +5,19 @@
 @layer components {
   .md-content {
     * {
-      @apply text-[#000] leading-10;
+      @apply text-[#000];
     }
 
     p,
     ul {
-      @apply mb-8;
+      @apply mb-8 font-inter leading-[220%] sm:text-[18px];
     }
 
     h1,
     h2,
     h3,
     h4 {
-      @apply font-highlight text-green-dohack text-[23px] leading-3 mb-2;
+      @apply font-fira text-green-dohack text-[23px] sm:text-[32px] mb-2 font-[600] leading-[120%];
     }
 
     ul {
