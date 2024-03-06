@@ -5,7 +5,7 @@
 @layer components {
   .md-content {
     * {
-      @apply text-[#A0A0A0] leading-10;
+      @apply text-[#000] leading-10;
     }
 
     p,
@@ -17,7 +17,7 @@
     h2,
     h3,
     h4 {
-      @apply font-highlight text-highlight text-[23px] leading-3 mb-2;
+      @apply font-highlight text-green-dohack text-[23px] leading-3 mb-2;
     }
 
     ul {
