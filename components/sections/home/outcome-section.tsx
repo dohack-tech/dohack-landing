@@ -71,14 +71,14 @@ export default function OutcomeSection() {
 
   return (
     <Section
-      className="bg-green-dark pt-32 pb-20 lg:pb-44"
+      className="bg-green-dark pt-44 pb-20 lg:pb-44"
       containerClassName="items-center"
     >
-      <div className="flex flex-col items-center justify-center font-firaSansCondensed font-extrabold text-green-dohack mb-0 px-4">
-        <h2 className="text-center text-5xl lg:text-8xl uppercase">
+      <div className="flex flex-col items-center justify-center font-firaSansCondensed font-bold text-green-dohack mb-0 px-4">
+        <h2 className="text-center text-4xl lg:text-7xl uppercase">
           {t("Clear Outcomes For Our")}
         </h2>
-        <h2 className="text-center text-5xl lg:text-8xl uppercase">
+        <h2 className="text-center text-4xl lg:text-7xl uppercase">
           {t("Clients Pains")}
         </h2>
         <h2 className="text-center font-inter font-light mt-4 text-white">
