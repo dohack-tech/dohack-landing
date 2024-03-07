@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import { SolutionsData } from "../constants/data";
 import { useTranslation } from "react-i18next";
-import useMediaQuery from "./useMediaQuery";
 
 interface CardProps extends SolutionsData {
   setIsModalOpen?: (value: React.SetStateAction<boolean>) => void;
@@ -15,7 +14,6 @@ export default function SolutionsCard({
   ...props
 }: CardProps) {
   const { t } = useTranslation("startSection");
-  const isSM = useMediaQuery("(max-width: 768px)");
 
   function handleOnClick() {
     setIsModalOpen(true);

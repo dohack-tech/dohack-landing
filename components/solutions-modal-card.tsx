@@ -57,19 +57,24 @@ export default function SolutionsModalCard({
         >
           <Image src={logo} width={32} height={30} alt="" />
         </div>
-        <h4 className="font-firaSansCondensed text-4xl lg:text-4xl xl:text-6xl 2xl:text-7xl font-extrabold mb-2">
+        <h4 className="font-firaSansCondensed text-4xl lg:text-4xl xl:text-6xl 2xl:text-7xl font-bold mb-2">
           {title}
         </h4>
-        <p className="text-2xl mb-2">{content}</p>
+        <p className="text-xl mb-2">{content}</p>
         <div className="hidden md:block">
           <ViewMoreButton />
         </div>
       </div>
       <div>
-        <div className="w-full h-40 md:h-52 lg:h-80 relative mb-2">
-          <Image src={extraImage} layout="fill" alt="" />
+        <div className="w-full h-36 md:h-48 lg:h-60 relative mb-2">
+          <Image
+            src={extraImage}
+            layout="fill"
+            alt=""
+            style={{ borderRadius: 35 }}
+          />
         </div>
-        <p className="text-2xl">{extraContent}</p>
+        <p className="text-xl">{extraContent}</p>
       </div>
       <div className="block md:hidden">
         <ViewMoreButton />
