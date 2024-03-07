@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import Section from "../../section";
 import Slider from "../../slider";
 import SolutionsCarousel from "../../solutions-carousel";
+import useMediaQuery from "../../useMediaQuery";
 
 const sliderItems = [
   {
@@ -45,21 +46,22 @@ const sliderItems = [
 
 export default function StartSection() {
   const { t } = useTranslation("startSection");
+  const isSM = useMediaQuery("(max-width: 768px)");
 
   return (
     <Section
-      className="pt-32 bg-gray_01"
+      className="pt-32 md:pt-52 bg-gray_01"
       containerClassName="items-center overflow-hidden"
     >
       <>
-        <div className="flex flex-col items-center justify-center mx-2 md:mx-10 lg:mx-20">
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-2 text-center">
+        <div className="flex flex-col items-center justify-center mx-2 md:mx-10 lg:mx-30">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl mb-2 text-center">
             {t("Your Strategic Partner")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-2 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl mb-2 text-center">
             {t("In Digital Product")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-9xl mb-4 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-8xl lg:text-8xl mb-4 text-center">
             {t("Development")}
           </h1>
           <h1 className="font-inter font-light text-center md:text-lg">
@@ -70,7 +72,12 @@ export default function StartSection() {
           </h1>
         </div>
         <div className="my-8 md:my-28">
-          <Image src="/apolloHome.svg" width={322} height={466} alt="apollo" />
+          <Image
+            src="/apolloHome.svg"
+            width={isSM ? 200 : 322}
+            height={isSM ? 289 : 466}
+            alt="apollo"
+          />
         </div>
         <div className="mt-10 mb-24 md:mb-36">
           <Slider hideFade className="absolute left-0 right-0">

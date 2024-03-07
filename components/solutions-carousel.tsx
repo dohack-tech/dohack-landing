@@ -27,27 +27,27 @@ export default function SolutionsCarousel() {
             {t("We offer you")}
           </h2>
           {!isMD && (
-            <div>
+            <div className="mt-6">
               <button
                 onClick={() => swiperRef.current.slidePrev()}
-                className="inline-grid p-3 rounded-full bg-gray_02 mr-4 hover:bg-gray_03"
+                className="inline-grid p-2 rounded-full bg-gray_02 mr-4 hover:bg-gray_03"
               >
                 <Image
                   src={"/icons/icArrowLeft.svg"}
                   alt="prevButton"
-                  width={50}
-                  height={50}
+                  width={35}
+                  height={35}
                 />
               </button>
               <button
                 onClick={() => swiperRef.current.slideNext()}
-                className="inline-grid p-3 rounded-full bg-gray_02 hover:bg-gray_03"
+                className="inline-grid p-2 rounded-full bg-gray_02 hover:bg-gray_03"
               >
                 <Image
                   src={"/icons/icArrowRight.svg"}
                   alt="nextButton"
-                  width={50}
-                  height={50}
+                  width={35}
+                  height={35}
                 />
               </button>
             </div>
@@ -128,11 +128,6 @@ export default function SolutionsCarousel() {
               ))}
             </Swiper>
           </div>
-          {isMD ? (
-            <div className="flex w-full justify-center bg-red-200">
-              <div className="swiper-custom-pagination" />
-            </div>
-          ) : null}
         </div>
       )}
     </>
