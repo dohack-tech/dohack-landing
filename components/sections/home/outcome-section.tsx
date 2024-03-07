@@ -10,22 +10,30 @@ export default function OutcomeSection() {
   const isSM = useMediaQuery("(max-width: 768px)");
 
   function OutcomeCard({
-    title,
-    content,
+    titleFirstLine,
+    titleSecondLine,
+    firstLine,
+    secondLine,
     containerClassname,
   }: {
-    title: string;
-    content: string;
+    titleFirstLine: string;
+    titleSecondLine: string;
+    firstLine: string;
+    secondLine: string;
     containerClassname?: string;
   }) {
     return (
       <div
         className={`flex flex-col bg-[#1f3b1f] mx-10 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack ${containerClassname}`}
       >
-        <h3 className="font-extrabold text-2xl md:text-2xl lg:text-4xl mb-2">
-          {title}
+        <h3 className="font-bold text-xl md:text-2xl lg:text-3xl">
+          {titleFirstLine}
         </h3>
-        <p className="font-inter text-lg">{content}</p>
+        <h3 className="font-bold text-xl md:text-2xl lg:text-3xl mb-2">
+          {titleSecondLine}
+        </h3>
+        <p className="font-inter text-sm">{firstLine}</p>
+        <p className="font-inter text-sm">{secondLine}</p>
       </div>
     );
   }
@@ -34,35 +42,41 @@ export default function OutcomeSection() {
     return (
       <>
         <OutcomeCard
-          title="Delivering Your Proyect On Time, Every Time"
-          content="Supported by effective roadmaps and an expert team"
+          titleFirstLine="Delivering Your Project"
+          titleSecondLine="On Time, Every Time"
+          firstLine="Supported by effective"
+          secondLine="roadmaps and an expert team"
           containerClassname={
-            isMobile &&
-            `z-10 w-[36%] 2xl:w-[24%] absolute -top-28 left-[10vw] 2xl:left-[14vw]`
+            isMobile && `z-10 absolute -top-28 left-[10vw] 2xl:left-[14vw]`
           }
         />
         <OutcomeCard
-          title="Starting Now, Streamlined Onboarding"
-          content="Team is ready to go just few days after discovery."
+          titleFirstLine="Starting Now,"
+          titleSecondLine="Streamlined Onboarding"
+          firstLine="Team is ready to go just few days"
+          secondLine="after discovery."
           containerClassname={
             isMobile &&
-            `z-10 w-[36%] 2xl:w-[24%] absolute -top-[130px] right-[8vw] 2xl:right-[14vw]`
+            `z-10 absolute -top-[130px] right-[12vw] 2xl:right-[14vw]`
           }
         />
         <OutcomeCard
-          title="Backing Your Digital Products With Experience"
-          content="Different studios with expertise in specific industries."
+          titleFirstLine="Backing Your Digital"
+          titleSecondLine="Products With Experience"
+          firstLine="Different studios with expertise"
+          secondLine="in specific industries."
           containerClassname={
-            isMobile &&
-            `z-10 w-[36%] 2xl:w-[24%] absolute top-[340px] left-[10vw] 2xl:left-[18vw]`
+            isMobile && `z-10 absolute top-[340px] left-[14vw] 2xl:left-[18vw]`
           }
         />
         <OutcomeCard
-          title={`Optimizing Your\nBudget`}
-          content="Smart resources usage to soft land on your project as soon as possible"
+          titleFirstLine="Optimizing"
+          titleSecondLine="Your Budget"
+          firstLine="Smart resources usage to soft land"
+          secondLine="on your project as soon as possible"
           containerClassname={
             isMobile &&
-            `z-10 w-[36%] 2xl:w-[26%] absolute top-[320px] right-[8vw] 2xl:right-[10vw]`
+            `z-10 absolute top-[320px] right-[16vw] 2xl:right-[10vw]`
           }
         />
       </>
@@ -71,7 +85,7 @@ export default function OutcomeSection() {
 
   return (
     <Section
-      className="bg-green-dark pt-44 pb-20 lg:pb-44"
+      className="bg-green-dark pt-44 pb-20 lg:pb-72"
       containerClassName="items-center"
     >
       <div className="flex flex-col items-center justify-center font-firaSansCondensed font-bold text-green-dohack mb-0 px-4">
@@ -88,7 +102,7 @@ export default function OutcomeSection() {
           {t("knowledge and experience at your service.")}
         </h2>
       </div>
-      <div className="flex relative w-full h-[60vw] md:h-[50vw] lg:w-[680px] lg:h-[420px] mt-8 lg:mt-44">
+      <div className="flex relative w-full h-[60vw] md:h-[50vw] lg:w-[678px] lg:h-[418px] mt-8 lg:mt-44">
         <Image
           src="/outcome-section-image.png"
           alt="outcome-section-image"
