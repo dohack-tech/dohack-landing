@@ -42,7 +42,7 @@ export default function SpecializationSection() {
 
   function SpecializationCard({ data }: { data: SpecializationsDataType }) {
     return (
-      <div className="flex-col mx-2 w-full">
+      <div className="flex flex-col md:mx-4 mb-8">
         <Image
           src={data.image}
           width={240}
@@ -67,12 +67,12 @@ export default function SpecializationSection() {
   }
 
   return (
-    <Section className="flex bg-pink h-screen w-screen py-36 md:py-24 px-10 md:px-0">
+    <Section className="flex bg-pink md:h-screen w-screen py-36 md:py-24 px-10 md:px-0">
       <div className="flex flex-1 flex-col justify-center items-center">
         <h4 className="font-firaSansCondensed font-bold text-4xl md:text-6xl mb-12 uppercase">
           {t("Specializations")}
         </h4>
-        <div className="flex flex-1 flex-col md:grid md:grid-cols-4 md:w-full justify-center">
+        <div className="flex flex-1 flex-col md:grid md:grid-cols-4 justify-center">
           {specializationsData.map((item, index) => (
             <SpecializationCard
               data={item}
