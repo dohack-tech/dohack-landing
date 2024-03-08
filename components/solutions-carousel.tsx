@@ -20,10 +20,10 @@ export default function SolutionsCarousel() {
     return (
       <div className="flex flex-col mr-20 w-full h-full lg:items-center justify-center mb-10 mx-4 lg:mb-0">
         <div>
-          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-6xl lg:text-7xl font-extrabold">
+          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold">
             {t("Solutions")}
           </h2>
-          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-6xl lg:text-7xl font-extrabold">
+          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold">
             {t("We offer you")}
           </h2>
           {!isMD && (
@@ -100,10 +100,9 @@ export default function SolutionsCarousel() {
               }}
               noSwiping
               loop
-              slidesPerView={1.6}
+              slidesPerView={1.8}
               speed={600}
               effect={"creative"}
-              slidesPerGroupSkip={4}
               modules={[EffectCreative]}
               creativeEffect={{
                 limitProgress: 2,
