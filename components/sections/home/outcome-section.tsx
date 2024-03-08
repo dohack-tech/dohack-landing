@@ -47,7 +47,7 @@ export default function OutcomeSection() {
           firstLine="Supported by effective"
           secondLine="roadmaps and an expert team"
           containerClassname={
-            isMobile && `z-10 absolute -top-28 left-[10vw] 2xl:left-[14vw]`
+            isMobile && `z-10 absolute -top-28 left-[18vw] 2xl:left-[20vw]`
           }
         />
         <OutcomeCard
@@ -57,7 +57,7 @@ export default function OutcomeSection() {
           secondLine="after discovery."
           containerClassname={
             isMobile &&
-            `z-10 absolute -top-[130px] right-[12vw] 2xl:right-[14vw]`
+            `z-10 absolute -top-[130px] right-[16vw] 2xl:right-[18vw]`
           }
         />
         <OutcomeCard
@@ -66,7 +66,7 @@ export default function OutcomeSection() {
           firstLine="Different studios with expertise"
           secondLine="in specific industries."
           containerClassname={
-            isMobile && `z-10 absolute top-[340px] left-[14vw] 2xl:left-[18vw]`
+            isMobile && `z-10 absolute top-[340px] left-[20vw] 2xl:left-[22vw]`
           }
         />
         <OutcomeCard
@@ -76,7 +76,7 @@ export default function OutcomeSection() {
           secondLine="on your project as soon as possible"
           containerClassname={
             isMobile &&
-            `z-10 absolute top-[320px] right-[16vw] 2xl:right-[10vw]`
+            `z-10 absolute top-[320px] right-[22vw] 2xl:right-[24vw]`
           }
         />
       </>
@@ -102,11 +102,12 @@ export default function OutcomeSection() {
           {t("knowledge and experience at your service.")}
         </h2>
       </div>
-      <div className="flex relative w-full h-[60vw] md:h-[50vw] lg:w-[678px] lg:h-[418px] mt-8 lg:mt-44">
+      <div className="flex relative w-full h-[50vw] md:h-[40vw] lg:w-[540px] lg:h-[350px] mt-8 lg:mt-44">
         <Image
           src="/outcome-section-image.png"
           alt="outcome-section-image"
           layout="fill"
+          quality={100}
           style={{ borderRadius: isMD ? 0 : 40 }}
         />
       </div>
