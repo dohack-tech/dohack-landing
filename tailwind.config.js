@@ -15,6 +15,7 @@ module.exports = {
         gray_02: "#EFEDEB",
       },
       fontFamily: {
+        firaSansCondensed: ["Fira Sans Condensed"],
         inter: ["Inter", "sans-serif"],
         highlight: ["Neue Metana Next", "Georgia", "serif"],
         inter: ["Inter", "serif"],
