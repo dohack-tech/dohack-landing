@@ -15,7 +15,7 @@ export default function LetsWorkTogether() {
           {t("Let's work together!")}
         </h2>
         <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
-          <p className="font-highlight text-highlight lg:w-[259px]">
+          <p className="font-highlight text-green-dohack lg:w-[259px]">
             {t("Connect with our global team")}
           </p>
           <p className="mt-[5px]">

@@ -10,7 +10,7 @@ import Layout from "../../../components/layout";
 import NavBarSimple from "../../../components/navbar-simple";
 import Section from "../../../components/section";
 import { JobPosition } from "../../../constants/types";
-import blueHalo from "../../../public/blue-halo.png";
+import greenHalo from "../../../public/green-halo.png";
 
 export default function OpenPosition({ position }: { position: JobPosition }) {
   const { t } = useTranslation("openPosition");
@@ -29,7 +29,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
               }}
             >
               <Image
-                src={blueHalo}
+                src={greenHalo}
                 alt=""
                 height={1500}
                 width={530}
@@ -42,7 +42,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
         <p className="sm:text-[4vh] md:text-2xl text-[#A0A0A0]">
           #{position.label}
         </p>
-        <h1 className="text-[5vh] md:text-[80px] font-highlight">
+        <h1 className="text-[5vh] md:text-[80px] font-fira font-[600]">
           {position.name}
         </h1>
         {position.remote && (
@@ -56,7 +56,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
           duration={500}
           className={`inline-block font-highlight text-sm uppercase px-9 py-4
           border border-black shadow-[3px_3px_0px_0px_#FFFFFF] cursor-pointer
-          origin-top-left transition-transform hover:scale-110 bg-[#7A73FF] text-whit shadow-white`}
+          origin-top-left transition-transform hover:scale-110 bg-[#1E4F1E] text-white shadow-white`}
         >
           {t("Apply now 🚀")}
         </Scroll.Link>
@@ -87,7 +87,7 @@ export default function OpenPosition({ position }: { position: JobPosition }) {
             <p className="font-highlight mt-[5px] lg:w-[235px]">
               {t("There is no time to lose,")}
             </p>
-            <p className="font-highlight text-highlight text-5xl">
+            <p className="font-highlight text-green-dohack text-5xl">
               {t("apply now")}
             </p>
           </div>
