@@ -38,13 +38,13 @@ export default function NavLinks({
         </NavLink> */}
 
         <NavLink light={light} href="/about-us">
-          <text className="font-inter font-normal text-sm">
+          <text className="font-inter font-normal text-xs">
             {t("About Us")}
           </text>
         </NavLink>
 
         <ScrollLink light={light} href="open-positions" path="/about-us">
-          <text className="font-inter font-normal text-sm">{t("Careers")}</text>
+          <text className="font-inter font-normal text-xs">{t("Careers")}</text>
         </ScrollLink>
         {children}
       </ul>
