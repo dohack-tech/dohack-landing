@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
-import React, { ReactNode } from "react";
+import React from "react";
 import * as Scroll from "react-scroll";
 
 export default function ScrollLink({
@@ -15,13 +15,11 @@ export default function ScrollLink({
   path: string;
 }) {
   const router = useRouter();
-  const className = "hover:scale-110 transition-all text-black";
 
   function renderLink() {
     if (router.route === path) {
       return (
         <Scroll.Link
-          className={className}
           to={href}
           spy={true}
           smooth={true}
@@ -34,7 +32,7 @@ export default function ScrollLink({
     } else {
       return (
         <Link href={`${path}#${href}`}>
-          <a className={className}>{children}</a>
+          <a>{children}</a>
         </Link>
       );
     }
@@ -42,7 +40,7 @@ export default function ScrollLink({
 
   return (
     <li
-      className={`group p-1 relative flex items-center cursor-pointer ${
+      className={`flex items-center cursor-pointer bg-gray_02 hover:bg-gray_02 rounded-lg p-3 md:p-1 md:px-2 md:mb-0 md:bg-inherit${
         light ? "text-black" : ""
       }`}
     >
