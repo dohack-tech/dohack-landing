@@ -13,7 +13,7 @@ export default function ButtonSubmit({ children, light, ...props }: Props) {
       origin-top-left transition-transform hover:scale-110 focus:scale-110 lg:w-auto
       ${
         light
-          ? "bg-[#7A73FF] text-white border-black shadow-white"
+          ? "bg-[#1E4F1E] text-white border-black shadow-black"
           : "bg-white text-black border-black shadow-black"
       }`}
       {...props}
