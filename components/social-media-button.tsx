@@ -17,7 +17,7 @@ export default function SocialMediaButton({
       href={linkHref}
       target="_blank"
       rel="noreferrer"
-      className="flex p-1 rounded-full bg-white"
+      className="flex p-2 rounded-full bg-white"
     >
       <Image src={imageSrc} alt={imageAlt} width={34} height={34} />
     </a>

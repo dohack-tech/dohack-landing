@@ -78,46 +78,52 @@ export default function Footer() {
   }
 
   return (
-    <footer className="bg-green-dohack text-black mb-4 px-4 md:px-8 pb-1 pt-12 mx-2 md:mx-10 lg:mx-20 rounded-[50px]">
-      <div className="flex flex-col md:flex-row items-start md:items-end mb-4 h-full">
+    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-36 mb-4 md:mb-10 mx-2 md:mx-10 lg:mx-44 rounded-[50px]">
+      <div className="flex flex-col md:flex-row items-start md:items-end mb-12 md:mb-28 h-full">
         <Image
           alt="Apollo"
           src="/apolloVector.svg"
-          width={isSM ? 186 : 248}
-          height={isSM ? 270 : 360}
+          width={isSM ? 186 : 298}
+          height={isSM ? 270 : 400}
         />
         <div className="flex flex-col w-full md:ml-4">
-          <div className="font-firaSansCondensed font-extrabold mt-4">
-            <p className="text-3xl md:text-4xl">
+          <div className="font-firaSansCondensed font-extrabold  mt-4">
+            <p className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl">
               {t("Your strategic partner")}
             </p>
-            <p className="text-3xl md:text-4xl">{t("In Digital Product")}</p>
-            <p className="text-3xl md:text-4xl">{t("Development")}</p>
+            <p className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl">
+              {t("In Digital Product")}
+            </p>
+            <p className="text-3xl md:text-4xl lg:text-5xl  xl:text-6xl 2xl:text-7xl">
+              {t("Development")}
+            </p>
           </div>
-          <div className="flex flex-row space-x-2 md:space-x-4 font-numans uppercase mt-4 md:mt-10 justify-around md:justify-start">
+          <div className="flex flex-row space-x-2 md:space-x-4 font-numans uppercase mt-4 md:mt-10 justify-start">
             {socialMediaItems.map((item, index) => (
               <SocialMediaButton {...item} key={`socialItem-${index}`} />
             ))}
           </div>
         </div>
       </div>
-      {isSM ? (
-        <div className="flex flex-col mt-4">
-          <Countries />
-          <div className="flex flex-row justify-between items-center mb-6 mt-4">
-            <Copyright />
-            <ContactUsButton className="py-6" />
-          </div>
-        </div>
-      ) : (
-        <div className="flex flex-row mb-6 justify-between items-center font-inter w-full">
-          <Copyright />
-          <div className="flex items-center">
+      <div className="md:pb-8">
+        {isSM ? (
+          <div className="flex flex-col mt-4">
             <Countries />
-            <ContactUsButton />
+            <div className="flex flex-row justify-between items-center mt-4">
+              <Copyright />
+              <ContactUsButton className="py-6" />
+            </div>
           </div>
-        </div>
-      )}
+        ) : (
+          <div className="flex flex-row mb-6 justify-between items-center font-inter">
+            <Copyright />
+            <div className="flex items-center">
+              <Countries />
+              <ContactUsButton />
+            </div>
+          </div>
+        )}
+      </div>
     </footer>
   );
 }
