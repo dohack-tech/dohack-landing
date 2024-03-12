@@ -12,10 +12,10 @@ export default function ChangemakersSection() {
         className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center"
       >
         <div id="texts" className="sm:w-1/2 flex flex-col items-center order-1">
-          <p className="text-white font-fira-sans-condensed font-black capitalize max-w-[120px] sm:max-w-full text-center sm:text-left sm:text-5xl">
+          <p className="text-[#FFD7EF] font-fira-sans-condensed font-black capitalize max-w-[120px] sm:max-w-full text-center sm:text-left sm:text-5xl">
             {t("Empowering changemakers: Your Ideas, Our Expertise.")}
           </p>
-          <p className="text-white font-inter text-sm text-center sm:text-left">
+          <p className="text-[#FFD7EF] font-inter text-sm text-center sm:text-left">
             {t(
               "From startups to industry leaders, we stand by those who are shaping tomorrow's world, today."
             )}
