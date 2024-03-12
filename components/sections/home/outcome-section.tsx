@@ -7,7 +7,6 @@ import useMediaQuery from "../../useMediaQuery";
 export default function OutcomeSection() {
   const { t } = useTranslation("outcomeSection");
   const isMD = useMediaQuery("(max-width: 1024px)");
-  const isSM = useMediaQuery("(max-width: 768px)");
 
   function OutcomeCard({
     titleFirstLine,
@@ -24,7 +23,7 @@ export default function OutcomeSection() {
   }) {
     return (
       <div
-        className={`flex flex-col bg-[#1f3b1f] mx-10 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack ${containerClassname}`}
+        className={`flex flex-col bg-[#1f3b1f] mx-6 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack ${containerClassname}`}
       >
         <h3 className="font-bold text-xl md:text-2xl lg:text-3xl">
           {titleFirstLine}
@@ -47,7 +46,8 @@ export default function OutcomeSection() {
           firstLine="Supported by effective"
           secondLine="roadmaps and an expert team"
           containerClassname={
-            isMobile && `z-10 absolute -top-28 left-[10vw] 2xl:left-[14vw]`
+            isMobile &&
+            `z-10 absolute -top-28 left-[10vw] xl:left-[16vw] 2xl:left-[20vw]`
           }
         />
         <OutcomeCard
@@ -57,7 +57,7 @@ export default function OutcomeSection() {
           secondLine="after discovery."
           containerClassname={
             isMobile &&
-            `z-10 absolute -top-[130px] right-[12vw] 2xl:right-[14vw]`
+            `z-10 absolute -top-[130px] right-[12vw] xl:right-[18vw] 2xl:right-[22vw]`
           }
         />
         <OutcomeCard
@@ -66,7 +66,8 @@ export default function OutcomeSection() {
           firstLine="Different studios with expertise"
           secondLine="in specific industries."
           containerClassname={
-            isMobile && `z-10 absolute top-[340px] left-[14vw] 2xl:left-[18vw]`
+            isMobile &&
+            `z-10 absolute top-[340px] left-[14vw] xl:left-[18vw] 2xl:left-[24vw]`
           }
         />
         <OutcomeCard
@@ -76,7 +77,7 @@ export default function OutcomeSection() {
           secondLine="on your project as soon as possible"
           containerClassname={
             isMobile &&
-            `z-10 absolute top-[320px] right-[16vw] 2xl:right-[10vw]`
+            `z-10 absolute top-[320px] right-[16vw] xl:right-[20vw] 2xl:right-[26vw]`
           }
         />
       </>
