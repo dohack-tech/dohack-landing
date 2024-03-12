@@ -15,13 +15,13 @@ export default function NavbarWeb() {
     <nav className="flex justify-between items-center bg-white z-50 rounded-full fixed left-0 right-0 top-9 mx-4 md:mx-14 lg:mx-32 px-2 py-3">
       <div className="flex items-center">
         <Link href="/">
-          <a className="flex ml-6">
+          <a className="flex ml-4">
             <Image
               src={imageSrc}
               alt="Do Hack"
               objectFit="contain"
-              width={isMD ? 46 : 136}
-              height={isMD ? 24 : 24}
+              width={isMD ? 46 : 132}
+              height={isMD ? 24 : 20}
             />
           </a>
         </Link>

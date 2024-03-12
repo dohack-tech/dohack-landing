@@ -19,6 +19,8 @@ module.exports = {
         firaSansCondensed: ["Fira Sans Condensed"],
         inter: ["Inter", "sans-serif"],
         highlight: ["Neue Metana Next", "Georgia", "serif"],
+        inter: ["Inter", "serif"],
+        fira: ["Fira Sans Condensed", "serif"],
         numans: [
           "Numans",
           "-apple-system",

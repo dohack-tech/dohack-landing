@@ -13,7 +13,7 @@ export default function ButtonLink({
   return (
     <a
       href={href}
-      className={`inline-block font-inter font-semibold text-sm rounded-full px-6 py-4 self-center
+      className={`inline-block font-inter font-medium text-xs rounded-full px-6 py-3
     ${className}`}
     >
       {children}

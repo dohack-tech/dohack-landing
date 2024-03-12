@@ -15,7 +15,7 @@ export default function SoundsLikeYou() {
           {t("Sounds like you?")}
         </h2>
         <div className="mt-3 w-full text-lg lg:text-2xl lg:w-[432px] lg:mt-0">
-          <p className="font-highlight text-highlight lg:w-[235px]">
+          <p className="font-highlight text-green-dohack lg:w-[235px]">
             {t("Write us")}
           </p>
           <p className="font-highlight mt-[5px] lg:w-[235px]">
