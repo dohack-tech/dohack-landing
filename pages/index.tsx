@@ -12,12 +12,6 @@ export default function Home() {
   return (
     <>
       <StartSection />
-      <OutcomesSection />
-      <HelpingSection />
-      <ApolloSection />
-      <PortfolioSection />
-      <ServicesSection />
-      <WaitingForYouSection />
     </>
   );
 }

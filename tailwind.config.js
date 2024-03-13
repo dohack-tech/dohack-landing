@@ -13,6 +13,7 @@ module.exports = {
         "green-dark": "#1E4F1E",
         gray_01: "#F8F6F4",
         gray_02: "#EFEDEB",
+        gray_03: "#D9D9D9",
       },
       fontFamily: {
         firaSansCondensed: ["Fira Sans Condensed"],
