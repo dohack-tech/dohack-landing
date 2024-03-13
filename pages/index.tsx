@@ -7,17 +7,12 @@ import React from "react";
 import OutcomesSection from "../components/sections/home/outcomes-section";
 import WaitingForYouSection from "../components/sections/home/wating-for-you-section";
 import ApolloSection from "../components/sections/home/apollo-section";
+import JoinTheTeam from "../components/sections/home/join-the-team";
 
 export default function Home() {
   return (
     <>
-      <StartSection />
-      <OutcomesSection />
-      <HelpingSection />
-      <ApolloSection />
-      <PortfolioSection />
-      <ServicesSection />
-      <WaitingForYouSection />
+      <JoinTheTeam />
     </>
   );
 }
