@@ -2,31 +2,41 @@ import { useTranslation } from "react-i18next";
 import Section from "../../section";
 import changemakers from "../../../public/changemakers.png";
 import Image from "next/image";
+import useMediaQuery from "../../useMediaQuery";
 
 export default function ChangemakersSection() {
   const { t } = useTranslation("ChangemakersSection");
+  const isMD = useMediaQuery("(max-width: 768px)");
+
   return (
-    <Section className="bg-[#320707] py-20">
+    <Section className="bg-brown flex h-screen">
       <div
         id="main"
-        className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center"
+        className="flex flex-col md:flex-row sm:items-center justify-center items-center antialiased md:mx-14 lg:mx-32"
       >
         <div
           id="texts"
-          className="sm:w-1/2 flex flex-col items-center order-1 mt-2 sm:mt-0"
+          className="flex flex-col items-center order-1 mt-0 md:mt-2"
         >
-          <p className="text-[#FFD7EF] font-fira-sans-condensed font-extrabold capitalize max-w-[120px] sm:max-w-full text-center sm:text-left sm:text-5xl">
-            {t("Empowering changemakers: Your Ideas, Our Expertise.")}
-          </p>
-          <p className="text-[#FFD7EF] font-inter text-sm text-center sm:text-left mt-2 sm:mt-4">
+          <div className="text-pink_02 font-firaSansCondensed font-extrabold capitalize text-center sm:text-left text-5xl lg:text-6xl xl:text-7xl">
+            <p>{t("Empowering changemakers:")}</p>
+            <p className="text-center md:text-start">{t("Your Ideas,")}</p>
+            <p className="text-center md:text-start">{t("Our Expertise.")}</p>
+          </div>
+          <p className="text-pink_02 font-inter text-xl lg:text-2xl text-center md:text-start mt-4">
             {t(
               "From startups to industry leaders, we stand by those who are shaping tomorrow's world, today."
             )}
           </p>
         </div>
-        <div className="hidden sm:flex w-10 order-2"></div>
-        <div className="w-full sm:w-1/2 flex justify-center order-3 mt-6 sm:mt-0">
-          <Image className="rounded-full" alt="" src={changemakers} />
+        <div className="order-3 mt-10 md:mt-0">
+          <Image
+            className="rounded-full"
+            width={isMD ? 385 : 790}
+            height={isMD ? 260 : 540}
+            alt="changemakers-image"
+            src={changemakers}
+          />
         </div>
       </div>
     </Section>
