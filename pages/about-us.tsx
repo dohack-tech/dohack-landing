@@ -364,11 +364,23 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <h2 className="font-highlight text-8xl pb-10">{t("Why join us?")}</h2>
-        <p>{t("We love to keep our team happy, thats why,")}</p>
-        <p className="mb-12">
-          {t("besides an amazing environment, ")}
-          <span className="font-highlight text-green-dohack">
+        <h2 className="font-[700] font-firaSansCondensed text-5xl md:text-[148px] pb-10">
+          {t("Why join us?")}
+        </h2>
+        <p className="hidden md:block md:text-[23px]">
+          {t("We love to keep our team happy, thats why, besides an ")}
+        </p>
+        <p className="hidden md:block mb-12 font-inter md:text-[23px] leading-[120%]">
+          {t("amazing environment, ")}
+          <span className="font-[700] text-green-dohack">
+            {t("we also offer:")}
+          </span>
+        </p>
+        <p className="md:hidden mb-12 font-inter md:text-[23px] leading-[120%]">
+          {t(
+            "We love to keep our team happy, thats why, besides an amazing environment, "
+          )}
+          <span className="font-[700] text-green-dohack">
             {t("we also offer:")}
           </span>
         </p>
