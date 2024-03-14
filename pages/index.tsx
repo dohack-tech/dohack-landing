@@ -8,6 +8,7 @@ import ApolloSection from "../components/sections/home/apollo-section";
 import JoinTheTeam from "../components/sections/home/join-the-team";
 import SpecializationSection from "../components/sections/home/specializations";
 import OutcomeSection from "../components/sections/home/outcome-section";
+import ImplementationProcess from "../components/sections/home/implementation-process";
 import CompaniesSection from "../components/sections/home/companies-section";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <OutcomeSection />
       <CompaniesSection />
       <SpecializationSection />
+      <ImplementationProcess />
       <ChangemakersSection />
       <JoinTheTeam />
     </>
