@@ -407,7 +407,7 @@ export default function AboutUs({
       </Section>
       {openPositions?.length > 0 && (
         <Section id="open-positions" className="pb-20 md:pb-28">
-          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-green-dohack after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+          <h2 className="font-[700] font-firaSansCondensed uppercase whitespace-pre-line text-3xl md:text-[70px] leading-[120%] after:font-numans after:text-green-dohack after:text-4xl md:after:text-7xl after:content-['_↘'] after:align-middle after:font-[400] pb-10 md:pb-28">
             {t("Take a look at\nour open positions")}
           </h2>
           <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
