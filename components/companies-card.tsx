@@ -45,32 +45,47 @@ export default function CompaniesCard({
         </div>
         <div className="flex flex-1 flex-row">
           <div className="flex flex-1 flex-col justify-between">
-            <p className="mt-1 text-lg pt-10 max-w-3xl pr-2">{company.quote}</p>
-            <div className="flex flex-row items-center">
-              <div
-                className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
-                style={{
-                  backgroundColor: company.imageBackgroundColor,
-                }}
-              >
-                <Image
-                  src={company.authorAvatar}
-                  width={76}
-                  height={76}
-                  alt={company.authorName}
-                />
+            <p className="mt-1 text-base md:text-lg pt-5 md:pt-10 max-w-3xl pr-2 pb-4">
+              {company.quote}
+            </p>
+            <div className="flex flex-row gap-x-1">
+              <div className="flex flex-2 flex-col items-start md:flex-row md:items-center">
+                <div
+                  className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
+                  style={{
+                    backgroundColor: company.imageBackgroundColor,
+                  }}
+                >
+                  <Image
+                    src={company.authorAvatar}
+                    width={76}
+                    height={76}
+                    alt={company.authorName}
+                  />
+                </div>
+                <div className="flex flex-col">
+                  <p className="mt-1 font-inter font-semibold text-lg">
+                    {company.authorName}
+                  </p>
+                  <p className="mt-1 font-inter text-lg">
+                    {company.authorRole}
+                  </p>
+                </div>
               </div>
-              <div className="flex flex-col">
-                <p className="mt-1 font-inter font-semibold text-lg">
-                  {company.authorName}
-                </p>
-                <p className="mt-1 font-inter text-lg">{company.authorRole}</p>
+              <div className="flex flex-1 md:hidden">
+                <Image
+                  src={company.appImage}
+                  width={300}
+                  height={600}
+                  objectFit="contain"
+                  alt=""
+                />
               </div>
             </div>
           </div>
         </div>
       </div>
-      <div>
+      <div className="hidden md:block">
         <Image
           src={company.appImage}
           width={300}
