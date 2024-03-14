@@ -20,7 +20,7 @@ export default function CompaniesCarousel() {
         onBeforeInit={(swiper) => {
           swiperRef.current = swiper;
         }}
-        className="md:!overflow-visible"
+        className="lg:!overflow-visible"
         noSwiping
         loop
         slidesPerView={1.1}
@@ -40,10 +40,10 @@ export default function CompaniesCarousel() {
         }}
       >
         {companies.map((item, index) => (
-          <SwiperSlide className="md:!overflow-visible" key={index}>
+          <SwiperSlide className="lg:!overflow-visible" key={index}>
             <CompaniesCard
               content="content"
-              containerClassname="md:!overflow-visible"
+              containerClassname="lg:!overflow-visible"
               {...item}
             />
           </SwiperSlide>

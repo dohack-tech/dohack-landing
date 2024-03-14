@@ -66,6 +66,7 @@ export const solutionWeOfferYouData: SolutionsData[] = [
 
 export interface CompaniesData {
   logo: string;
+  logoActive: string;
   name: string;
   quote: string;
   authorName: string;
@@ -74,12 +75,17 @@ export interface CompaniesData {
   backgroundColor: string;
   imageBackgroundColor: string;
   appImage: string;
+  width: number;
+  height: number;
 }
 
 export const companies: CompaniesData[] = [
   {
     name: "increase",
-    logo: "/companies/increase/logo.svg",
+    logo: "/companies/increase/logo.png",
+    logoActive: "/companies/increase/logo-white.png",
+    width: 145,
+    height: 34,
     quote:
       "“The dynamic of working with the DoHack team and their knowledge of the product and technology provided the agility we needed. Two other points to highlight are the ease with which they understood our business and their ability to plan tasks to meet committed delivery times.”",
     authorName: "Sebastian Cadenas",
@@ -91,7 +97,10 @@ export const companies: CompaniesData[] = [
   },
   {
     name: "ccoins",
-    logo: "/companies/ccoins/logo.svg",
+    logo: "/companies/ccoins/logo.png",
+    logoActive: "/companies/ccoins/logo-white.png",
+    width: 134,
+    height: 42,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "Liliana Serrano Luna",
@@ -103,7 +112,10 @@ export const companies: CompaniesData[] = [
   },
   {
     name: "skydropx",
-    logo: "/companies/skydropx/logo.svg",
+    logo: "/companies/skydropx/logo.png",
+    logoActive: "/companies/skydropx/logo-white.png",
+    width: 169,
+    height: 34,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "skydropx",
@@ -115,7 +127,10 @@ export const companies: CompaniesData[] = [
   },
   {
     name: "pzo",
-    logo: "/companies/pzo/logo.svg",
+    logo: "/companies/pzo/logo.png",
+    logoActive: "/companies/pzo/logo-white.png",
+    width: 68,
+    height: 54,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "José Nelton Gonzalez",
@@ -127,14 +142,17 @@ export const companies: CompaniesData[] = [
   },
   {
     name: "maxikash",
-    logo: "/companies/maxikash/logo.svg",
+    logo: "/companies/maxikash/logo.png",
+    logoActive: "/companies/maxikash/logo-white.png",
+    width: 156,
+    height: 32,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "Maxikash",
     authorRole: "CEO",
     authorAvatar: "/companies/maxikash/avatar.png",
     appImage: "/companies/maxikash/app.png",
-    backgroundColor: "#E2E2E2",
-    imageBackgroundColor: "#EAEAEA",
+    backgroundColor: "#5233EA",
+    imageBackgroundColor: "#7A73FF",
   },
 ];

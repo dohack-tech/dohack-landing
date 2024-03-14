@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { CompaniesData } from "../constants/data";
+import { CompaniesData, companies } from "../constants/data";
 
 export default function CompaniesCard({
   content,
@@ -12,24 +12,47 @@ export default function CompaniesCard({
 } & CompaniesData) {
   return (
     <div
-      className={`flex flex-row h-[460px] lg:h-[512px] mx-4 lg:mx-2 p-8 md:p-14 rounded-[44px] text-white ${containerClassname}`}
+      className={`flex flex-row h-[460px] lg:h-[512px] mx-4 lg:mx-2 p-8 md:p-14 rounded-[44px] text-white font-inter ${containerClassname}`}
       style={{
         backgroundColor: company.backgroundColor,
       }}
     >
-      <div className="flex flex-col flex-1 md:!overflow-visible">
-        <Image src={company.logo} width={150} height={100} alt="" />
-        <div className="flex flex-row">
-          <div className="flex flex-col">
-            <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">
-              {company.name}
-            </p>
-            <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">
-              {company.quote}
-            </p>
-            <div className="flex flex-row">
+      <div className="flex flex-col flex-1 lg:!overflow-visible">
+        <div className="hidden lg:flex flex-row space-x-6 items-center">
+          {companies.map((comp) => (
+            <div key={comp.name}>
+              <Image
+                style={{
+                  fill: "white",
+                  opacity: comp.name === company.name ? 1 : 0.5,
+                }}
+                src={comp.name === company.name ? comp.logoActive : comp.logo}
+                width={comp.width * 0.8}
+                height={comp.height * 0.8}
+                alt={comp.name}
+                priority
+              />
+            </div>
+          ))}
+        </div>
+        <div className="visible lg:hidden">
+          <Image
+            style={{
+              fill: "white",
+            }}
+            src={company.logoActive}
+            width={company.width * 0.8}
+            height={company.height * 0.8}
+            alt={company.name}
+            priority
+          />
+        </div>
+        <div className="flex flex-1 flex-row">
+          <div className="flex flex-1 flex-col justify-between">
+            <p className="mt-1 text-lg pt-10 max-w-3xl">{company.quote}</p>
+            <div className="flex flex-row items-center">
               <div
-                className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px]"
+                className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
                 style={{
                   backgroundColor: company.imageBackgroundColor,
                 }}
@@ -42,12 +65,10 @@ export default function CompaniesCard({
                 />
               </div>
               <div className="flex flex-col">
-                <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">
+                <p className="mt-1 font-inter font-semibold text-lg">
                   {company.authorName}
                 </p>
-                <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">
-                  {company.authorRole}
-                </p>
+                <p className="mt-1 font-inter text-lg">{company.authorRole}</p>
               </div>
             </div>
           </div>

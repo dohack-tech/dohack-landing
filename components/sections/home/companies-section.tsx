@@ -45,7 +45,7 @@ export default function CompaniesSection() {
   const { t } = useTranslation("companiesSection");
 
   return (
-    <Section className="py-40 md:py-52">
+    <Section fullWidth className="py-40 md:py-52">
       <div className="ml-auto max-w-screen-2xl w-full">
         <div className="mb-8 px-6">
           <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4">
