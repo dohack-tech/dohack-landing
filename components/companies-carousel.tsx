@@ -18,12 +18,6 @@ export default function CompaniesCarousel() {
     <div className="mb-20 w-full">
       <div className="flex flex-col mr-20 w-full h-full lg:items-center justify-center mb-10 mx-4 lg:mb-0">
         <div>
-          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold">
-            {t("Solutions")}
-          </h2>
-          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold">
-            {t("We offer you")}
-          </h2>
           <div className="mt-6">
             <button
               onClick={() => swiperRef.current.slidePrev()}
