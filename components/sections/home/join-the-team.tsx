@@ -63,8 +63,8 @@ const sliderItems: SliderItem[] = [
 export default function JoinTheTeam() {
   const { t } = useTranslation("JoinTheTeam");
   return (
-    <div className="h-screen flex justify-center items-center flex-col pb-96">
-      <div className="max-w-6xl">
+    <div className="h-screen flex justify-center items-center flex-col">
+      <div className="max-w-6xl mx-4 md:mx-14 lg:mx-32">
         <p className="text-center text-7xl font-firaSansCondensed font-extrabold">
           {t("Join The Team")}
         </p>
