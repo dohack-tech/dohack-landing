@@ -13,6 +13,7 @@ import OutcomeSection from "../components/sections/home/outcome-section";
 export default function Home() {
   return (
     <>
+      <StartSection />
       <OutcomeSection />
       <SpecializationSection />
     </>
