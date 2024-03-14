@@ -82,27 +82,25 @@ export default function AboutUs({
   const { t } = useTranslation("aboutUs");
   return (
     <>
-      <Section className="pt-28">
-        <h1 className="font-highlight mb-10">
+      <Section className="pt-[136px] md:pt-[272px]">
+        <h1 className="font-firaSansCondensed font-[700] leading-[100%] mb-10">
           <Appear from="left">
-            <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
-            <p className="text-4xl md:text-6xl">
-              {t("Great work ")}
-              <span className="block md:inline text-2xl md:text-4xl">
-                {t("there is a")}
-              </span>
+            <p className="text-4xl md:text-[100px] md:mb-8">
+              {t("Behind Our Great Work")}
             </p>
           </Appear>
           <Appear from="bottom">
-            <p className="text-green-dohack text-5xl md:text-8xl md:-mt-7">
-              {t("great team")}
+            <p className="text-green-dohack text-5xl md:text-[148px]">
+              {t("GREAT TEAM ")}
             </p>
           </Appear>
         </h1>
-        <p>{t("We believe that full potential can only be")}</p>
-        <p className="mb-12">
+        <p className="md:text-[23px] font-inter leading-[120%]">
+          {t("We believe that full potential can only be")}
+        </p>
+        <p className="mb-12 md:mb-[134px]  md:text-[23px] font-inter leading-[120%]">
           {t("achieved when we all work ")}
-          <span className="font-highlight text-green-dohack">
+          <span className="font-[700] font-firaSansCondensed text-green-dohack uppercase">
             {t("together")}
           </span>
         </p>
@@ -113,7 +111,7 @@ export default function AboutUs({
           videoSrc="team.mp4"
         >
           <div className="flex flex-col items-start justify-center p-9 pr-16">
-            <h3 className="font-firaSansCondensed text-xl md:text-[40px] font-[700] leading-[110%] mb-2">
+            <h3 className="font-firaSansCondensed font-[700] text-xl md:text-[40px] leading-[110%] mb-2">
               {t("Our Culture")}
             </h3>
             <p className="w-full md:w-80 mb-4 md:text-[20px] font-inter leading-[24px]">
