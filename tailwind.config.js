@@ -14,6 +14,7 @@ module.exports = {
         pink: "#FAA9CB",
         gray_01: "#F8F6F4",
         gray_02: "#EFEDEB",
+        gray_03: "#D9D9D9",
       },
       fontFamily: {
         firaSansCondensed: ["Fira Sans Condensed"],

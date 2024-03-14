@@ -14,6 +14,7 @@ import ImplementationProcess from "../components/sections/home/implementation-pr
 export default function Home() {
   return (
     <>
+      <StartSection />
       <OutcomeSection />
       <SpecializationSection />
       <ImplementationProcess />
