@@ -113,14 +113,19 @@ export default function AboutUs({
           videoSrc="team.mp4"
         >
           <div className="flex flex-col items-start justify-center p-9 pr-16">
-            <h3 className="font-highlight text-xl">{t("Our Culture")}</h3>
-            <p className="w-80 mb-4">
+            <h3 className="font-firaSansCondensed text-xl md:text-[40px] font-[700] leading-[110%] mb-2">
+              {t("Our Culture")}
+            </h3>
+            <p className="w-full md:w-80 mb-4 md:text-[20px] font-inter leading-[24px]">
               {t(
                 "There are no good results without a good environment. We encourage ownership of tasks, proactivity in solutions, passion for what we do, and having fun while doing it."
               )}
             </p>
             {openPositions.length > 0 && (
-              <ArrowLink scrollTo="open-positions">
+              <ArrowLink
+                scrollTo="open-positions"
+                className="text-[20px] leading-[120%]"
+              >
                 {t("Take a look at\nour open positions")}
               </ArrowLink>
             )}
