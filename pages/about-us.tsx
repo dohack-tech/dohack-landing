@@ -418,18 +418,20 @@ export default function AboutUs({
         </Section>
       )}
       <Section className="pb-28">
-        <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
-          <div className="flex flex-col">
-            <p className="text-[6vw] md:text-[27px]">
+        <div className="font-firaSansCondensed pb-16 flex flex-col md:flex-row md:space-x-10 items-start">
+          <div className="flex flex-col mb-5 md:mb-[0px]">
+            <p className="font-[600] text-[25px] md:text-[40px] leading-[90%] mb-[5px] md:mb-[15px]">
               {t("There is no time to lose,")}
             </p>
-            <p className="text-[8vw] md:text-[40px]">{t("we are waiting")}</p>
+            <p className="font-[700] text-[35px] md:text-[80px] leading-[90%]">
+              {t("we are waiting")}
+            </p>
           </div>
           <div className="flex flex-col">
-            <p className="text-[15vw] leading-tight md:text-[50px] md:-mb-4">
+            <p className="font-[700] text-[50px] leading-tight md:text-[70px] md:-mb-4">
               {t("for you")}
             </p>
-            <Image alt="" src="/arrow-right.svg" height={20} width={257} />
+            <Image alt="" src="/arrow-right.svg" height={25} width={310} />
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
