@@ -8,10 +8,14 @@ import OutcomesSection from "../components/sections/home/outcomes-section";
 import ChangemakersSection from "../components/sections/home/changemakers-section";
 import WaitingForYouSection from "../components/sections/home/wating-for-you-section";
 import ApolloSection from "../components/sections/home/apollo-section";
+import SpecializationSection from "../components/sections/home/specializations";
+import OutcomeSection from "../components/sections/home/outcome-section";
 
 export default function Home() {
   return (
     <>
+      <OutcomeSection />
+      <SpecializationSection />
       <ChangemakersSection />
     </>
   );
