@@ -21,9 +21,10 @@ export default function Section({
   return (
     <section className={className} {...props}>
       <div
-        className={`${
-          !fullWidth && "p-4 md:p-12 md:pl-10 md:max-w-7xl"
-        } z-0 m-auto flex flex-col items-start justify-center overflow-x-hidden md:overflow-x-hidden py-4 ${containerClassName}`}
+        className={`z-0 m-auto flex flex-col items-start justify-center overflow-x-hidden md:overflow-x-hidden py-4 ${containerClassName} ${
+          !fullWidth &&
+          "p-4 md:p-12 md:pl-10 md:max-w-7xl relative md:overflow-x-visible"
+        }`}
       >
         {children}
       </div>
