@@ -19,7 +19,7 @@ export default function Section({
   return (
     <section className={className} {...props}>
       <div
-        className={`z-0 m-auto flex flex-col items-start justify-center relative overflow-x-hidden ${containerClassName}`}
+        className={`md:max-w-7xl z-0 m-auto flex flex-col items-start justify-center relative overflow-x-hidden md:overflow-x-visible ${containerClassName}`}
       >
         {children}
       </div>
