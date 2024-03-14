@@ -103,12 +103,10 @@ export default function ImplementationProcess() {
           contentStyle="text-white"
           numberStyle="text-white"
         >
-          <div className="flex-col w-fit mt-52">
-            <p className="flex self-start p-2 bg-black text-white font-inter text-3xl mb-4">
-              <p className="text-green-dohack">{"<"}</p>
-              {t("Build /")}
-              <p className="text-green-dohack">{">"}</p>
-            </p>
+          <div className="flex-row items-center w-fit p-2 bg-black text-white font-inter text-3xl mt-52 mb-2">
+            <p className="text-green-dohack inline">{"<"}</p>
+            <p className="inline">{t("Build /")}</p>
+            <p className="text-green-dohack inline">{">"}</p>
           </div>
         </Card>
       </div>
