@@ -9,12 +9,14 @@ import WaitingForYouSection from "../components/sections/home/wating-for-you-sec
 import ApolloSection from "../components/sections/home/apollo-section";
 import SpecializationSection from "../components/sections/home/specializations";
 import OutcomeSection from "../components/sections/home/outcome-section";
+import ImplementationProcess from "../components/sections/home/implementation-process";
 
 export default function Home() {
   return (
     <>
       <OutcomeSection />
       <SpecializationSection />
+      <ImplementationProcess />
     </>
   );
 }
