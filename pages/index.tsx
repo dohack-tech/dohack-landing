@@ -9,8 +9,8 @@ export default function Home() {
   return (
     <>
       <StartSection />
-      <CompaniesSection />
       <OutcomeSection />
+      <CompaniesSection />
       <SpecializationSection />
     </>
   );
