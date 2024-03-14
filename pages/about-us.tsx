@@ -25,7 +25,7 @@ import avatarMartin from "../public/avatarMartin.png";
 import avatarOriana from "../public/avatarOriana.png";
 
 import teamSticker from "../public/team-sticker.png";
-import redHalo from "../public/red-halo.png";
+import greenHalo from "../public/green-halo.png";
 import team from "../public/team.png";
 import VideoWindow from "../components/video-window";
 import ArrowLink from "../components/arrow-link";
@@ -94,7 +94,7 @@ export default function AboutUs({
             </p>
           </Appear>
           <Appear from="bottom">
-            <p className="text-highlight text-5xl md:text-8xl md:-mt-7">
+            <p className="text-green-dohack text-5xl md:text-8xl md:-mt-7">
               {t("great team")}
             </p>
           </Appear>
@@ -102,7 +102,9 @@ export default function AboutUs({
         <p>{t("We believe that full potential can only be")}</p>
         <p className="mb-12">
           {t("achieved when we all work ")}
-          <span className="font-highlight text-highlight">{t("together")}</span>
+          <span className="font-highlight text-green-dohack">
+            {t("together")}
+          </span>
         </p>
         <VideoWindow
           className="w-full"
@@ -137,7 +139,7 @@ export default function AboutUs({
               }}
             >
               <Image
-                src={redHalo}
+                src={greenHalo}
                 alt=""
                 height={1500}
                 width={530}
@@ -216,12 +218,12 @@ export default function AboutUs({
                 </div>
               </div>
             </div>
-            <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
+            <p className="text-green-dohack text-[8vw] md:text-[55px] leading-none">
               {t("extraordinary")}
             </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[7vw] md:text-[50px] leading-none">
+                <p className="text-green-dohack text-[7vw] md:text-[50px] leading-none">
                   {t("results")}
                 </p>
                 <p className="text-[7vw] md:text-[51px] leading-none">
@@ -232,7 +234,7 @@ export default function AboutUs({
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-highlight text-[15vw] md:text-[105px] -mt-5 z-10 leading-none">
+            <p className="text-green-dohack text-[15vw] md:text-[105px] -mt-5 z-10 leading-none">
               {t("passion")}
             </p>
           </div>
@@ -363,7 +365,7 @@ export default function AboutUs({
         <p>{t("We love to keep our team happy, thats why,")}</p>
         <p className="mb-12">
           {t("besides an amazing environment, ")}
-          <span className="font-highlight text-highlight">
+          <span className="font-highlight text-green-dohack">
             {t("we also offer:")}
           </span>
         </p>
@@ -402,7 +404,7 @@ export default function AboutUs({
       </Section>
       {openPositions?.length > 0 && (
         <Section id="open-positions" className="pb-20 md:pb-28">
-          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-green-dohack after:text-7xl after:content-['_↘'] after:align-middle pb-28">
             {t("Take a look at\nour open positions")}
           </h2>
           <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
