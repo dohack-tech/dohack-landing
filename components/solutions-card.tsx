@@ -13,6 +13,15 @@ export default function SolutionsCard({
   setModalContent,
   ...props
 }: CardProps) {
+  const {
+    containerClassname,
+    logoBgColor,
+    buttonClassname,
+    title,
+    content,
+    logo,
+    backgroundColor,
+  } = props;
   const { t } = useTranslation("startSection");
 
   function handleOnClick() {
@@ -25,21 +34,13 @@ export default function SolutionsCard({
       <button
         onClick={handleOnClick}
         className={`mt-4 py-4 px-6 rounded-full font-inter font-semibold ${buttonClassname}`}
+        style={{ backgroundColor: logoBgColor }}
       >
         {t("View more")}
       </button>
     );
   }
 
-  const {
-    containerClassname,
-    logoBgColor,
-    buttonClassname,
-    title,
-    content,
-    logo,
-    backgroundColor,
-  } = props;
   return (
     <div
       className={`flex flex-col items-start h-[460px] lg:h-[580px] 2xl:h-[600px] mx-4 lg:mx-2 p-8 md:p-14 rounded-3xl ${containerClassname}`}
@@ -52,11 +53,11 @@ export default function SolutionsCard({
         <Image src={logo} width={32} height={30} alt="" />
       </div>
       <div className="flex flex-col flex-1 mt-6 items-start justify-start">
-        <h4 className="font-firaSansCondensed text-3xl lg:text-4xl xl:text-6xl 2xl:text-7xl font-extrabold mb-4">
+        <h4 className="font-firaSansCondensed text-3xl lg:text-3xl xl:text-[3.5vw] xl:leading-none font-extrabold mb-4">
           {title}
         </h4>
         <div className="flex flex-1 items-center">
-          <p className="mt-1 text-xl xl:text-2xl 2xl:text-4xl">{content}</p>
+          <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">{content}</p>
         </div>
       </div>
       <ViewMoreButton />
