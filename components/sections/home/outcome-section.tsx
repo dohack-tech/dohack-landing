@@ -86,6 +86,7 @@ export default function OutcomeSection() {
 
   return (
     <Section
+      fullWidth
       className="bg-green-dark pt-44 pb-20 lg:pb-72"
       containerClassName="items-center"
     >
