@@ -12,14 +12,7 @@ import ApolloSection from "../components/sections/home/apollo-section";
 export default function Home() {
   return (
     <>
-      <StartSection />
-      <OutcomesSection />
       <ChangemakersSection />
-      <HelpingSection />
-      <ApolloSection />
-      <PortfolioSection />
-      <ServicesSection />
-      <WaitingForYouSection />
     </>
   );
 }
