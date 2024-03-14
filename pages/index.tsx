@@ -2,6 +2,7 @@ import StartSection from "../components/sections/home/start-section";
 import Layout from "../components/layout";
 import React from "react";
 import OutcomesSection from "../components/sections/home/outcomes-section";
+import ChangemakersSection from "../components/sections/home/changemakers-section";
 import WaitingForYouSection from "../components/sections/home/wating-for-you-section";
 import ApolloSection from "../components/sections/home/apollo-section";
 import JoinTheTeam from "../components/sections/home/join-the-team";
@@ -16,6 +17,7 @@ export default function Home() {
       <OutcomeSection />
       <CompaniesSection />
       <SpecializationSection />
+      <ChangemakersSection />
       <JoinTheTeam />
     </>
   );
