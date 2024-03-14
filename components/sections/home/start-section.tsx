@@ -50,6 +50,7 @@ export default function StartSection() {
 
   return (
     <Section
+      fullWidth
       className="pt-32 md:pt-48 bg-gray_01"
       containerClassName="items-center overflow-hidden"
     >

@@ -72,7 +72,10 @@ export default function SpecializationSection() {
   }
 
   return (
-    <Section className="flex bg-pink py-36 md:py-44 lg:py-56 xl:py-64 px-8 ">
+    <Section
+      fullWidth
+      className="flex bg-pink py-36 md:py-44 lg:py-56 xl:py-64 px-8 "
+    >
       <div className="flex flex-1 flex-col justify-center items-center">
         <h4 className="font-firaSansCondensed font-bold text-4xl md:text-6xl mb-12 md:uppercase">
           {t("Specializations")}
