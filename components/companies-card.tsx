@@ -1,0 +1,84 @@
+import React from "react";
+import Image from "next/image";
+import { CompaniesData, companies } from "../constants/data";
+
+export default function CompaniesCard({
+  content,
+  containerClassname = "",
+  ...company
+}: {
+  content: string;
+  containerClassname?: string;
+} & CompaniesData) {
+  return (
+    <div
+      className={`flex flex-row h-[460px] lg:h-[512px] mx-4 lg:mx-2 p-8 md:p-14 rounded-[44px] text-white font-inter ${containerClassname}`}
+      style={{
+        backgroundColor: company.backgroundColor,
+      }}
+    >
+      <div className="flex flex-col flex-1 lg:!overflow-visible">
+        <div className="hidden lg:flex flex-row space-x-6 items-center">
+          {companies.map((comp) => (
+            <div key={comp.name}>
+              <Image
+                style={{
+                  opacity: comp.name === company.name ? 1 : 0.5,
+                }}
+                src={comp.name === company.name ? comp.logoActive : comp.logo}
+                width={comp.width * 0.8}
+                height={comp.height * 0.8}
+                alt={comp.name}
+                priority
+              />
+            </div>
+          ))}
+        </div>
+        <div className="visible lg:hidden">
+          <Image
+            src={company.logoActive}
+            width={company.width * 0.8}
+            height={company.height * 0.8}
+            alt={company.name}
+            priority
+          />
+        </div>
+        <div className="flex flex-1 flex-row">
+          <div className="flex flex-1 flex-col justify-between">
+            <p className="mt-1 text-lg pt-10 max-w-3xl pr-2">{company.quote}</p>
+            <div className="flex flex-row items-center">
+              <div
+                className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
+                style={{
+                  backgroundColor: company.imageBackgroundColor,
+                }}
+              >
+                <Image
+                  src={company.authorAvatar}
+                  width={76}
+                  height={76}
+                  alt={company.authorName}
+                />
+              </div>
+              <div className="flex flex-col">
+                <p className="mt-1 font-inter font-semibold text-lg">
+                  {company.authorName}
+                </p>
+                <p className="mt-1 font-inter text-lg">{company.authorRole}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <Image
+          src={company.appImage}
+          width={300}
+          height={600}
+          objectFit="contain"
+          alt=""
+        />
+      </div>
+    </div>
+  );
+}
