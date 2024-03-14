@@ -81,7 +81,7 @@ export default function JoinTheTeam() {
         <p className="py-1">{t("Join the team")}</p>
       </ButtonLink>
       <div className="overflow-hidden">
-        <Slider hideFade className="absolute left-0 right-0 h-[364px] w-full">
+        <Slider hideFade>
           {sliderItems.map((item, index) => (
             <div key={`slidetItem-${index}`} className="ml-2">
               <Image
