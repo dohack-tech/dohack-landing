@@ -23,7 +23,6 @@ export default function CompaniesCard({
             <div key={comp.name}>
               <Image
                 style={{
-                  fill: "white",
                   opacity: comp.name === company.name ? 1 : 0.5,
                 }}
                 src={comp.name === company.name ? comp.logoActive : comp.logo}
@@ -37,9 +36,6 @@ export default function CompaniesCard({
         </div>
         <div className="visible lg:hidden">
           <Image
-            style={{
-              fill: "white",
-            }}
             src={company.logoActive}
             width={company.width * 0.8}
             height={company.height * 0.8}
@@ -49,7 +45,7 @@ export default function CompaniesCard({
         </div>
         <div className="flex flex-1 flex-row">
           <div className="flex flex-1 flex-col justify-between">
-            <p className="mt-1 text-lg pt-10 max-w-3xl">{company.quote}</p>
+            <p className="mt-1 text-lg pt-10 max-w-3xl pr-2">{company.quote}</p>
             <div className="flex flex-row items-center">
               <div
                 className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
