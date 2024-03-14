@@ -13,7 +13,7 @@ export default function ArrowLink({
   scrollTo?: string;
 }) {
   const finalClassName =
-    "inline-block font-highlight text-green-dohack text-sm uppercase whitespace-pre origin-top-left transition-transform " +
+    "inline-block font-[600] font-firaSansCondensed text-green-dohack text-sm uppercase whitespace-pre origin-top-left transition-transform " +
     "hover:scale-110 after:font-numans after:text-2xl after:content-['_↗'] after:align-middle cursor-pointer " +
     className;
 
