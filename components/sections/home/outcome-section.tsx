@@ -23,7 +23,7 @@ export default function OutcomeSection() {
   }) {
     return (
       <div
-        className={`flex flex-col bg-[#1f3b1f] mx-6 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack ${containerClassname}`}
+        className={`flex flex-col bg-[#1f3b1f] mx-6 my-4 lg:m-0 lg:my-0 opacity-90 p-8 rounded-2xl font-firaSansCondensed text-green-dohack lg:w-[400px] ${containerClassname}`}
       >
         <h3 className="font-bold text-xl md:text-2xl lg:text-3xl">
           {titleFirstLine}
