@@ -63,3 +63,96 @@ export const solutionWeOfferYouData: SolutionsData[] = [
     logo: "/icons/icSmile.svg",
   },
 ];
+
+export interface CompaniesData {
+  logo: string;
+  logoActive: string;
+  name: string;
+  quote: string;
+  authorName: string;
+  authorRole: string;
+  authorAvatar: string;
+  backgroundColor: string;
+  imageBackgroundColor: string;
+  appImage: string;
+  width: number;
+  height: number;
+}
+
+export const companies: CompaniesData[] = [
+  {
+    name: "increase",
+    logo: "/companies/increase/logo.png",
+    logoActive: "/companies/increase/logo-white.png",
+    width: 145,
+    height: 34,
+    quote:
+      "“The dynamic of working with the DoHack team and their knowledge of the product and technology provided the agility we needed. Two other points to highlight are the ease with which they understood our business and their ability to plan tasks to meet committed delivery times.”",
+    authorName: "Sebastian Cadenas",
+    authorRole: "CEO at Increase",
+    authorAvatar: "/companies/increase/avatar.png",
+    appImage: "/companies/increase/app.png",
+    backgroundColor: "#FB8014",
+    imageBackgroundColor: "#C65C00",
+  },
+  {
+    name: "ccoins",
+    logo: "/companies/ccoins/logo.png",
+    logoActive: "/companies/ccoins/logo-white.png",
+    width: 134,
+    height: 42,
+    quote:
+      "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
+    authorName: "Liliana Serrano Luna",
+    authorRole: "Project Management",
+    authorAvatar: "/companies/ccoins/avatar.png",
+    appImage: "/companies/ccoins/app.png",
+    backgroundColor: "#4F9600",
+    imageBackgroundColor: "#4A651A",
+  },
+  {
+    name: "skydropx",
+    logo: "/companies/skydropx/logo.png",
+    logoActive: "/companies/skydropx/logo-white.png",
+    width: 169,
+    height: 34,
+    quote:
+      "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
+    authorName: "skydropx",
+    authorRole: "CEO",
+    authorAvatar: "/companies/skydropx/avatar.png",
+    appImage: "/companies/skydropx/app.png",
+    backgroundColor: "#DC5063",
+    imageBackgroundColor: "#A6293A",
+  },
+  {
+    name: "pzo",
+    logo: "/companies/pzo/logo.png",
+    logoActive: "/companies/pzo/logo-white.png",
+    width: 68,
+    height: 54,
+    quote:
+      "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
+    authorName: "José Nelton Gonzalez",
+    authorRole: "President at ANJE",
+    authorAvatar: "/companies/pzo/avatar.png",
+    appImage: "/companies/pzo/app.png",
+    backgroundColor: "#6878EE",
+    imageBackgroundColor: "#424EA4",
+  },
+  {
+    name: "maxikash",
+    logo: "/companies/maxikash/logo.png",
+    logoActive: "/companies/maxikash/logo-white.png",
+    width: 156,
+    height: 32,
+    quote:
+      "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
+    authorName: "Maxikash",
+    authorRole: "CEO",
+    authorAvatar: "/companies/maxikash/avatar.png",
+    appImage: "/companies/maxikash/app.png",
+    backgroundColor: "#5233EA",
+    imageBackgroundColor: "#7A73FF",
+  },
+];

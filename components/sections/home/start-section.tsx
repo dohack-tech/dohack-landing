@@ -80,8 +80,8 @@ export default function StartSection() {
             alt="apollo"
           />
         </div>
-        <div className="mb-24 md:mb-40">
-          <Slider hideFade className="absolute left-0 right-0">
+        <div className="mb-20 md:mb-30">
+          <Slider hideFade>
             {sliderItems.map((item, index) => (
               <div
                 key={`slidetItem-${index}`}
