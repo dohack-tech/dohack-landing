@@ -152,7 +152,7 @@ export default function AboutUs({
           </div>
         }
       >
-        <div className="relative flex flex-col md:flex-row items-center md:items-end space-y-20 md:space-y-0 md:space-x-4">
+        <div className="relative flex flex-col md:flex-row items-center md:items-end space-y-20 md:space-y-0 md:space-x-[50px]">
           <div>
             <Parallax
               rotate={[-20, -15]}
@@ -189,7 +189,10 @@ export default function AboutUs({
             </Parallax>
           </div>
           {openPositions.length > 0 && (
-            <ArrowLink scrollTo="open-positions">
+            <ArrowLink
+              scrollTo="open-positions"
+              className="text-[30px] md:text-[40px] leading-[120%] after:text-[30px] md:after:text-[40px]"
+            >
               {t("Take a look at\nour open positions")}
             </ArrowLink>
           )}
