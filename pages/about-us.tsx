@@ -262,7 +262,7 @@ export default function AboutUs({
         </div>
       </Section>
       <Section
-        className="py-20 md:py-28 md:pt-96"
+        className="py-20 md:py-28 md:pt-[240px]"
         after={
           <Slider containerClassName="min-w-fit">
             {crewComments.map(({ photo, name, role, message }) => (
@@ -277,16 +277,28 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <h2 className="font-highlight whitespace-pre-line text-4xl">
-          {t("What's the crew saying\nabout working at")}
-        </h2>
-        <Image
-          src="/dohackLogoBlack.svg"
-          alt="dohack"
-          objectFit="contain"
-          width={413}
-          height={83}
-        />
+        <div className="w-full flex flex-col gap-x-[30px] md:flex-row md:items-end">
+          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px]">
+            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-5xl md:text-[60px] md:text-right">
+              {t("What's the\ncrew saying\nabout working at")}
+            </h2>
+
+            <Image
+              src="/dohackLogoBlack.svg"
+              alt="dohack"
+              objectFit="contain"
+              width={413}
+              height={83}
+            />
+          </div>
+          <Image
+            src="/apolloStatuePoseRounded.png"
+            alt="dohack"
+            objectFit="contain"
+            width={650}
+            height={350}
+          />
+        </div>
       </Section>
       <Section
         className="pt-20 md:pt-28"
