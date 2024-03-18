@@ -78,7 +78,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-36 mb-4 md:mb-10 mx-2 md:mx-10 lg:mx-44 rounded-[50px]">
+    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-36 mb-4 md:mb-10 mx-4 md:mx-14 lg:mx-32 rounded-[50px]">
       <div className="flex flex-col md:flex-row items-start md:items-end mb-12 md:mb-28 h-full">
         <Image
           alt="Apollo"
@@ -105,7 +105,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="md:pb-8">
+      <div className="md:pb-2">
         {isSM ? (
           <div className="flex flex-col mt-4">
             <Countries />
@@ -115,7 +115,7 @@ export default function Footer() {
             </div>
           </div>
         ) : (
-          <div className="flex flex-row mb-6 justify-between items-center font-inter">
+          <div className="flex flex-row mb-4 justify-between items-center font-inter">
             <Copyright />
             <div className="flex items-center">
               <Countries />
