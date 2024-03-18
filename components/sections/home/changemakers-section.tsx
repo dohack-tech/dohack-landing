@@ -10,30 +10,24 @@ export default function ChangemakersSection() {
 
   return (
     <div className="bg-brown flex h-screen">
-      <div
-        id="main"
-        className="flex flex-col md:flex-row sm:items-center justify-center items-center antialiased md:mx-14 lg:mx-32"
-      >
-        <div
-          id="texts"
-          className="flex flex-col items-center order-1 mt-0 md:mt-2"
-        >
-          <div className="text-pink_02 font-firaSansCondensed font-extrabold capitalize text-center sm:text-left text-5xl xl:text-7xl">
-            <p>{t("Empowering changemakers:")}</p>
-            <p className="text-center md:text-start">{t("Your Ideas,")}</p>
-            <p className="text-center md:text-start">{t("Our Expertise.")}</p>
-          </div>
-          <p className="text-pink_02 font-inter text-xl xl:text-2xl text-center md:text-start mt-4">
-            {t(
-              "From startups to industry leaders, we stand by those who are shaping tomorrow's world, today."
-            )}
+      <div className="flex flex-col md:grid md:grid-cols-2 justify-center lg:justify-between items-center w-full mx-4 md:mx-14 lg:mx-32 py-32 lg:py-10">
+        <div className="flex flex-col w-full text-pink_02 font-firaSansCondensed font-extrabold capitalize text-center sm:text-left text-5xl xl:text-6xl 2xl:text-7xl">
+          <p className="text-center md:text-start">{t("Empowering")}</p>
+          <p className="text-center md:text-start">{t("changemakers: ")}</p>
+          <p className="text-center md:text-start">{t("Your Ideas,")}</p>
+          <p className="text-center md:text-start">{t("Our Expertise.")}</p>
+          <p className="text-pink_02 font-normal font-inter text-base text-center md:text-start mt-4">
+            {t("From startups to industry leaders, we stand by those")}
+          </p>
+          <p className="text-pink_02 font-normal font-inter text-base text-center md:text-start">
+            {t("who are shaping tomorrow's world, today.")}
           </p>
         </div>
-        <div className="order-3 mt-10 md:mt-0">
+        <div className="mt-10 md:mt-0 flex justify-end">
           <Image
             className="rounded-full"
-            width={isMD ? 385 : 790}
-            height={isMD ? 260 : 540}
+            width={isMD ? 385 : 787}
+            height={isMD ? 260 : 528}
             alt="changemakers-image"
             src={changemakers}
             quality={100}
