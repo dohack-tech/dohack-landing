@@ -43,7 +43,7 @@ export default function SolutionsCard({
 
   return (
     <div
-      className={`flex flex-col items-start h-[460px] lg:h-[580px] 2xl:h-[600px] mx-4 lg:mx-2 p-8 md:p-14 rounded-3xl ${containerClassname}`}
+      className={`flex flex-col items-start h-[460px] lg:h-[580px] 2xl:h-[500px] mx-4 lg:mx-2 p-8 md:p-14 rounded-3xl ${containerClassname}`}
       style={{ backgroundColor }}
     >
       <div
@@ -56,9 +56,7 @@ export default function SolutionsCard({
         <h4 className="font-firaSansCondensed text-3xl lg:text-3xl xl:text-[3.5vw] xl:leading-none font-extrabold mb-4">
           {title}
         </h4>
-        <div className="flex flex-1 items-center">
-          <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">{content}</p>
-        </div>
+        <p className="mt-1 text-xl xl:text-2xl 2xl:text-2xl">{content}</p>
       </div>
       <ViewMoreButton />
     </div>
