@@ -51,18 +51,18 @@ export default function StartSection() {
   return (
     <Section
       fullWidth
-      className="pt-32 md:pt-48 bg-gray_01"
+      className="pt-32 md:pt-36 bg-gray_01"
       containerClassName="items-center overflow-hidden"
     >
       <>
         <div className="flex flex-col items-center justify-center mx-2 md:mx-10 lg:mx-30">
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl xl:text-9xl mb-2 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl lg:text-7xl xl:text-8xl mb-2 text-center">
             {t("Your Strategic Partner")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl xl:text-9xl mb-2 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl lg:text-7xl xl:text-8xl mb-2 text-center">
             {t("In Digital Product")}
           </h1>
-          <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl xl:text-9xl mb-4 text-center">
+          <h1 className="font-firaSansCondensed font-extrabold text-6xl lg:text-7xl xl:text-8xl mb-4 text-center">
             {t("Development")}
           </h1>
           <h1 className="font-inter font-light text-center md:text-lg">
