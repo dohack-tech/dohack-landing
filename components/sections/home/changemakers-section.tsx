@@ -36,6 +36,7 @@ export default function ChangemakersSection() {
             height={isMD ? 260 : 540}
             alt="changemakers-image"
             src={changemakers}
+            quality={100}
           />
         </div>
       </div>
