@@ -2,7 +2,6 @@ import React from "react";
 import Section from "../../section";
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
-import useMediaQuery from "../../useMediaQuery";
 
 interface SpecializationsDataType {
   title: string;
@@ -40,16 +39,15 @@ const specializationsData: SpecializationsDataType[] = [
 
 export default function SpecializationSection() {
   const { t } = useTranslation("specializations-section");
-  const isSM = useMediaQuery("(max-width: 768px)");
 
   function SpecializationCard({ data }: { data: SpecializationsDataType }) {
     return (
-      <div className="flex-col mb-8 md:mx-4">
+      <div className="flex-col mb-8 w-[310px]">
         <div className="flex md:flex-none justify-center md:justify-start">
           <Image
             src={data.image}
-            width={isSM ? 310 : 240}
-            height={isSM ? 300 : 230}
+            width={310}
+            height={300}
             quality={100}
             alt={`${data.title}-image`}
             style={{
@@ -74,19 +72,23 @@ export default function SpecializationSection() {
   return (
     <Section
       fullWidth
-      className="flex bg-pink py-36 md:py-44 lg:py-56 xl:py-64 px-8 "
+      className="bg-pink py-36 md:py-44 lg:py-56 xl:py-64"
+      containerClassName="flex mx-4 md:mx-14 lg:mx-32"
     >
-      <div className="flex flex-1 flex-col justify-center items-center">
+      <div className="flex flex-col justify-center items-center w-full">
         <h4 className="font-firaSansCondensed font-bold text-4xl md:text-6xl mb-12 md:uppercase">
           {t("Specializations")}
         </h4>
-        <div className="flex flex-1 flex-col md:grid md:grid-cols-2 xl:grid-cols-4">
-          {specializationsData.map((item, index) => (
-            <SpecializationCard
-              data={item}
-              key={`specialization-card-${index}`}
-            />
-          ))}
+      </div>
+      <div className="flex flex-col md:flex md:flex-col md:justify-between 2xl:flex-row w-full">
+        <div className="flex flex-col items-center md:flex md:flex-row md:justify-around w-full">
+          <SpecializationCard data={specializationsData[0]} />
+          <SpecializationCard data={specializationsData[1]} />
+        </div>
+
+        <div className="flex flex-col items-center md:flex md:flex-row md:justify-around w-full">
+          <SpecializationCard data={specializationsData[2]} />
+          <SpecializationCard data={specializationsData[3]} />
         </div>
       </div>
     </Section>
