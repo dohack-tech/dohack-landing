@@ -198,16 +198,18 @@ export default function AboutUs({
           )}
         </div>
       </Section>
-      <Section className="font-highlight relative z-10">
+      <Section className="font-[700] font-firaSansCondensed relative z-10">
         <div className="flex flex-row">
           <div className="flex flex-col">
             <div className="flex flex-row">
               <div className="flex flex-col">
                 <div className="p-1 flex flex-1 flex-col justify-between">
-                  <p className="text-[8vw] md:text-[55px] leading-tight">
+                  <p className="text-[50px] md:text-[93px] leading-[90%]">
                     {t("We are")}
                   </p>
-                  <p className="text-[5vw] md:text-[38px]">{t("convinced")}</p>
+                  <p className="text-[40px] md:text-[60px] leading-[90%]">
+                    {t("convinced")}
+                  </p>
                 </div>
                 <div className="p-1 m-auto">
                   <Image src={team2} alt="" width={270} height={250} />
@@ -218,21 +220,24 @@ export default function AboutUs({
                   <Image src={team1} alt="" width={270} height={87} />
                 </div>
                 <div className="p-1 flex flex-1 flex-col items-start justify-around">
-                  <p className="text-[10vw] md:text-[80px]">{t("that")}</p>
-                  <p className="text-[8vw] md:text-[64px]">{t("there")}</p>
-                  <p className="text-[8vw] md:text-[54px]">{t("are no")}</p>
+                  <p className="w-full text-[60px] md:text-[140px] leading-[90%] text-center">
+                    {t("that")}
+                  </p>
+                  <p className="w-full text-[60px] md:text-[110px] leading-[90%] text-center">
+                    {t("there")}
+                  </p>
+                  <p className="w-full text-[60px] md:text-[95px] leading-[90%] text-center">
+                    {t("are no")}
+                  </p>
                 </div>
               </div>
             </div>
-            <p className="text-green-dohack text-[8vw] md:text-[55px] leading-none">
-              {t("extraordinary")}
-            </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-green-dohack text-[7vw] md:text-[50px] leading-none">
+                <p className="text-green-dohack text-[60px] md:text-[60px] leading-[90%]">
                   {t("results")}
                 </p>
-                <p className="text-[7vw] md:text-[51px] leading-none">
+                <p className="text-[40px] md:text-[60px] leading-[90%]">
                   {t("without")}
                 </p>
               </div>
@@ -240,7 +245,7 @@ export default function AboutUs({
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-green-dohack text-[15vw] md:text-[105px] -mt-5 z-10 leading-none">
+            <p className="text-green-dohack text-[60px] md:text-[105px] md:-mt-5 z-10 leading-[90%]">
               {t("passion")}
             </p>
           </div>
@@ -254,9 +259,6 @@ export default function AboutUs({
                 </div>
                 <Image src={teamBg4} alt="" width={462} height={338} />
               </div>
-            </div>
-            <div className="absolute right-1/2 top-12">
-              <Image src={teamSticker} alt="" width={167} height={167} />
             </div>
           </div>
         </div>
