@@ -109,6 +109,7 @@ export default function OutcomeSection() {
           src="/outcome-section-image.png"
           alt="outcome-section-image"
           layout="fill"
+          quality={100}
           style={{ borderRadius: isMD ? 0 : 40 }}
         />
       </div>
