@@ -78,8 +78,8 @@ export default function Footer() {
   }
 
   return (
-    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-32 mb-4 md:mb-10 mx-4 md:mx-14 lg:mx-32 rounded-[50px]">
-      <div className="flex flex-col md:flex-row items-start md:items-end mb-12 md:mb-20 h-full">
+    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-28 mb-4 md:mb-10 mx-4 md:mx-14 lg:mx-32 rounded-[50px]">
+      <div className="flex flex-col md:flex-row items-start md:items-end mb-12 h-full">
         <Image
           alt="Apollo"
           src="/apolloVector.svg"
