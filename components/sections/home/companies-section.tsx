@@ -10,10 +10,10 @@ export default function CompaniesSection() {
     <Section fullWidth className="py-30 md:py-40 pl-8">
       <div className="ml-auto max-w-screen-2xl w-full">
         <div className="mb-8 px-6">
-          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4">
+          <h2 className="uppercase font-firaSansCondensed text-4xl md:text-5xl font-extrabold mb-2">
             {t("Companies that trusted us")}
           </h2>
-          <p className="text-xl md:text-2xl max-w-2xl">
+          <p className="text-xl max-w-3xl">
             {t(
               "More and more regional companies and international unicorns choose us to enhance their business."
             )}
