@@ -12,7 +12,7 @@ export default function CompaniesCard({
 } & CompaniesData) {
   return (
     <div
-      className={`flex flex-row h-[460px] lg:h-[440px] mx-4 lg:mx-2 p-8 md:p-14 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
+      className={`flex flex-row h-[460px] lg:h-[400px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
       style={{
         backgroundColor: company.backgroundColor,
       }}
@@ -45,7 +45,7 @@ export default function CompaniesCard({
         </div>
         <div className="flex flex-1 flex-row">
           <div className="flex flex-1 flex-col justify-between">
-            <p className="mt-1 text-base md:text-lg pt-5 md:pt-10 max-w-3xl pr-2 pb-4">
+            <p className="mt-1 mb-2 text-base md:text-lg pt-5 md:pt-8 max-w-3xl pr-2">
               {company.quote}
             </p>
             <div className="flex flex-row gap-x-1">
@@ -77,7 +77,7 @@ export default function CompaniesCard({
                   quality={100}
                   src={company.appImage}
                   width={300}
-                  height={600}
+                  height={550}
                   objectFit="contain"
                   alt=""
                 />
@@ -91,7 +91,7 @@ export default function CompaniesCard({
           src={company.appImage}
           quality={100}
           width={260}
-          height={600}
+          height={550}
           objectFit="contain"
           alt=""
         />
