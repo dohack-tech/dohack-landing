@@ -25,7 +25,7 @@ import avatarMartin from "../public/avatarMartin.png";
 import avatarOriana from "../public/avatarOriana.png";
 
 import teamSticker from "../public/team-sticker.png";
-import redHalo from "../public/red-halo.png";
+import greenHalo from "../public/green-halo.png";
 import team from "../public/team.png";
 import VideoWindow from "../components/video-window";
 import ArrowLink from "../components/arrow-link";
@@ -82,27 +82,27 @@ export default function AboutUs({
   const { t } = useTranslation("aboutUs");
   return (
     <>
-      <Section className="pt-28">
-        <h1 className="font-highlight mb-10">
+      <Section className="pt-[136px] md:pt-[272px]">
+        <h1 className="font-firaSansCondensed font-[700] leading-[100%] mb-10">
           <Appear from="left">
-            <p className="text-3xl md:text-5xl">{t("Behind our")}</p>
-            <p className="text-4xl md:text-6xl">
-              {t("Great work ")}
-              <span className="block md:inline text-2xl md:text-4xl">
-                {t("there is a")}
-              </span>
+            <p className="text-4xl md:text-[100px] md:mb-8">
+              {t("Behind Our Great Work")}
             </p>
           </Appear>
           <Appear from="bottom">
-            <p className="text-highlight text-5xl md:text-8xl md:-mt-7">
-              {t("great team")}
+            <p className="text-green-dohack text-5xl md:text-[148px]">
+              {t("GREAT TEAM ")}
             </p>
           </Appear>
         </h1>
-        <p>{t("We believe that full potential can only be")}</p>
-        <p className="mb-12">
+        <p className="md:text-[23px] font-inter leading-[120%]">
+          {t("We believe that full potential can only be")}
+        </p>
+        <p className="mb-12 md:mb-[134px]  md:text-[23px] font-inter leading-[120%]">
           {t("achieved when we all work ")}
-          <span className="font-highlight text-highlight">{t("together")}</span>
+          <span className="font-[700] font-firaSansCondensed text-green-dohack uppercase">
+            {t("together")}
+          </span>
         </p>
         <VideoWindow
           className="w-full"
@@ -111,14 +111,19 @@ export default function AboutUs({
           videoSrc="team.mp4"
         >
           <div className="flex flex-col items-start justify-center p-9 pr-16">
-            <h3 className="font-highlight text-xl">{t("Our Culture")}</h3>
-            <p className="w-80 mb-4">
+            <h3 className="font-firaSansCondensed font-[700] text-xl md:text-[40px] leading-[110%] mb-2">
+              {t("Our Culture")}
+            </h3>
+            <p className="w-full md:w-80 mb-4 md:text-[20px] font-inter leading-[24px]">
               {t(
                 "There are no good results without a good environment. We encourage ownership of tasks, proactivity in solutions, passion for what we do, and having fun while doing it."
               )}
             </p>
             {openPositions.length > 0 && (
-              <ArrowLink scrollTo="open-positions">
+              <ArrowLink
+                scrollTo="open-positions"
+                className="text-[20px] leading-[120%]"
+              >
                 {t("Take a look at\nour open positions")}
               </ArrowLink>
             )}
@@ -137,7 +142,7 @@ export default function AboutUs({
               }}
             >
               <Image
-                src={redHalo}
+                src={greenHalo}
                 alt=""
                 height={1500}
                 width={530}
@@ -147,7 +152,7 @@ export default function AboutUs({
           </div>
         }
       >
-        <div className="relative flex flex-col md:flex-row items-center md:items-end space-y-20 md:space-y-0 md:space-x-4">
+        <div className="relative flex flex-col md:flex-row items-center md:items-end space-y-20 md:space-y-0 md:space-x-[50px]">
           <div>
             <Parallax
               rotate={[-20, -15]}
@@ -184,22 +189,27 @@ export default function AboutUs({
             </Parallax>
           </div>
           {openPositions.length > 0 && (
-            <ArrowLink scrollTo="open-positions">
+            <ArrowLink
+              scrollTo="open-positions"
+              className="text-[30px] md:text-[40px] leading-[120%] after:text-[30px] md:after:text-[40px]"
+            >
               {t("Take a look at\nour open positions")}
             </ArrowLink>
           )}
         </div>
       </Section>
-      <Section className="font-highlight relative z-10">
+      <Section className="font-[700] font-firaSansCondensed relative z-10">
         <div className="flex flex-row">
           <div className="flex flex-col">
             <div className="flex flex-row">
               <div className="flex flex-col">
                 <div className="p-1 flex flex-1 flex-col justify-between">
-                  <p className="text-[8vw] md:text-[55px] leading-tight">
+                  <p className="text-[50px] md:text-[93px] leading-[90%]">
                     {t("We are")}
                   </p>
-                  <p className="text-[5vw] md:text-[38px]">{t("convinced")}</p>
+                  <p className="text-[40px] md:text-[60px] leading-[90%]">
+                    {t("convinced")}
+                  </p>
                 </div>
                 <div className="p-1 m-auto">
                   <Image src={team2} alt="" width={270} height={250} />
@@ -210,21 +220,24 @@ export default function AboutUs({
                   <Image src={team1} alt="" width={270} height={87} />
                 </div>
                 <div className="p-1 flex flex-1 flex-col items-start justify-around">
-                  <p className="text-[10vw] md:text-[80px]">{t("that")}</p>
-                  <p className="text-[8vw] md:text-[64px]">{t("there")}</p>
-                  <p className="text-[8vw] md:text-[54px]">{t("are no")}</p>
+                  <p className="w-full text-[60px] md:text-[140px] leading-[90%] text-center">
+                    {t("that")}
+                  </p>
+                  <p className="w-full text-[60px] md:text-[110px] leading-[90%] text-center">
+                    {t("there")}
+                  </p>
+                  <p className="w-full text-[60px] md:text-[95px] leading-[90%] text-center">
+                    {t("are no")}
+                  </p>
                 </div>
               </div>
             </div>
-            <p className="text-highlight text-[8vw] md:text-[55px] leading-none">
-              {t("extraordinary")}
-            </p>
             <div className="flex flex-row">
               <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-highlight text-[7vw] md:text-[50px] leading-none">
+                <p className="text-green-dohack text-[60px] md:text-[60px] leading-[90%]">
                   {t("results")}
                 </p>
-                <p className="text-[7vw] md:text-[51px] leading-none">
+                <p className="text-[40px] md:text-[60px] leading-[90%]">
                   {t("without")}
                 </p>
               </div>
@@ -232,7 +245,7 @@ export default function AboutUs({
                 <Image src={team3} alt="" width={265} height={126} />
               </div>
             </div>
-            <p className="text-highlight text-[15vw] md:text-[105px] -mt-5 z-10 leading-none">
+            <p className="text-green-dohack text-[60px] md:text-[105px] md:-mt-5 z-10 leading-[90%]">
               {t("passion")}
             </p>
           </div>
@@ -247,14 +260,11 @@ export default function AboutUs({
                 <Image src={teamBg4} alt="" width={462} height={338} />
               </div>
             </div>
-            <div className="absolute right-1/2 top-12">
-              <Image src={teamSticker} alt="" width={167} height={167} />
-            </div>
           </div>
         </div>
       </Section>
       <Section
-        className="py-20 md:py-28 md:pt-96"
+        className="py-20 md:py-28 md:pt-[240px]"
         after={
           <Slider containerClassName="min-w-fit">
             {crewComments.map(({ photo, name, role, message }) => (
@@ -269,16 +279,28 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <h2 className="font-highlight whitespace-pre-line text-4xl">
-          {t("What's the crew saying\nabout working at")}
-        </h2>
-        <Image
-          src="/dohackLogoBlack.svg"
-          alt="dohack"
-          objectFit="contain"
-          width={413}
-          height={83}
-        />
+        <div className="w-full flex flex-col gap-x-[30px] md:flex-row md:items-end">
+          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px]">
+            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-5xl md:text-[60px] md:text-right">
+              {t("What's the\ncrew saying\nabout working at")}
+            </h2>
+
+            <Image
+              src="/dohackLogoBlack.svg"
+              alt="dohack"
+              objectFit="contain"
+              width={413}
+              height={83}
+            />
+          </div>
+          <Image
+            src="/apolloStatuePoseRounded.png"
+            alt="dohack"
+            objectFit="contain"
+            width={650}
+            height={350}
+          />
+        </div>
       </Section>
       <Section
         className="pt-20 md:pt-28"
@@ -359,11 +381,23 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <h2 className="font-highlight text-8xl pb-10">{t("Why join us?")}</h2>
-        <p>{t("We love to keep our team happy, thats why,")}</p>
-        <p className="mb-12">
-          {t("besides an amazing environment, ")}
-          <span className="font-highlight text-highlight">
+        <h2 className="font-[700] font-firaSansCondensed text-5xl md:text-[148px] pb-10">
+          {t("Why join us?")}
+        </h2>
+        <p className="hidden md:block md:text-[23px]">
+          {t("We love to keep our team happy, thats why, besides an ")}
+        </p>
+        <p className="hidden md:block mb-12 font-inter md:text-[23px] leading-[120%]">
+          {t("amazing environment, ")}
+          <span className="font-[700] text-green-dohack">
+            {t("we also offer:")}
+          </span>
+        </p>
+        <p className="md:hidden mb-12 font-inter md:text-[23px] leading-[120%]">
+          {t(
+            "We love to keep our team happy, thats why, besides an amazing environment, "
+          )}
+          <span className="font-[700] text-green-dohack">
             {t("we also offer:")}
           </span>
         </p>
@@ -402,7 +436,7 @@ export default function AboutUs({
       </Section>
       {openPositions?.length > 0 && (
         <Section id="open-positions" className="pb-20 md:pb-28">
-          <h2 className="font-highlight uppercase whitespace-pre-line text-4xl after:font-numans after:text-highlight after:text-7xl after:content-['_↘'] after:align-middle pb-28">
+          <h2 className="font-[700] font-firaSansCondensed uppercase whitespace-pre-line text-3xl md:text-[70px] leading-[120%] after:font-numans after:text-green-dohack after:text-4xl md:after:text-7xl after:content-['_↘'] after:align-middle after:font-[400] pb-10 md:pb-28">
             {t("Take a look at\nour open positions")}
           </h2>
           <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -413,18 +447,20 @@ export default function AboutUs({
         </Section>
       )}
       <Section className="pb-28">
-        <div className="font-highlight pb-16 flex flex-row space-x-3 items-start">
-          <div className="flex flex-col">
-            <p className="text-[6vw] md:text-[27px]">
+        <div className="font-firaSansCondensed pb-16 flex flex-col md:flex-row md:space-x-10 items-start">
+          <div className="flex flex-col mb-5 md:mb-[0px]">
+            <p className="font-[600] text-[25px] md:text-[40px] leading-[90%] mb-[5px] md:mb-[15px]">
               {t("There is no time to lose,")}
             </p>
-            <p className="text-[8vw] md:text-[40px]">{t("we are waiting")}</p>
+            <p className="font-[700] text-[35px] md:text-[80px] leading-[90%]">
+              {t("we are waiting")}
+            </p>
           </div>
           <div className="flex flex-col">
-            <p className="text-[15vw] leading-tight md:text-[50px] md:-mb-4">
+            <p className="font-[700] text-[50px] leading-tight md:text-[70px] md:-mb-4">
               {t("for you")}
             </p>
-            <Image alt="" src="/arrow-right.svg" height={20} width={257} />
+            <Image alt="" src="/arrow-right.svg" height={25} width={310} />
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">

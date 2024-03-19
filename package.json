@@ -17,6 +17,7 @@
     "form-data": "^4.0.0",
     "formidable": "^2.0.1",
     "framer-motion": "^6.4.3",
+    "hamburger-react": "^2.5.0",
     "i18next": "^21.8.13",
     "lodash.throttle": "^4.1.1",
     "next": "12.2.0",
@@ -30,7 +31,8 @@
     "react-scroll": "^1.8.7",
     "react-scroll-parallax": "^3.2.0",
     "sass": "^1.53.0",
-    "sharp": "^0.30.7"
+    "sharp": "^0.30.7",
+    "swiper": "^11.0.7"
   },
   "devDependencies": {
     "@types/formidable": "^2.0.5",
