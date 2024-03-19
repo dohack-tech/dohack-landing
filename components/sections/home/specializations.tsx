@@ -77,10 +77,9 @@ export default function SpecializationSection() {
         </h4>
       </div>
       <div className="flex flex-col m-auto items-center justify-between md:flex-row md:items-start md:w-full gap-4">
-        <SpecializationCard data={specializationsData[0]} />
-        <SpecializationCard data={specializationsData[1]} />
-        <SpecializationCard data={specializationsData[2]} />
-        <SpecializationCard data={specializationsData[3]} />
+        {specializationsData.map((data, index) => (
+          <SpecializationCard key={`specialization-${index}`} data={data} />
+        ))}
       </div>
     </Section>
   );
