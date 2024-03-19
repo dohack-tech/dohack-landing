@@ -84,7 +84,7 @@ export const companies: CompaniesData[] = [
     name: "increase",
     logo: "/companies/increase/logo.png",
     logoActive: "/companies/increase/logo-white.png",
-    width: 145,
+    width: 146,
     height: 34,
     quote:
       "“The dynamic of working with the DoHack team and their knowledge of the product and technology provided the agility we needed. Two other points to highlight are the ease with which they understood our business and their ability to plan tasks to meet committed delivery times.”",
@@ -99,8 +99,8 @@ export const companies: CompaniesData[] = [
     name: "ccoins",
     logo: "/companies/ccoins/logo.png",
     logoActive: "/companies/ccoins/logo-white.png",
-    width: 134,
-    height: 42,
+    width: 127,
+    height: 54,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "Liliana Serrano Luna",
@@ -114,8 +114,8 @@ export const companies: CompaniesData[] = [
     name: "skydropx",
     logo: "/companies/skydropx/logo.png",
     logoActive: "/companies/skydropx/logo-white.png",
-    width: 169,
-    height: 34,
+    width: 170,
+    height: 54,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "skydropx",
@@ -129,7 +129,7 @@ export const companies: CompaniesData[] = [
     name: "pzo",
     logo: "/companies/pzo/logo.png",
     logoActive: "/companies/pzo/logo-white.png",
-    width: 68,
+    width: 69,
     height: 54,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
@@ -144,8 +144,8 @@ export const companies: CompaniesData[] = [
     name: "maxikash",
     logo: "/companies/maxikash/logo.png",
     logoActive: "/companies/maxikash/logo-white.png",
-    width: 156,
-    height: 32,
+    width: 157,
+    height: 54,
     quote:
       "“Choosing Do Hack for the project development was the best decision for our company. At each stage, the team showed creativity, knowledge and support to meet the objectives set. It has been a positive experience and I will continue to trust Do Hack for my future endeavors.”",
     authorName: "Maxikash",
