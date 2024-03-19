@@ -43,7 +43,7 @@ export default function SolutionsCard({
 
   return (
     <div
-      className={`flex flex-col items-start h-[460px] lg:h-[580px] 2xl:h-[500px] mx-4 lg:mx-2 p-8 md:p-14 rounded-3xl ${containerClassname}`}
+      className={`flex flex-col items-start h-[460px] lg:h-[580px] 2xl:h-[500px] mx-2 p-8 md:p-14 rounded-3xl ${containerClassname}`}
       style={{ backgroundColor }}
     >
       <div
