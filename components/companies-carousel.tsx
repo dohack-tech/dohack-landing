@@ -50,7 +50,7 @@ export default function CompaniesCarousel() {
         ))}
       </Swiper>
       <div className="flex flex-col mr-20 w-full h-full items-center justify-center mb-10 mx-4 lg:mb-0 pr-[12%]">
-        <div className="mt-6">
+        <div>
           <button
             onClick={() => swiperRef.current.slidePrev()}
             className="inline-grid p-2 rounded-full bg-gray_02 mr-4 hover:bg-gray_03"

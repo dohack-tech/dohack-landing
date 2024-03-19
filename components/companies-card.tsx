@@ -12,7 +12,7 @@ export default function CompaniesCard({
 } & CompaniesData) {
   return (
     <div
-      className={`flex flex-row h-[460px] lg:h-[400px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
+      className={`flex flex-row h-[460px] lg:h-[380px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
       style={{
         backgroundColor: company.backgroundColor,
       }}
