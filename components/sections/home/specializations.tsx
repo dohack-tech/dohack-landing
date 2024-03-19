@@ -5,34 +5,33 @@ import Image from "next/image";
 
 interface SpecializationsDataType {
   title: string;
-  contentFirstLine: string;
-  contentSecondLine: string;
+  content: string;
   image: string;
 }
 
 const specializationsData: SpecializationsDataType[] = [
   {
     title: "Fintech",
-    contentFirstLine: "Specializing in payment processing,",
-    contentSecondLine: "integrations, and virtual wallets.",
+    content:
+      "Specializing in payment processing, integrations, and virtual wallets.",
     image: "/specializationsImages/specializations-fintech.png",
   },
   {
     title: "Ecommerce",
-    contentFirstLine: "Logistics, M-Commerce, platform",
-    contentSecondLine: "development, and marketplace integrations.",
+    content:
+      "Logistics, M-Commerce, platform development, and marketplace integrations.",
     image: "/specializationsImages/specializations-ecommerce.png",
   },
   {
     title: "Lendtech",
-    contentFirstLine: "We design the loan experience and",
-    contentSecondLine: "payment delivery tailored to your business.",
+    content:
+      "We design the loan experience and payment delivery tailored to your business.",
     image: "/specializationsImages/specializations-lendtech.png",
   },
   {
     title: "Digitalization",
-    contentFirstLine: "We support clients in achieving digital",
-    contentSecondLine: "transformation for their businesses.",
+    content:
+      "We support clients in achieving digital transformation for their businesses.",
     image: "/specializationsImages/specializations-digitalization.png",
   },
 ];
@@ -42,14 +41,14 @@ export default function SpecializationSection() {
 
   function SpecializationCard({ data }: { data: SpecializationsDataType }) {
     return (
-      <div className="flex-col mb-8 w-[310px]">
-        <div className="flex md:flex-none justify-center md:justify-start">
+      <div className="flex flex-col">
+        <div className="flex justify-start">
           <Image
             src={data.image}
             width={310}
             height={300}
             quality={100}
-            alt={`${data.title}-image`}
+            alt=""
             style={{
               borderRadius: 35,
               objectFit: "cover",
@@ -59,11 +58,8 @@ export default function SpecializationSection() {
         <p className="font-firaSansCondensed text-2xl md:text-xl font-extrabold mt-4 mb-1">
           {data.title}
         </p>
-        <p className="font-inter font-light text-lg md:text-sm">
-          {data.contentFirstLine}
-        </p>
-        <p className="font-inter font-light text-lg md:text-sm">
-          {data.contentSecondLine}
+        <p className="font-inter font-light text-lg md:text-sm max-w-xs">
+          {data.content}
         </p>
       </div>
     );
@@ -80,16 +76,10 @@ export default function SpecializationSection() {
           {t("Specializations")}
         </h4>
       </div>
-      <div className="flex flex-col md:flex md:flex-col md:justify-between 2xl:flex-row w-full">
-        <div className="flex flex-col items-center md:flex md:flex-row md:justify-around w-full">
-          <SpecializationCard data={specializationsData[0]} />
-          <SpecializationCard data={specializationsData[1]} />
-        </div>
-
-        <div className="flex flex-col items-center md:flex md:flex-row md:justify-around w-full">
-          <SpecializationCard data={specializationsData[2]} />
-          <SpecializationCard data={specializationsData[3]} />
-        </div>
+      <div className="flex flex-col m-auto items-center justify-between md:flex-row md:items-start md:w-full gap-4">
+        {specializationsData.map((data, index) => (
+          <SpecializationCard key={`specialization-${index}`} data={data} />
+        ))}
       </div>
     </Section>
   );
