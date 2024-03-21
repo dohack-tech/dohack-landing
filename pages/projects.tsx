@@ -107,8 +107,9 @@ export default function Projects() {
               <Image
                 alt="Skydropx screenshots"
                 src={skydropx}
-                objectFit="cover"
+                objectFit="contain"
                 layout="fill"
+                objectPosition="right bottom"
               />
             </ProjectContainer>
           </div>
