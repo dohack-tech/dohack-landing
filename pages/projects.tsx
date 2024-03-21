@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 import { useTranslation } from "react-i18next";
 import Layout from "../components/layout";
@@ -163,15 +164,20 @@ export default function Projects() {
               layout="fill"
             />
           </ProjectContainer>
-          <div className="flex flex-col">
-            <h3 className="font-firaSansCondensed text-2xl font-bold whitespace-pre">
+          <div className="flex flex-col md:w-1/3 pl-10 pt-10">
+            <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
               {t("Let's\nWork\nTogether!")}
             </h3>
-            <p className="text-sm pr-4">
+            <p className="text-base pr-4">
               {t(
                 "Connect with our global team,regarding an upcoming project or transformation need."
               )}
             </p>
+            <Link href="/lets-work-together">
+              <a className="mt-auto ml-auto py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
+                {t("Contact us")}
+              </a>
+            </Link>
           </div>
         </div>
       </Section>
