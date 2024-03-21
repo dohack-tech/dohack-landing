@@ -94,7 +94,7 @@ export default function Projects() {
               <Image
                 alt="PZO screenshots"
                 src={pzo}
-                objectFit="cover"
+                objectFit="contain"
                 layout="fill"
               />
             </ProjectContainer>
