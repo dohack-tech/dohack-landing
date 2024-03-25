@@ -50,6 +50,7 @@ export default function NavLinks({
           light={light}
           href="open-positions"
           path="/about-us"
+          offset={-100}
         >
           <text className="font-inter font-normal text-xs">{t("Careers")}</text>
         </ScrollLink>
