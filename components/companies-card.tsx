@@ -12,7 +12,7 @@ export default function CompaniesCard({
 } & CompaniesData) {
   return (
     <div
-      className={`flex flex-row h-[460px] lg:h-[380px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
+      className={`flex flex-row h-[650px] lg:h-[380px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
       style={{
         backgroundColor: company.backgroundColor,
       }}
@@ -45,13 +45,13 @@ export default function CompaniesCard({
         </div>
         <div className="flex flex-1 flex-row">
           <div className="flex flex-1 flex-col justify-between">
-            <p className="mt-1 mb-2 text-base md:text-lg pt-5 md:pt-8 max-w-3xl pr-2">
+            <p className="mt-1 mb-4 text-base md:text-lg pt-5 md:pt-8 max-w-3xl pr-2 font-light">
               {company.quote}
             </p>
             <div className="flex flex-row gap-x-1">
               <div className="flex flex-2 flex-col items-start md:flex-row md:items-center">
                 <div
-                  className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-4"
+                  className="rounded-full overflow-hidden flex items-center justify-center w-[76px] h-[76px] mr-6"
                   style={{
                     backgroundColor: company.imageBackgroundColor,
                   }}
@@ -63,11 +63,11 @@ export default function CompaniesCard({
                     alt={company.authorName}
                   />
                 </div>
-                <div className="flex flex-col">
-                  <p className="mt-1 font-inter font-semibold text-lg">
+                <div className="flex flex-col max-w-[100px]">
+                  <p className="mt-1 font-inter font-semibold text-xs md:text-base whitespace-break-spaces">
                     {company.authorName}
                   </p>
-                  <p className="mt-1 font-inter text-lg">
+                  <p className="font-inter text-xs md:text-base whitespace-break-spaces">
                     {company.authorRole}
                   </p>
                 </div>

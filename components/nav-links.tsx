@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import NavLink from "./nav-link";
-import ButtonLink from "./button-link";
 import ScrollLink from "./scroll-link";
 import { ComponentProps } from "react";
 
@@ -10,12 +9,14 @@ interface Props extends ComponentProps<"ul"> {
   children?: React.ReactNode;
   className?: string;
   light?: boolean;
+  onClick?: () => void;
 }
 
 export default function NavLinks({
   children,
   className = "",
   light,
+  onClick,
   ...props
 }: Props) {
   const { t } = useTranslation("navbar");
@@ -45,7 +46,13 @@ export default function NavLinks({
             {t("About Us")}
           </text>
         </NavLink>
-        <ScrollLink light={light} href="open-positions" path="/about-us">
+        <ScrollLink
+          onClick={onClick}
+          light={light}
+          href="open-positions"
+          path="/about-us"
+          offset={-100}
+        >
           <text className="font-inter font-normal text-xs">{t("Careers")}</text>
         </ScrollLink>
         {children}
