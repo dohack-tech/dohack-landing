@@ -8,11 +8,15 @@ export default function ScrollLink({
   href,
   light,
   path,
+  onClick,
+  offset = 50,
 }: {
   children: React.ReactNode;
   href: string;
   light?: boolean;
   path: string;
+  onClick?: () => void;
+  offset?: number;
 }) {
   const router = useRouter();
 
@@ -23,15 +27,16 @@ export default function ScrollLink({
           to={href}
           spy={true}
           smooth={true}
-          offset={50}
+          offset={offset}
           duration={500}
+          onClick={onClick}
         >
           {children}
         </Scroll.Link>
       );
     } else {
       return (
-        <Link href={`${path}#${href}`}>
+        <Link href={`${path}#${href}`} onClick={onClick}>
           <a>{children}</a>
         </Link>
       );
