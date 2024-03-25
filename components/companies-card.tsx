@@ -12,7 +12,7 @@ export default function CompaniesCard({
 } & CompaniesData) {
   return (
     <div
-      className={`flex flex-row h-[500px] lg:h-[380px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
+      className={`flex flex-row h-[650px] lg:h-[380px] mx-4 lg:mx-2 p-8 md:py-12 md:px-12 rounded-[44px] text-white font-inter lg:mb-20 ${containerClassname}`}
       style={{
         backgroundColor: company.backgroundColor,
       }}
@@ -63,11 +63,13 @@ export default function CompaniesCard({
                     alt={company.authorName}
                   />
                 </div>
-                <div className="flex flex-col">
-                  <p className="mt-1 font-inter font-semibold">
+                <div className="flex flex-col max-w-[100px]">
+                  <p className="mt-1 font-inter font-semibold text-xs md:text-base whitespace-break-spaces">
                     {company.authorName}
                   </p>
-                  <p className="font-inter">{company.authorRole}</p>
+                  <p className="font-inter text-xs md:text-base whitespace-break-spaces">
+                    {company.authorRole}
+                  </p>
                 </div>
               </div>
               <div className="flex flex-1 md:hidden">
