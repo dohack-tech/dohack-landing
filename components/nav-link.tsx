@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import styles from "./nav-link.module.css";
 
 export default function NavLink({
   children,

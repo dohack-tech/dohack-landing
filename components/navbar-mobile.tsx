@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Squash as Hamburger } from "hamburger-react";
 import { useTranslation } from "react-i18next";
@@ -6,10 +6,24 @@ import Link from "next/link";
 import Image from "next/image";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
+import { useRouter } from "next/router";
 
 export default function NavbarMobile() {
   const { t } = useTranslation("navbar");
   const [isNavBarOpen, setIsNavBarOpen] = useState(false);
+  const router = useRouter();
+
+  useEffect(() => {
+    const handleRouteChange = () => {
+      setIsNavBarOpen(false);
+    };
+
+    router.events.on("routeChangeStart", handleRouteChange);
+
+    return () => {
+      router.events.off("routeChangeStart", handleRouteChange);
+    };
+  }, [router]);
 
   return (
     <nav>
@@ -60,7 +74,10 @@ export default function NavbarMobile() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
               >
-                <NavLinks className="flex-col" />
+                <NavLinks
+                  onClick={() => setIsNavBarOpen(false)}
+                  className="flex-col"
+                />
               </motion.div>
             )}
           </AnimatePresence>
