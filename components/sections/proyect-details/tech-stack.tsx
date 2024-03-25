@@ -1,0 +1,57 @@
+import React from "react";
+import Image from "next/image";
+import { useTranslation } from "react-i18next";
+
+interface StackData {
+  title: string;
+  content: string;
+  icons: string[];
+}
+
+export interface TechStackData {
+  backendStack?: StackData | false;
+  frontendStack?: StackData | false;
+  infraestructureStack?: StackData | false;
+}
+
+export default function TechStack({
+  backendStack = false,
+  frontendStack = false,
+  infraestructureStack = false,
+}: TechStackData) {
+  const { t } = useTranslation();
+
+  function Stack({ title, content, icons }: StackData) {
+    return (
+      <div className="flex flex-col items-start mt-20">
+        {icons.map((icon, index) => (
+          <Image
+            src={icon}
+            width={120}
+            height={120}
+            alt=""
+            key={`tech-icon-${index}`}
+          />
+        ))}
+        <p className="font-firaSansCondensed text-2xl font-extrabold mt-4">
+          {title}
+        </p>
+        <p className="font-inter text-lg mt-4">{content}</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="py-44 px-4 md:px-14 lg:px-32">
+      <p className="font-firaSansCondensed font-extrabold text-4xl">
+        {t("Tech Stack Use For This Project")}
+      </p>
+
+      <div className="flex flex-col lg:flex-row lg:space-x-36 mt-4">
+        {backendStack && <Stack {...backendStack} />}
+        {frontendStack && <Stack {...frontendStack} />}
+        {infraestructureStack && <Stack {...infraestructureStack} />}
+      </div>
+    </div>
+  );
+}

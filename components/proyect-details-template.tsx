@@ -1,0 +1,98 @@
+import React from "react";
+import Section from "./section";
+import Image from "next/image";
+import ImplementedServices from "./sections/proyect-details/implemented-services";
+import ProyectLinks from "./sections/proyect-details/proyects-links";
+import OutstandingFunctionality, {
+  OutstandingFunctionalityData,
+} from "./sections/proyect-details/outstanding-functionality";
+import TechStack from "./sections/proyect-details/tech-stack";
+import { TechStackData } from "./sections/proyect-details/tech-stack";
+import ButtonLink from "./button-link";
+import { useTranslation } from "react-i18next";
+
+export interface ProyectDetailsData
+  extends OutstandingFunctionalityData,
+    TechStackData {
+  backgroundColor: string;
+  projectTitle: string;
+  projectContent: React.ReactNode;
+  heroImage: React.ReactNode;
+  showcase: string;
+  nextProject?: string;
+}
+
+export default function ProyectDetailsTemplate({
+  backgroundColor,
+  projectTitle,
+  projectContent,
+  heroImage,
+  outstandingFunctionalityContent,
+  outstandingFunctionalityTitle,
+  outstandingFunctionalityImage,
+  showcase,
+  backendStack,
+  frontendStack,
+  infraestructureStack,
+  nextProject,
+}: ProyectDetailsData) {
+  const { t } = useTranslation();
+  return (
+    <Section fullWidth className="flex py-0" containerClassName="w-full py-0">
+      <>
+        <div
+          className="flex flex-col items-center pt-44 pb-8 lg:pb-44 w-full px-4 md:px-14 lg:px-32"
+          style={{ backgroundColor }}
+        >
+          <div className="flex flex-col items-center lg:flex-row w-full">
+            <div className="lg:order-2 lg:basis-1/2 flex justify-center">
+              <div className="w-[339px] h-[649px] lg:w-[365px] lg:h-[650px] relative">
+                {heroImage}
+              </div>
+            </div>
+            <div className="lg:order-1 lg:basis-1/2">
+              <p className="font-firaSansCondensed font-extrabold text-4xl mt-10">
+                {projectTitle}
+              </p>
+              <div className="font-inter text-lg mt-4">{projectContent}</div>
+              <ProyectLinks />
+            </div>
+          </div>
+        </div>
+        <ImplementedServices color="#7B89F0" />
+        <OutstandingFunctionality
+          outstandingFunctionalityTitle={outstandingFunctionalityTitle}
+          outstandingFunctionalityContent={outstandingFunctionalityContent}
+          outstandingFunctionalityImage={outstandingFunctionalityImage}
+        />
+        <div className="relative w-[100vw] h-[100vh]">
+          <Image
+            src={showcase}
+            layout="fill"
+            alt=""
+            objectFit="cover"
+            quality={100}
+          />
+        </div>
+        <TechStack
+          backendStack={backendStack}
+          frontendStack={frontendStack}
+          infraestructureStack={infraestructureStack}
+        />
+        <div className="flex flex-col w-full justify-center py-28">
+          <p className="font-firaSansCondensed font-bold text-4xl text-center">
+            Do you like what you saw?
+          </p>
+          <ButtonLink
+            href={nextProject}
+            className="flex bg-green-dohack self-center mt-8"
+          >
+            <p className="font-inter font-semibold text-sm p-3">
+              {t("View Next case")}
+            </p>
+          </ButtonLink>
+        </div>
+      </>
+    </Section>
+  );
+}
