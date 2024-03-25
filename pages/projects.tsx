@@ -117,7 +117,7 @@ export default function Projects() {
         </div>
         <div className="flex flex-1 flex-col md:flex-row">
           <ProjectContainer
-            name="Maxikash"
+            name="Motos México"
             className="md:w-1/3"
             boxClassName="bg-[#714EFF] border-[#714EFF] h-[60vh] md:h-[370px]"
             description={t(
@@ -125,14 +125,14 @@ export default function Projects() {
             )}
           >
             <Image
-              alt="Maxikash screenshots"
+              alt="Motos México screenshots"
               src={maxikash}
               objectFit="cover"
               layout="fill"
             />
           </ProjectContainer>
           <ProjectContainer
-            name="Yuhu"
+            name="Beneficios México"
             className="md:w-2/3"
             boxClassName="bg-[#0B773B] border-[#0B773B] h-[60vh] md:h-[370px]"
             description={t(
@@ -140,7 +140,7 @@ export default function Projects() {
             )}
           >
             <Image
-              alt="Yuhu screenshots"
+              alt="Beneficios México screenshots"
               src={yuhu}
               objectFit="cover"
               layout="fill"

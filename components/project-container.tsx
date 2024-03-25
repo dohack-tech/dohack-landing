@@ -36,9 +36,9 @@ export default function ProjectContainer({
           <p className="text-sm pr-4">{description}</p>
         </div>
         <div className="flex flex-1 justify-end">
-          <button className="py-3 px-4 rounded-full font-inter font-medium text-xs bg-black text-white w-24 hover:scale-110 hover:bg-[#113811] hover:text-[#7CDD5F] transition-all">
+          {/* <button className="py-3 px-4 rounded-full font-inter font-medium text-xs bg-black text-white w-24 hover:scale-110 hover:bg-[#113811] hover:text-[#7CDD5F] transition-all">
             {t("View case")}
-          </button>
+          </button> */}
         </div>
       </div>
     </div>
