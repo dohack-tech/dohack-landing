@@ -14,9 +14,12 @@ import pzo from "../public/portfolio/pzo.png";
 import skydropx from "../public/portfolio/skydropx.png";
 import tiendapp from "../public/portfolio/tiendapp.png";
 import yuhu from "../public/portfolio/yuhu.png";
+import useMediaQuery from "../components/useMediaQuery";
 
 export default function Projects() {
   const { t } = useTranslation("projects");
+  const isSM = useMediaQuery("(max-width: 640px)");
+
   return (
     <>
       <Section
@@ -44,6 +47,8 @@ export default function Projects() {
               )}
             >
               <Image
+                quality={100}
+                priority
                 alt="Ccoins screenshots"
                 src={ccoins}
                 objectFit="cover"
@@ -60,6 +65,8 @@ export default function Projects() {
                 )}
               >
                 <Image
+                  quality={100}
+                  priority
                   alt="Increase Level screenshots"
                   src={increaseLevel}
                   objectFit="cover"
@@ -75,6 +82,8 @@ export default function Projects() {
                 )}
               >
                 <Image
+                  quality={100}
+                  priority
                   alt="Tiendapp screenshots"
                   src={tiendapp}
                   objectFit="cover"
@@ -92,9 +101,12 @@ export default function Projects() {
               )}
             >
               <Image
+                quality={100}
+                priority
                 alt="PZO screenshots"
                 src={pzo}
                 objectFit="contain"
+                objectPosition="bottom"
                 layout="fill"
               />
             </ProjectContainer>
@@ -106,6 +118,8 @@ export default function Projects() {
               )}
             >
               <Image
+                quality={100}
+                priority
                 alt="Skydropx screenshots"
                 src={skydropx}
                 objectFit="contain"
@@ -125,6 +139,8 @@ export default function Projects() {
             )}
           >
             <Image
+              quality={100}
+              priority
               alt="Motos México screenshots"
               src={maxikash}
               objectFit="cover"
@@ -140,9 +156,12 @@ export default function Projects() {
             )}
           >
             <Image
+              quality={100}
+              priority
               alt="Beneficios México screenshots"
               src={yuhu}
               objectFit="cover"
+              objectPosition="left"
               layout="fill"
             />
           </ProjectContainer>
@@ -157,9 +176,11 @@ export default function Projects() {
             )}
           >
             <Image
+              quality={100}
+              priority
               alt="Increase Card screenshots"
               src={increaseCard}
-              objectPosition="left"
+              objectPosition={isSM ? "right top" : "left top"}
               objectFit="cover"
               layout="fill"
             />
