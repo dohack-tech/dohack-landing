@@ -13,7 +13,7 @@ export default function NavbarMobile() {
 
   return (
     <nav>
-      <div className="flex flex-1 justify-between items-start bg-white z-10 rounded-full top-6 mx-4 px-3 py-3 fixed right-0 left-0">
+      <div className="flex flex-1 justify-between items-start bg-white z-40 rounded-full top-6 mx-4 px-3 py-3 fixed right-0 left-0">
         <div className="flex items-center">
           <button
             className={`flex bg-gray_02 rounded-full ${
@@ -48,7 +48,7 @@ export default function NavbarMobile() {
         <motion.div
           initial={false}
           animate={{ height: isNavBarOpen ? "92vh" : "auto" }}
-          className="flex flex-1 justify-between items-start bg-white -z-10 rounded-3xl top-10 mx-4 px-2 fixed right-0 left-0 overflow-hidden"
+          className="flex flex-1 justify-between items-start bg-white -z-40 rounded-3xl top-10 mx-4 px-2 fixed right-0 left-0 overflow-hidden"
           transition={{ type: "tween" }}
         >
           <AnimatePresence>
