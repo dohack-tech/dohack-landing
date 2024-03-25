@@ -63,7 +63,7 @@ export default function CompaniesCard({
                     alt={company.authorName}
                   />
                 </div>
-                <div className="flex flex-col max-w-[100px]">
+                <div className="flex flex-col max-w-[100px] md:max-w-none">
                   <p className="mt-1 font-inter font-semibold text-xs md:text-base whitespace-break-spaces">
                     {company.authorName}
                   </p>
