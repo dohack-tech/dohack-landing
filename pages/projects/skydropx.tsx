@@ -3,7 +3,7 @@ import Image from "next/image";
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
 import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
-
+import SkydropxLogo from "../../public/projects/skydropx/skydropxLogo.png";
 export default function PzoProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
 
@@ -11,6 +11,7 @@ export default function PzoProjectDetails() {
     <ProyectDetailsTemplate
       backgroundColor="#DC5063"
       projectTitle="Fullfilment by Skydropx"
+      webLink="https://www.skydropx.com/"
       showcase={
         isMD
           ? "/projects/pzo/pzoShowcaseSM.png"
@@ -46,10 +47,12 @@ export default function PzoProjectDetails() {
           alt=""
         />
       }
-      outstandingFunctionalityTitle="PZO is empowering credit solutions"
-      outstandingFunctionalityContent="With PZO, you can access your salary advance any day of the week, at any hour, for a minimal fee. Your salary advance will be deposited into your payroll bank account within 24 hours of your request being verified. No paperwork, no debt!"
+      outstandingFunctionalityTitle="Amazon, Shopify And Hooks"
+      outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.
+
+      Setting up hooks for real-time order status updates further amplifies this efficiency. It enables businesses to respond swiftly to changes in order status, ensuring that customers receive timely updates and that any necessary post-purchase processes are triggered automatically. Additionally, the implementation of asynchronous jobs for handling after-purchase tasks—such as inventory management, customer communication, and logistics—reduces the load on the main application, improving overall system performance and user experience.`}
       outstandingFunctionalityImage={
-        <div className="relative">
+        <div>
           <Image
             height={470}
             width={749}
@@ -58,32 +61,46 @@ export default function PzoProjectDetails() {
             style={{ borderRadius: isMD ? 0 : 30 }}
           />
           <div className="flex justify-center items-center">
-            <div className="flex justify-center items-center p-4 bg-white/80 absolute -bottom-10 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
+            <div className="-mt-8 z-20 flex justify-center items-center p-4 bg-white/80 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
               <div className="flex items-center justify-center">
                 <Image
-                  src="/projects/pzo/pzoNotificationLogo.png"
-                  width={71}
-                  height={71}
-                  alt=""
+                  src={SkydropxLogo}
+                  alt="Skydropx"
                   style={{ borderRadius: 20 }}
                 />
-                <div className="pl-4">
-                  <div className="flex justify-between">
-                    <p className="font-inter text-sm font-semibold">
-                      !Cayeron tus PZOS! 💰
-                    </p>
-                    <p className="font-inter text-xs text-gray-400">ahora</p>
-                  </div>
-                  <p className="font-inter text-xs">
-                    Tu adelanto fué aprobado y esta disponible en tu cuenta
-                    asociada a PZO. 🤑
-                  </p>
-                </div>
               </div>
             </div>
           </div>
         </div>
       }
+      implementedServices={[
+        {
+          serviceIcon: "/icons/icDesign.svg",
+          serviceTitle: "Marketplace Integrations",
+          serviceContent:
+            "Seamless connections between Fullfilment and major platforms like Amazon, MercadoLibre, and Shopify, optimizing order tracking and information aggregation.",
+        },
+        {
+          serviceIcon: "/icons/icGlobalWhite.svg",
+          serviceTitle: "Web Development",
+          serviceContent:
+            "Developed comprehensive backoffice administrator web interfaces for efficient order tracking and management, enhancing operational efficiency and employee productivity.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icMobileWhite.svg",
+          serviceTitle: "Backend Development",
+          serviceContent:
+            "Engineered robust systems in Ruby on Rails, communicating company's products for seamless operations and data management.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icRocket.svg",
+          serviceTitle: "Product Direction",
+          serviceContent:
+            "Guided product strategies, ensuring alignment with market demands and technological trends for innovative software solutions.",
+        },
+      ]}
       backendStack={{
         title: "Backend Tecnologies",
         content:
