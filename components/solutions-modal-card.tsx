@@ -74,7 +74,7 @@ export default function SolutionsModalCard({
             style={{ borderRadius: 35 }}
           />
         </div>
-        <p className="text-xl">{extraContent}</p>
+        <p className="text-lg">{extraContent}</p>
       </div>
       <div className="block md:hidden">
         <ViewMoreButton />

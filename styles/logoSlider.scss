@@ -5,10 +5,6 @@
   position: relative;
   display: flex;
 
-  &:hover .logo-slider-container {
-    animation-play-state: paused;
-  }
-
   .logo-slider-container {
     display: flex;
     position: relative;
