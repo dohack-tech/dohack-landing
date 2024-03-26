@@ -102,6 +102,7 @@ export default function Projects() {
               description={t(
                 "An App to collect your salary advance the moment you need it from your mobile."
               )}
+              href="projects/pzo"
             >
               <Image
                 {...imageProps}
@@ -115,7 +116,7 @@ export default function Projects() {
             <ProjectContainer
               name="Skydropx"
               boxClassName="bg-[#E31B0C] border-[#E31B0C] h-[60vh] md:h-[442px]"
-              url="/projects/skydropx"
+              href="/projects/skydropx"
               description={t(
                 "Redesigning e-commerce distribution Systems Made by us."
               )}
