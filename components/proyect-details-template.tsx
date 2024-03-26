@@ -1,7 +1,9 @@
 import React from "react";
 import Section from "./section";
 import Image from "next/image";
-import ImplementedServices from "./sections/proyect-details/implemented-services";
+import ImplementedServices, {
+  ImplementedServicesData,
+} from "./sections/proyect-details/implemented-services";
 import ProyectLinks, {
   ProjectLinksData,
 } from "./sections/proyect-details/proyects-links";
@@ -22,6 +24,7 @@ export interface ProyectDetailsData
   projectContent: React.ReactNode;
   heroImage: React.ReactNode;
   showcase: string;
+  implementedServices: ImplementedServicesData[];
   nextProject?: string;
 }
 
@@ -41,6 +44,7 @@ export default function ProyectDetailsTemplate({
   webLink,
   playStoreLink,
   appStoreLink,
+  implementedServices,
 }: ProyectDetailsData) {
   const { t } = useTranslation();
   return (
@@ -69,7 +73,10 @@ export default function ProyectDetailsTemplate({
             </div>
           </div>
         </div>
-        <ImplementedServices color="#7B89F0" />
+        <ImplementedServices
+          color={backgroundColor}
+          services={implementedServices}
+        />
         <OutstandingFunctionality
           outstandingFunctionalityTitle={outstandingFunctionalityTitle}
           outstandingFunctionalityContent={outstandingFunctionalityContent}
