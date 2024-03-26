@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import NavLink from "./nav-link";
-import ButtonLink from "./button-link";
 import ScrollLink from "./scroll-link";
 import { ComponentProps } from "react";
 
@@ -32,19 +31,21 @@ export default function NavLinks({
             {t("Digital Studios")}
           </text>
         </NavLink>
-
         <NavLink light={light} href="/about-us">
           <text className="font-inter font-normal text-sm">
             {t("Projects")}
           </text>
         </NavLink> */}
-
+        <NavLink light={light} href="/projects">
+          <text className="font-inter font-normal text-xs">
+            {t("Projects")}
+          </text>
+        </NavLink>
         <NavLink light={light} href="/about-us">
           <text className="font-inter font-normal text-xs">
             {t("About Us")}
           </text>
         </NavLink>
-
         <ScrollLink
           onClick={onClick}
           light={light}
