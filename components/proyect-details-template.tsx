@@ -2,7 +2,9 @@ import React from "react";
 import Section from "./section";
 import Image from "next/image";
 import ImplementedServices from "./sections/proyect-details/implemented-services";
-import ProyectLinks from "./sections/proyect-details/proyects-links";
+import ProyectLinks, {
+  ProjectLinksData,
+} from "./sections/proyect-details/proyects-links";
 import OutstandingFunctionality, {
   OutstandingFunctionalityData,
 } from "./sections/proyect-details/outstanding-functionality";
@@ -13,7 +15,8 @@ import { useTranslation } from "react-i18next";
 
 export interface ProyectDetailsData
   extends OutstandingFunctionalityData,
-    TechStackData {
+    TechStackData,
+    ProjectLinksData {
   backgroundColor: string;
   projectTitle: string;
   projectContent: React.ReactNode;
@@ -35,6 +38,9 @@ export default function ProyectDetailsTemplate({
   frontendStack,
   infraestructureStack,
   nextProject,
+  webLink,
+  playStoreLink,
+  appStoreLink,
 }: ProyectDetailsData) {
   const { t } = useTranslation();
   return (
@@ -55,7 +61,11 @@ export default function ProyectDetailsTemplate({
                 {projectTitle}
               </p>
               <div className="font-inter text-lg mt-4">{projectContent}</div>
-              <ProyectLinks />
+              <ProyectLinks
+                webLink={webLink}
+                playStoreLink={playStoreLink}
+                appStoreLink={appStoreLink}
+              />
             </div>
           </div>
         </div>
