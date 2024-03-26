@@ -84,6 +84,34 @@ export default function PzoProjectDetails() {
           </div>
         </div>
       }
+      implementedServices={[
+        {
+          serviceIcon: "/icons/icDesign.svg",
+          serviceTitle: "UX Design",
+          serviceContent:
+            "Our solutions are also user-centered and we carry visual design as part of our essence, developing world-class interfaces.",
+        },
+        {
+          serviceIcon: "/icons/icMobileWhite.svg",
+          serviceTitle: "App",
+          serviceContent:
+            "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icRocket.svg",
+          serviceTitle: "Product Direction",
+          serviceContent:
+            "We have seniors product managers, with high experience in develop teams direction. Aligning them to the company vision and strategy.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icBuild.svg",
+          serviceTitle: "Development",
+          serviceContent:
+            "Our software development process involves agile development cycles, continuous integration, and rigorous testing to ensure high-quality deliverables.",
+        },
+      ]}
       backendStack={{
         title: "Backend Tecnologies",
         content:
