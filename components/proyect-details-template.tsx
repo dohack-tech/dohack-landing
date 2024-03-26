@@ -1,4 +1,4 @@
-import React from "react";
+import React, { HTMLProps } from "react";
 import Section from "./section";
 import Image from "next/image";
 import ImplementedServices, {
@@ -23,6 +23,7 @@ export interface ProyectDetailsData
   projectTitle: string;
   projectContent: React.ReactNode;
   heroImage: React.ReactNode;
+  heroImageClass?: HTMLProps<HTMLElement>["className"];
   showcase: string;
   implementedServices: ImplementedServicesData[];
   nextProject?: string;
@@ -33,6 +34,7 @@ export default function ProyectDetailsTemplate({
   projectTitle,
   projectContent,
   heroImage,
+  heroImageClass,
   outstandingFunctionalityContent,
   outstandingFunctionalityTitle,
   outstandingFunctionalityImage,
@@ -51,17 +53,19 @@ export default function ProyectDetailsTemplate({
     <Section fullWidth className="flex py-0" containerClassName="w-full py-0">
       <>
         <div
-          className="flex flex-col items-center pt-44 pb-8 lg:pb-44 w-full px-4 md:px-14 lg:px-32"
+          className="flex flex-col items-center pt-36 pb-8 lg:pb-44 w-full px-4 md:px-14 lg:px-32"
           style={{ backgroundColor }}
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
             <div className="lg:order-2 lg:basis-1/2 flex justify-center">
-              <div className="w-[339px] h-[649px] lg:w-[365px] lg:h-[650px] relative">
+              <div
+                className={`w-[339px] h-[649px] lg:w-[365px] lg:h-[650px] relative ${heroImageClass}`}
+              >
                 {heroImage}
               </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
-              <p className="font-firaSansCondensed font-extrabold text-4xl mt-10">
+              <p className="font-firaSansCondensed font-extrabold text-4xl">
                 {projectTitle}
               </p>
               <div className="font-inter text-lg mt-4">{projectContent}</div>
@@ -102,7 +106,7 @@ export default function ProyectDetailsTemplate({
           </p>
           <ButtonLink
             href={nextProject}
-            className="flex bg-green-dohack self-center mt-8 hover:bg-black hover:text-white cursor-pointer"
+            className="flex bg-green-dohack self-center mt-8"
           >
             <p className="font-inter font-semibold text-sm p-3">
               {t("View Next case")}

@@ -43,6 +43,7 @@ export default function PzoProjectDetails() {
           alt=""
         />
       }
+      heroImageClass="lg:w-[350px] lg:h-[635px]"
       webLink="https://www.pzo.do/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.pzo.pzo&hl=es_AR&gl=US&pli=1"
       appStoreLink="https://apps.apple.com/do/app/pzo/id6443954835"
@@ -55,10 +56,10 @@ export default function PzoProjectDetails() {
             width={749}
             src="/projects/pzo/outstandingFunctionalityImage.png"
             alt=""
-            style={{ borderRadius: isMD ? 0 : 30 }}
+            style={{ borderRadius: 30 }}
           />
           <div className="flex justify-center items-center">
-            <div className="flex justify-center items-center p-4 bg-white/80 absolute -bottom-10 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
+            <div className="flex justify-center items-center p-4 bg-white/80 -mt-10 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16 z-10">
               <div className="flex items-center justify-center">
                 <Image
                   src="/projects/pzo/pzoNotificationLogo.png"
