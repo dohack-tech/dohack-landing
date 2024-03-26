@@ -20,6 +20,12 @@ export default function Projects() {
   const { t } = useTranslation("projects");
   const isSM = useMediaQuery("(max-width: 640px)");
 
+  const imageProps = {
+    quality: 75,
+    sizes: "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 66vw",
+    priority: true,
+  };
+
   return (
     <>
       <Section
@@ -47,8 +53,7 @@ export default function Projects() {
               )}
             >
               <Image
-                quality={100}
-                priority
+                {...imageProps}
                 alt="Ccoins screenshots"
                 src={ccoins}
                 objectFit="cover"
@@ -65,8 +70,7 @@ export default function Projects() {
                 )}
               >
                 <Image
-                  quality={100}
-                  priority
+                  {...imageProps}
                   alt="Increase Level screenshots"
                   src={increaseLevel}
                   objectFit="cover"
@@ -82,8 +86,7 @@ export default function Projects() {
                 )}
               >
                 <Image
-                  quality={100}
-                  priority
+                  {...imageProps}
                   alt="Tiendapp screenshots"
                   src={tiendapp}
                   objectFit="cover"
@@ -101,8 +104,7 @@ export default function Projects() {
               )}
             >
               <Image
-                quality={100}
-                priority
+                {...imageProps}
                 alt="PZO screenshots"
                 src={pzo}
                 objectFit="contain"
@@ -118,8 +120,7 @@ export default function Projects() {
               )}
             >
               <Image
-                quality={100}
-                priority
+                {...imageProps}
                 alt="Skydropx screenshots"
                 src={skydropx}
                 objectFit="contain"
@@ -139,8 +140,9 @@ export default function Projects() {
             )}
           >
             <Image
+              {...imageProps}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               quality={100}
-              priority
               alt="Motos México screenshots"
               src={maxikash}
               objectFit="cover"
@@ -156,8 +158,7 @@ export default function Projects() {
             )}
           >
             <Image
-              quality={100}
-              priority
+              {...imageProps}
               alt="Beneficios México screenshots"
               src={yuhu}
               objectFit="cover"
@@ -176,8 +177,7 @@ export default function Projects() {
             )}
           >
             <Image
-              quality={100}
-              priority
+              {...imageProps}
               alt="Increase Card screenshots"
               src={increaseCard}
               objectPosition={isSM ? "right top" : "left top"}
