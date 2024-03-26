@@ -4,6 +4,8 @@ import ProyectDetailsTemplate from "../../components/proyect-details-template";
 import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
 import SkydropxLogo from "../../public/projects/skydropx/skydropxLogo.png";
+import SkydropxHero from "../../public/projects/skydropx/skydropxHero.png";
+import SkydropxFunctionality from "../../public/projects/skydropx/skydropxFunctionality.png";
 export default function PzoProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
 
@@ -12,11 +14,7 @@ export default function PzoProjectDetails() {
       backgroundColor="#DC5063"
       projectTitle="Fullfilment by Skydropx"
       webLink="https://www.skydropx.com/"
-      showcase={
-        isMD
-          ? "/projects/pzo/pzoShowcaseSM.png"
-          : "/projects/pzo/pzoShowcase.png"
-      }
+      showcase="/projects/skydropx/skydropxNotebook.png"
       projectContent={
         <>
           <p className="mt-4">
@@ -39,27 +37,14 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImage={
-        <Image
-          src="/projects/pzo/pzoTitleImage.png"
-          layout="fill"
-          quality={100}
-          alt=""
-        />
-      }
+      heroImage={<Image src={SkydropxHero} quality={100} alt="" />}
       outstandingFunctionalityTitle="Amazon, Shopify And Hooks"
       outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.
 
       Setting up hooks for real-time order status updates further amplifies this efficiency. It enables businesses to respond swiftly to changes in order status, ensuring that customers receive timely updates and that any necessary post-purchase processes are triggered automatically. Additionally, the implementation of asynchronous jobs for handling after-purchase tasks—such as inventory management, customer communication, and logistics—reduces the load on the main application, improving overall system performance and user experience.`}
       outstandingFunctionalityImage={
         <div>
-          <Image
-            height={470}
-            width={749}
-            src="/projects/pzo/outstandingFunctionalityImage.png"
-            alt=""
-            style={{ borderRadius: isMD ? 0 : 30 }}
-          />
+          <Image src={SkydropxFunctionality} alt="" />
           <div className="flex justify-center items-center">
             <div className="-mt-8 z-20 flex justify-center items-center p-4 bg-white/80 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
               <div className="flex items-center justify-center">
@@ -106,12 +91,6 @@ export default function PzoProjectDetails() {
         content:
           "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding",
         icons: ["/techIcons/icRails.svg"],
-      }}
-      frontendStack={{
-        title: "Frontend Tecnologies",
-        content:
-          "We use React Native, Cross-platform framework for building mobile applications using JavaScript, enabling rapid development with native performance and capabilities",
-        icons: ["/techIcons/icReact.svg"],
       }}
       infraestructureStack={{
         title: "Infraestructure",
