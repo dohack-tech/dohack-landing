@@ -2,19 +2,19 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { useTranslation } from "react-i18next";
-import Layout from "../components/layout";
-import Section from "../components/section";
-import ProjectContainer from "../components/project-container";
+import Layout from "../../components/layout";
+import Section from "../../components/section";
+import ProjectContainer from "../../components/project-container";
 
-import ccoins from "../public/portfolio/ccoins.png";
-import increaseCard from "../public/portfolio/increase-card.png";
-import increaseLevel from "../public/portfolio/increase-level.png";
-import maxikash from "../public/portfolio/maxikash.png";
-import pzo from "../public/portfolio/pzo.png";
-import skydropx from "../public/portfolio/skydropx.png";
-import tiendapp from "../public/portfolio/tiendapp.png";
-import yuhu from "../public/portfolio/yuhu.png";
-import useMediaQuery from "../components/useMediaQuery";
+import ccoins from "../../public/portfolio/ccoins.png";
+import increaseCard from "../../public/portfolio/increase-card.png";
+import increaseLevel from "../../public/portfolio/increase-level.png";
+import maxikash from "../../public/portfolio/maxikash.png";
+import pzo from "../../public/portfolio/pzo.png";
+import skydropx from "../../public/portfolio/skydropx.png";
+import tiendapp from "../../public/portfolio/tiendapp.png";
+import yuhu from "../../public/portfolio/yuhu.png";
+import useMediaQuery from "../../components/useMediaQuery";
 
 export default function Projects() {
   const { t } = useTranslation("projects");
