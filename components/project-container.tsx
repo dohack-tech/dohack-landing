@@ -1,5 +1,6 @@
 import { ComponentProps } from "react";
 import { useTranslation } from "react-i18next";
+import NavLink from "./nav-link";
 
 interface Props extends ComponentProps<"div"> {
   className?: string;
@@ -7,6 +8,7 @@ interface Props extends ComponentProps<"div"> {
   children?: React.ReactNode;
   name: string;
   description: string;
+  href?: string;
 }
 
 export default function ProjectContainer({
@@ -15,6 +17,7 @@ export default function ProjectContainer({
   children,
   name,
   description,
+  href,
   ...props
 }: Props) {
   const { t } = useTranslation("common");
@@ -36,9 +39,13 @@ export default function ProjectContainer({
           <p className="text-sm pr-4">{description}</p>
         </div>
         <div className="flex flex-1 justify-end">
-          {/* <button className="py-3 px-4 rounded-full font-inter font-medium text-xs bg-black text-white w-24 hover:scale-110 hover:bg-[#113811] hover:text-[#7CDD5F] transition-all">
-            {t("View case")}
-          </button> */}
+          {href && (
+            <a href={href}>
+              <button className="py-3 px-4 rounded-full font-inter font-medium text-xs bg-black text-white w-24 hover:scale-110 hover:bg-[#113811] hover:text-[#7CDD5F] transition-all">
+                {t("View case")}
+              </button>
+            </a>
+          )}
         </div>
       </div>
     </div>
