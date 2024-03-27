@@ -29,19 +29,14 @@ export default function PzoProjectDetails() {
             their back office system, streamlining operations and making it more
             user-friendly for internal stakeholders.
           </p>
-          <p className="mt-4">
-            Automation of label creation for logistics and optimizing rate
-            calculations for packaging. This backend overhaul facilitated
-            smoother integration with major marketplaces, improving
-            Skydropx&apos;s service offerings and operational efficiency.
-          </p>
         </>
       }
       heroImage={<Image src={SkydropxHero} quality={100} alt="" />}
-      outstandingFunctionalityTitle="Amazon, Shopify And Hooks"
+      heroImageClass="w-[260px] h-[455px] lg:w-[350px] lg:h-[635px] mb-8 lg:mb-0"
+      outstandingFunctionalityTitle="Integrations with Amazon & Shopify"
       outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.
 
-      Setting up hooks for real-time order status updates further amplifies this efficiency. It enables businesses to respond swiftly to changes in order status, ensuring that customers receive timely updates and that any necessary post-purchase processes are triggered automatically. Additionally, the implementation of asynchronous jobs for handling after-purchase tasks—such as inventory management, customer communication, and logistics—reduces the load on the main application, improving overall system performance and user experience.`}
+      We also implemented Hooks for Real-time order updates, streamlining responses and automating processes for better performance and user experience.`}
       outstandingFunctionalityImage={
         <div>
           <Image src={SkydropxFunctionality} alt="" />
