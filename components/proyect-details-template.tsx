@@ -106,7 +106,7 @@ export default function ProyectDetailsTemplate({
           </p>
           <ButtonLink
             href={nextProject}
-            className="flex bg-green-dohack self-center mt-8"
+            className="flex bg-green-dohack hover:bg-black hover:text-white cursor-pointer self-center mt-8"
           >
             <p className="font-inter font-semibold text-sm p-3">
               {t("View Next case")}
