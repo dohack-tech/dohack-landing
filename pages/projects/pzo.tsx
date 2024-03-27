@@ -43,7 +43,7 @@ export default function PzoProjectDetails() {
           alt=""
         />
       }
-      heroImageClass="lg:w-[350px] lg:h-[635px]"
+      heroImageClass="w-[260px] h-[455px] lg:w-[350px] lg:h-[635px] mb-8 lg:mb-0"
       webLink="https://www.pzo.do/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.pzo.pzo&hl=es_AR&gl=US&pli=1"
       appStoreLink="https://apps.apple.com/do/app/pzo/id6443954835"
