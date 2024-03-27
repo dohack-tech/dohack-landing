@@ -58,11 +58,7 @@ export default function ProyectDetailsTemplate({
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
             <div className="lg:order-2 lg:basis-1/2 flex justify-center">
-              <div
-                className={`w-[339px] h-[649px] lg:w-[365px] lg:h-[650px] relative ${heroImageClass}`}
-              >
-                {heroImage}
-              </div>
+              <div className={`relative ${heroImageClass}`}>{heroImage}</div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
               <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
