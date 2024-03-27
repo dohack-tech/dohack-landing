@@ -65,7 +65,7 @@ export default function ProyectDetailsTemplate({
               </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
-              <p className="font-firaSansCondensed font-extrabold text-4xl">
+              <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
                 {projectTitle}
               </p>
               <div className="font-inter text-lg mt-4">{projectContent}</div>
