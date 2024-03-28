@@ -7,6 +7,7 @@ import Section from "../../section";
 import Slider from "../../slider";
 import SolutionsCarousel from "../../solutions-carousel";
 import useMediaQuery from "../../useMediaQuery";
+import Appear from "../../appear";
 
 const sliderItems = [
   {
@@ -83,7 +84,7 @@ export default function StartSection() {
             priority
           />
         </div>
-        <div className="mb-20 md:mb-30">
+        <Appear className="mb-20 md:mb-30">
           <Slider hideFade>
             {sliderItems.map((item, index) => (
               <div
@@ -99,7 +100,7 @@ export default function StartSection() {
               </div>
             ))}
           </Slider>
-        </div>
+        </Appear>
         <SolutionsCarousel />
       </>
     </Section>
