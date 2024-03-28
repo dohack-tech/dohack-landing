@@ -7,6 +7,7 @@ import Image from "next/image";
 import ButtonLink from "./button-link";
 import NavLinks from "./nav-links";
 import { useRouter } from "next/router";
+import Appear from "./appear";
 
 export default function NavbarMobile() {
   const { t } = useTranslation("navbar");
@@ -26,7 +27,7 @@ export default function NavbarMobile() {
   }, [router]);
 
   return (
-    <nav>
+    <Appear Tag="nav">
       <div className="flex flex-1 justify-between items-start bg-white z-40 rounded-full top-6 mx-4 px-3 py-3 fixed right-0 left-0">
         <div className="flex items-center">
           <button
@@ -83,6 +84,6 @@ export default function NavbarMobile() {
           </AnimatePresence>
         </motion.div>
       </div>
-    </nav>
+    </Appear>
   );
 }

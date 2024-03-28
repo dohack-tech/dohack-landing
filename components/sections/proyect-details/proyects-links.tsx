@@ -16,11 +16,11 @@ export default function ProjectLinks({
 }: ProjectLinksData) {
   const { t } = useTranslation();
   return (
-    <div className="flex flex-col flex-wrap xl:space-x-2 space-y-2 xl:space-y-0 items-start xl:flex-row mt-14 xl:mt-24">
+    <div className="flex space-x-2 space-y-2 xl:space-y-0 items-start justify-between md:justify-evenly lg:justify-start mt-14 xl:mt-24">
       {webLink && (
         <ButtonLink
           href={webLink}
-          className="bg-white m-0 hover:scale-110 transition-all"
+          className="flex self-end bg-white m-0 hover:scale-110 transition-all px-3"
         >
           <p className="font-inter text-sm py-1">{t("Go to web")}</p>
         </ButtonLink>
@@ -28,7 +28,7 @@ export default function ProjectLinks({
       {playStoreLink && (
         <ButtonLink
           href={playStoreLink}
-          className="flex bg-black hover:scale-110 transition-all"
+          className="bg-black hover:scale-110 transition-all px-3"
         >
           <div className="flex items-center py-0.5 cursor-pointer">
             <Image
@@ -43,7 +43,7 @@ export default function ProjectLinks({
       {appStoreLink && (
         <ButtonLink
           href={appStoreLink}
-          className="bg-black hover:scale-110 transition-all"
+          className="bg-black hover:scale-110 transition-all px-3"
         >
           <div className="flex items-center py-0.5 cursor-pointer">
             <Image

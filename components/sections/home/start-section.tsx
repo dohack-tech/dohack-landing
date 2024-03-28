@@ -1,10 +1,13 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
+import apolloHome from "../../../public/apolloHome.svg";
+
 import Section from "../../section";
 import Slider from "../../slider";
 import SolutionsCarousel from "../../solutions-carousel";
 import useMediaQuery from "../../useMediaQuery";
+import Appear from "../../appear";
 
 const sliderItems = [
   {
@@ -72,13 +75,8 @@ export default function StartSection() {
             {t("Expertise, knowledge and experience at your service.")}
           </h1>
         </div>
-        <div className="mt-8 md:mt-6">
-          <Image
-            src="/apolloHome.svg"
-            width={isSM ? 200 : 322}
-            height={isSM ? 289 : 466}
-            alt="apollo"
-          />
+        <div className="relative mt-8 md:mt-6 w-[200px] md:w-[322px] h-[289px] md:h-[466px]">
+          <Image src={apolloHome} alt="Apollo" layout="fill" priority />
         </div>
         <div className="mb-20 md:mb-30">
           <Slider hideFade>
@@ -91,6 +89,7 @@ export default function StartSection() {
                   src={item.src}
                   width={item.width}
                   height={item.height}
+                  priority
                   alt=""
                 />
               </div>

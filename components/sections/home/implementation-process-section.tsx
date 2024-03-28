@@ -1,8 +1,9 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
+import Appear from "../../appear";
 
-export default function ImplementationProcess() {
+export default function ImplementationProcessSection() {
   function Card({
     children,
     number,
@@ -35,7 +36,7 @@ export default function ImplementationProcess() {
 
   function Discovery() {
     return (
-      <div className="mb-2">
+      <Appear className="mb-2">
         <Card
           number="1."
           content={t(
@@ -58,13 +59,13 @@ export default function ImplementationProcess() {
             </p>
           </div>
         </Card>
-      </div>
+      </Appear>
     );
   }
 
   function Design() {
     return (
-      <div className="mb-2">
+      <Appear className="mb-2">
         <Card
           number="2."
           content={t(
@@ -87,13 +88,13 @@ export default function ImplementationProcess() {
             </p>
           </div>
         </Card>
-      </div>
+      </Appear>
     );
   }
 
   function Build() {
     return (
-      <div className="mb-2 md:mb-0">
+      <Appear className="mb-2 md:mb-0">
         <Card
           number="3."
           content={t(
@@ -109,13 +110,13 @@ export default function ImplementationProcess() {
             <p className="text-green-dohack inline">{">"}</p>
           </div>
         </Card>
-      </div>
+      </Appear>
     );
   }
 
   function Launch() {
     return (
-      <div>
+      <Appear>
         <Card
           number="4."
           content={t(
@@ -140,7 +141,7 @@ export default function ImplementationProcess() {
             </p>
           </div>
         </Card>
-      </div>
+      </Appear>
     );
   }
 
@@ -149,14 +150,12 @@ export default function ImplementationProcess() {
       <p className="font-firaSansCondensed font-extrabold text-center text-5xl mb-12">
         {t("Implementation Process")}
       </p>
-
       <div className="flex-none md:hidden">
         <Discovery />
         <Design />
         <Build />
         <Launch />
       </div>
-
       <div className="hidden md:flex md:flex-row md:max-w-3xl">
         <div>
           <Discovery />

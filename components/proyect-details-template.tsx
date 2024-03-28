@@ -64,7 +64,9 @@ export default function ProyectDetailsTemplate({
               <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
                 {projectTitle}
               </p>
-              <div className="font-inter text-lg mt-4">{projectContent}</div>
+              <div className="font-inter text-lg mt-4 text-center lg:text-start">
+                {projectContent}
+              </div>
               <ProyectLinks
                 webLink={webLink}
                 playStoreLink={playStoreLink}
