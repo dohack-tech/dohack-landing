@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
+import apolloHome from "../../../public/apolloHome.svg";
+
 import Section from "../../section";
 import Slider from "../../slider";
 import SolutionsCarousel from "../../solutions-carousel";
@@ -74,10 +76,11 @@ export default function StartSection() {
         </div>
         <div className="mt-8 md:mt-6">
           <Image
-            src="/apolloHome.svg"
+            src={apolloHome}
+            alt="apollo"
             width={isSM ? 200 : 322}
             height={isSM ? 289 : 466}
-            alt="apollo"
+            priority
           />
         </div>
         <div className="mb-20 md:mb-30">

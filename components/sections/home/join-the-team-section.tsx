@@ -60,7 +60,7 @@ const sliderItems: SliderItem[] = [
   },
 ];
 
-export default function JoinTheTeam() {
+export default function JoinTheTeamSection() {
   const { t } = useTranslation("JoinTheTeam");
   return (
     <div className="h-screen flex justify-center items-center flex-col">

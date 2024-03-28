@@ -2,7 +2,7 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
 
-export default function ImplementationProcess() {
+export default function ImplementationProcessSection() {
   function Card({
     children,
     number,

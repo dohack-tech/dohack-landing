@@ -1,12 +1,17 @@
 import React from "react";
-import Section from "../../section";
 import { useTranslation } from "react-i18next";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
+
+import specializationsfintech from "../../../public/specializationsImages/specializations-fintech.png";
+import specializationsecommerce from "../../../public/specializationsImages/specializations-ecommerce.png";
+import specializationslendtech from "../../../public/specializationsImages/specializations-lendtech.png";
+import specializationsdigitalization from "../../../public/specializationsImages/specializations-digitalization.png";
+import Section from "../../section";
 
 interface SpecializationsDataType {
   title: string;
   content: string;
-  image: string;
+  image: StaticImageData;
 }
 
 const specializationsData: SpecializationsDataType[] = [
@@ -14,25 +19,25 @@ const specializationsData: SpecializationsDataType[] = [
     title: "Fintech",
     content:
       "Specializing in payment processing, integrations, and virtual wallets.",
-    image: "/specializationsImages/specializations-fintech.png",
+    image: specializationsfintech,
   },
   {
     title: "Ecommerce",
     content:
       "Logistics, M-Commerce, platform development, and marketplace integrations.",
-    image: "/specializationsImages/specializations-ecommerce.png",
+    image: specializationsecommerce,
   },
   {
     title: "Lendtech",
     content:
       "We design the loan experience and payment delivery tailored to your business.",
-    image: "/specializationsImages/specializations-lendtech.png",
+    image: specializationslendtech,
   },
   {
     title: "Digitalization",
     content:
       "We support clients in achieving digital transformation for their businesses.",
-    image: "/specializationsImages/specializations-digitalization.png",
+    image: specializationsdigitalization,
   },
 ];
 
@@ -45,10 +50,8 @@ export default function SpecializationSection() {
         <div className="flex justify-start">
           <Image
             src={data.image}
-            width={310}
-            height={300}
-            quality={100}
             alt=""
+            priority
             style={{
               borderRadius: 35,
               objectFit: "cover",
