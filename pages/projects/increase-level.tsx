@@ -14,7 +14,7 @@ export default function IncreaseProjectDetails() {
       backgroundColor="#FB8014"
       projectTitle="Increase: Level"
       heroImage={hero}
-      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:ml-20"
+      heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
       webLink="https://increase.app/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.increase.level"
       implementedServices={[
