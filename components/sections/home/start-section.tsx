@@ -78,7 +78,7 @@ export default function StartSection() {
         <div className="relative mt-8 md:mt-6 w-[200px] md:w-[322px] h-[289px] md:h-[466px]">
           <Image src={apolloHome} alt="Apollo" layout="fill" priority />
         </div>
-        <Appear className="mb-20 md:mb-30">
+        <div className="mb-20 md:mb-30">
           <Slider hideFade>
             {sliderItems.map((item, index) => (
               <div
@@ -94,7 +94,7 @@ export default function StartSection() {
               </div>
             ))}
           </Slider>
-        </Appear>
+        </div>
         <SolutionsCarousel />
       </>
     </Section>

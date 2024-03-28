@@ -162,7 +162,7 @@ export const companies: CompaniesData[] = [
     backgroundColor: "#6878EE",
     imageBackgroundColor: "#424EA4",
   },
-  {
+  /*   {
     name: "maxikash",
     logo: maxikashLogo,
     logoActive: maxikashLogoActive,
@@ -174,5 +174,5 @@ export const companies: CompaniesData[] = [
     authorRole: "CEO",
     backgroundColor: "#5233EA",
     imageBackgroundColor: "#7A73FF",
-  },
+  }, */
 ];
