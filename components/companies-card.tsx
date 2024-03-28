@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { CompaniesData, companies } from "../constants/data";
+import Appear from "./appear";
 
 export default function CompaniesCard({
   content,
@@ -84,7 +85,7 @@ export default function CompaniesCard({
           </div>
         </div>
       </div>
-      <div className="hidden md:block">
+      <Appear className="hidden md:block" from="bottom">
         <Image
           src={company.appImage}
           quality={100}
@@ -93,7 +94,7 @@ export default function CompaniesCard({
           objectFit="contain"
           alt=""
         />
-      </div>
+      </Appear>
     </div>
   );
 }
