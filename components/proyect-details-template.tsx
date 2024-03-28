@@ -84,7 +84,7 @@ export default function ProyectDetailsTemplate({
           outstandingFunctionalityContent={outstandingFunctionalityContent}
           outstandingFunctionalityImage={outstandingFunctionalityImage}
         />
-        <div className="relative w-[100vw] h-[100vh]">
+        <div className="relative w-[100vw] h-[60vh] md:h-[100vh]">
           <Image
             src={showcase}
             layout="fill"
