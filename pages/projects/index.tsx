@@ -117,6 +117,7 @@ export default function Projects() {
             <ProjectContainer
               name="Skydropx"
               boxClassName="bg-[#E31B0C] border-[#E31B0C] h-[60vh] md:h-[442px]"
+              href="/projects/skydropx"
               description={t(
                 "Redesigning e-commerce distribution Systems Made by us."
               )}
