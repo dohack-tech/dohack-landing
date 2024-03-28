@@ -108,7 +108,6 @@ export default function IncreaseProjectDetails() {
         content:
           "React Native was the chosen language for developing mobile apps as it allows Engineers to code both Android and iOS apps using the same code.",
       }}
-      infraestructureStack={{ icons: ["/techIcons"], title: "", content: "" }}
     />
   );
 }
