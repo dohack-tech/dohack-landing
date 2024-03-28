@@ -24,10 +24,9 @@ export default function CompaniesCard({
               <Image
                 style={{
                   opacity: comp.name === company.name ? 1 : 0.5,
+                  transform: "scale(0.8)",
                 }}
                 src={comp.name === company.name ? comp.logoActive : comp.logo}
-                width={comp.width * 0.8}
-                height={comp.height * 0.8}
                 alt={comp.name}
                 priority
               />
@@ -37,8 +36,7 @@ export default function CompaniesCard({
         <div className="visible lg:hidden">
           <Image
             src={company.logoActive}
-            width={company.width * 0.8}
-            height={company.height * 0.8}
+            style={{ transform: "scale(0.8)" }}
             alt={company.name}
             priority
           />
