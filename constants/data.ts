@@ -1,13 +1,24 @@
+import { StaticImageData } from "next/image";
+
+import servicesappmobile from "../public/servicesCardImages/services-app-mobile.png";
+import serviceswebplatform from "../public/servicesCardImages/services-web-platform.png";
+import servicesintegrations from "../public/servicesCardImages/services-integrations.png";
+import servicesteamaugmentation from "../public/servicesCardImages/services-team-augmentation.png";
+import icMobile from "../public/icons/icMobile.svg";
+import icGlobal from "../public/icons/icGlobal.svg";
+import icApi from "../public/icons/icApi.svg";
+import icSmile from "../public/icons/icSmile.svg";
+
 export interface SolutionsData {
   title: string;
   content: string;
   extraContent: string;
-  extraImage: string;
+  extraImage: StaticImageData;
   containerClassname: string;
   backgroundColor: string;
   logoBgColor: string;
   buttonClassname: string;
-  logo: string;
+  logo: StaticImageData;
 }
 
 export const solutionWeOfferYouData: SolutionsData[] = [
@@ -17,12 +28,12 @@ export const solutionWeOfferYouData: SolutionsData[] = [
       "Our experienced team develops user-friendly and feature-rich mobile applications.",
     extraContent:
       "From concept to launch, our experienced team develops user-friendly and feature-rich mobile applications. Whether it's iOS, Android, or cross-platform development, we ensure seamless performance and an exceptional user experience.",
-    extraImage: "/servicesCardImages/services-app-mobile.png",
+    extraImage: servicesappmobile,
     containerClassname: "text-black",
     backgroundColor: "#7CDD5F",
     logoBgColor: "#5DA647",
     buttonClassname: "solutions-app-mobile",
-    logo: "/icons/icMobile.svg",
+    logo: icMobile,
   },
   {
     title: "Web Platform",
@@ -30,12 +41,12 @@ export const solutionWeOfferYouData: SolutionsData[] = [
       "Unlock the full potential of your online presence with our web development expertise.",
     extraContent:
       "Whether it's a corporate website, e-commerce platform, or a custom web application, we build robust, responsive, and scalable solutions.",
-    extraImage: "/servicesCardImages/services-web-platform.png",
+    extraImage: serviceswebplatform,
     containerClassname: "text-green-dohack",
     backgroundColor: "#1E4F1E",
     logoBgColor: "#113811",
     buttonClassname: "solutions-web-platform",
-    logo: "/icons/icGlobal.svg",
+    logo: icGlobal,
   },
   {
     title: "Integrations",
@@ -43,12 +54,12 @@ export const solutionWeOfferYouData: SolutionsData[] = [
       "Connect your product to the APIs of the most recognized open solutions on the market.",
     extraContent:
       "Payment gateways so you can receive payments anywhere in the USA or LATAM, Integrations with the main Ecommerce solutions on the market.",
-    extraImage: "/servicesCardImages/services-integrations.png",
+    extraImage: servicesintegrations,
     containerClassname: "text-white",
     backgroundColor: "#6660D5",
     logoBgColor: "#413D88",
     buttonClassname: "solutions-integrations",
-    logo: "/icons/icApi.svg",
+    logo: icApi,
   },
   {
     title: "Team Augmentation",
@@ -56,11 +67,11 @@ export const solutionWeOfferYouData: SolutionsData[] = [
     containerClassname: "",
     extraContent:
       "Payment gateways so you can receive payments anywhere in the USA or LATAM, Integrations with the main Ecommerce solutions on the market.",
-    extraImage: "/servicesCardImages/services-team-augmentation.png",
+    extraImage: servicesteamaugmentation,
     backgroundColor: "#FAA9cB",
     logoBgColor: "#DE7Ba5",
     buttonClassname: "solutions-team-augmentation",
-    logo: "/icons/icSmile.svg",
+    logo: icSmile,
   },
 ];
 
