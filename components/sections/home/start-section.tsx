@@ -75,14 +75,8 @@ export default function StartSection() {
             {t("Expertise, knowledge and experience at your service.")}
           </h1>
         </div>
-        <div className="mt-8 md:mt-6">
-          <Image
-            src={apolloHome}
-            alt="apollo"
-            width={isSM ? 200 : 322}
-            height={isSM ? 289 : 466}
-            priority
-          />
+        <div className="relative mt-8 md:mt-6 w-[200px] md:w-[322px] h-[289px] md:h-[466px]">
+          <Image src={apolloHome} alt="Apollo" layout="fill" priority />
         </div>
         <Appear className="mb-20 md:mb-30">
           <Slider hideFade>
