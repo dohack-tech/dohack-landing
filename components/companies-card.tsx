@@ -71,7 +71,7 @@ export default function CompaniesCard({
                   </p>
                 </div>
               </div>
-              <div className="flex flex-1 md:hidden">
+              <Appear className="flex flex-1 md:hidden">
                 <Image
                   quality={100}
                   src={company.appImage}
@@ -80,7 +80,7 @@ export default function CompaniesCard({
                   objectFit="contain"
                   alt=""
                 />
-              </div>
+              </Appear>
             </div>
           </div>
         </div>
