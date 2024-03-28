@@ -16,25 +16,25 @@ export default function ProjectLinks({
 }: ProjectLinksData) {
   const { t } = useTranslation();
   return (
-    <div className="flex flex-col lg:flex-row self-start mt-4">
+    <div className="flex space-x-2 space-y-2 xl:space-y-0 items-start justify-between md:justify-evenly lg:justify-start mt-14 xl:mt-24">
       {webLink && (
         <ButtonLink
           href={webLink}
-          className="inline self-start lg:self-center bg-white "
+          className="flex self-end bg-white m-0 hover:scale-110 transition-all px-3"
         >
-          <p className="font-inter text-sm py-3">{t("Go to web")}</p>
+          <p className="font-inter text-sm py-1">{t("Go to web")}</p>
         </ButtonLink>
       )}
       {playStoreLink && (
         <ButtonLink
           href={playStoreLink}
-          className="bg-black mt-4 lg:mt-0 lg:ml-2 self-start"
+          className="bg-black hover:scale-110 transition-all px-3"
         >
-          <div className="flex items-center py-2 cursor-pointer">
+          <div className="flex items-center py-0.5 cursor-pointer">
             <Image
               src="/icons/icGooglePlayDownload.svg"
-              width={114}
-              height={29}
+              width={105}
+              height={24}
               alt="google-play-logo"
             />
           </div>
@@ -43,13 +43,13 @@ export default function ProjectLinks({
       {appStoreLink && (
         <ButtonLink
           href={appStoreLink}
-          className="bg-black mt-4 lg:mt-0 lg:ml-2 self-start"
+          className="bg-black hover:scale-110 transition-all px-3"
         >
-          <div className="flex items-center py-2 cursor-pointer">
+          <div className="flex items-center py-0.5 cursor-pointer">
             <Image
               src="/icons/icAppStoreDownload.svg"
-              width={114}
-              height={29}
+              width={105}
+              height={24}
               alt="app-store-logo"
             />
           </div>

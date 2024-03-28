@@ -22,18 +22,18 @@ export default function ImplementedServices({
     serviceContent,
   }: ImplementedServicesData) {
     return (
-      <div className="flex flex-col lg:flex-row">
-        <div className="rounded-[50px] bg-white flex flex-col p-14 w-full mt-6">
+      <div className="flex flex-grow">
+        <div className="rounded-[50px] bg-white flex flex-col p-10 w-full">
           <div
             className="flex items-center p-8 rounded-full self-start"
             style={{ backgroundColor: color }}
           >
             <Image src={serviceIcon} width={41} height={41} alt="" />
           </div>
-          <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-3xl mt-12">
+          <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-3xl mt-8">
             {serviceTitle}
           </p>
-          <p className="font-inter text-lg lg:text-base mt-4">
+          <p className="font-inter text-lg lg:text-base mt-2">
             {serviceContent}
           </p>
         </div>
@@ -51,7 +51,7 @@ export default function ImplementedServices({
           "you support different companies necessities trough our knowledge in different areas of digital product development"
         )}
       </p>
-      <div className="lg:flex lg:flex-row xl:space-x-8 2xl:space-x-14 ">
+      <div className="grid grid-cols-1 md:grid-cols-2  xl:grid-cols-4 gap-4 mt-8">
         {services.map((props, index) => (
           <Card {...props} key={`services-implemented-${index}`} />
         ))}
