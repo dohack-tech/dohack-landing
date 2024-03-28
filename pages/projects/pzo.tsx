@@ -4,6 +4,8 @@ import ProyectDetailsTemplate from "../../components/proyect-details-template";
 import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
 
+import hero from "../../public/projects/pzo/pzoTitleImage.png";
+
 export default function PzoProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
 
@@ -35,15 +37,8 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImage={
-        <Image
-          src="/projects/pzo/pzoTitleImage.png"
-          layout="fill"
-          quality={100}
-          alt=""
-        />
-      }
-      heroImageClass="w-[260px] h-[455px] lg:w-[350px] lg:h-[635px] mb-8 lg:mb-0"
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImage={hero}
       webLink="https://www.pzo.do/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.pzo.pzo&hl=es_AR&gl=US&pli=1"
       appStoreLink="https://apps.apple.com/do/app/pzo/id6443954835"

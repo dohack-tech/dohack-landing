@@ -1,6 +1,6 @@
 import React, { HTMLProps } from "react";
 import Section from "./section";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import ImplementedServices, {
   ImplementedServicesData,
 } from "./sections/proyect-details/implemented-services";
@@ -22,7 +22,7 @@ export interface ProyectDetailsData
   backgroundColor: string;
   projectTitle: string;
   projectContent: React.ReactNode;
-  heroImage: React.ReactNode;
+  heroImage: StaticImageData;
   heroImageClass?: HTMLProps<HTMLElement>["className"];
   showcase: string;
   implementedServices: ImplementedServicesData[];
@@ -58,7 +58,9 @@ export default function ProyectDetailsTemplate({
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
             <div className="lg:order-2 lg:basis-1/2 flex justify-center">
-              <div className={`relative ${heroImageClass}`}>{heroImage}</div>
+              <div className={`relative ${heroImageClass}`}>
+                <Image priority src={heroImage} objectFit="contain" alt="" />
+              </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
               <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">

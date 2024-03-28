@@ -1,5 +1,8 @@
 import React from "react";
 import Image from "next/image";
+
+import hero from "../../public/projects/increase/increaseTitleImage.png";
+
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
 import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
@@ -10,15 +13,8 @@ export default function IncreaseProjectDetails() {
     <ProyectDetailsTemplate
       backgroundColor="#FB8014"
       projectTitle="Increase: Level"
-      heroImage={
-        <Image
-          src="/projects/increase/increaseTitleImage.png"
-          layout="fill"
-          quality={100}
-          alt=""
-        />
-      }
-      heroImageClass="w-[260px] h-[455px] lg:w-[350px] lg:h-[635px] mb-8 lg:ml-20"
+      heroImage={hero}
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:ml-20"
       webLink="https://increase.app/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.increase.level"
       implementedServices={[
