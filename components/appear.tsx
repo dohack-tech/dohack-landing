@@ -14,7 +14,7 @@ interface Props extends ComponentProps<"div"> {
   children: React.ReactNode;
   className?: string;
   margin?: string;
-  Tag?: "div" | "h1" | "h2" | "span";
+  Tag?: "div" | "h1" | "h2" | "span" | "nav";
 }
 
 export default function Appear({
