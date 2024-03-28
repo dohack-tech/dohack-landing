@@ -89,6 +89,7 @@ export default function StartSection() {
                   src={item.src}
                   width={item.width}
                   height={item.height}
+                  priority
                   alt=""
                 />
               </div>
