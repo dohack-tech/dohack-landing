@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { CompaniesData, companies } from "../constants/data";
+import Appear from "./appear";
 
 export default function CompaniesCard({
   content,
@@ -24,10 +25,9 @@ export default function CompaniesCard({
               <Image
                 style={{
                   opacity: comp.name === company.name ? 1 : 0.5,
+                  transform: "scale(0.8)",
                 }}
                 src={comp.name === company.name ? comp.logoActive : comp.logo}
-                width={comp.width * 0.8}
-                height={comp.height * 0.8}
                 alt={comp.name}
                 priority
               />
@@ -37,8 +37,7 @@ export default function CompaniesCard({
         <div className="visible lg:hidden">
           <Image
             src={company.logoActive}
-            width={company.width * 0.8}
-            height={company.height * 0.8}
+            style={{ transform: "scale(0.8)" }}
             alt={company.name}
             priority
           />
@@ -72,7 +71,7 @@ export default function CompaniesCard({
                   </p>
                 </div>
               </div>
-              <div className="flex flex-1 md:hidden">
+              <Appear className="flex flex-1 md:hidden">
                 <Image
                   quality={100}
                   src={company.appImage}
@@ -81,12 +80,12 @@ export default function CompaniesCard({
                   objectFit="contain"
                   alt=""
                 />
-              </div>
+              </Appear>
             </div>
           </div>
         </div>
       </div>
-      <div className="hidden md:block">
+      <Appear className="hidden md:block" from="bottom">
         <Image
           src={company.appImage}
           quality={100}
@@ -95,7 +94,7 @@ export default function CompaniesCard({
           objectFit="contain"
           alt=""
         />
-      </div>
+      </Appear>
     </div>
   );
 }

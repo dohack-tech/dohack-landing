@@ -50,7 +50,7 @@ export default function SolutionsCard({
         className="inline-grid p-6 rounded-full"
         style={{ backgroundColor: logoBgColor }}
       >
-        <Image src={logo} width={32} height={30} alt="" />
+        <Image priority src={logo} width={32} height={30} alt="" />
       </div>
       <div className="flex flex-col flex-1 mt-6 items-start justify-start">
         <h4 className="font-firaSansCondensed text-3xl lg:text-3xl xl:text-[3.5vw] xl:leading-none font-extrabold mb-4">
