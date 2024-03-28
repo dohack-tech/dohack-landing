@@ -51,6 +51,7 @@ export default function SpecializationSection() {
           <Image
             src={data.image}
             alt=""
+            priority
             style={{
               borderRadius: 35,
               objectFit: "cover",

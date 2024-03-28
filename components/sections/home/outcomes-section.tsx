@@ -112,6 +112,7 @@ export default function OutcomesSection() {
           alt=""
           layout="fill"
           quality={100}
+          priority
           style={{ borderRadius: isMD ? 0 : 40 }}
         />
       </div>
