@@ -57,8 +57,9 @@ export const solutionWeOfferYouData: SolutionsData[] = [
     logo: icMobile,
   },
   {
-    title: "Web Platform",
-    content: "Unlock the full potential of your online presence.",
+    title: "Web",
+    content:
+      "Unlock the full potential of your online presence with our web development expertise.",
     extraContent:
       "Whether it's a corporate website, e-commerce platform, or a custom web application, we build robust, responsive, and scalable solutions.",
     extraImage: serviceswebplatform,
