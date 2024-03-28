@@ -56,11 +56,6 @@ export default function IncreaseProjectDetails() {
               "Digitize your business from your cell phone, diversify your income and learn in a simple and secure way in the education, finance and mobile payment sectors. Maximize your growth opportunities today with Increase Level."
             }
           </p>
-          <p className="mt-4">
-            {
-              "Become a digital expert and boost your profits by transforming your skills and your business with training and services from your cell phone."
-            }
-          </p>
         </>
       }
       outstandingFunctionalityTitle="Third Party Integrations"
