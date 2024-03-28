@@ -7,6 +7,7 @@ import Section from "../../section";
 import Slider from "../../slider";
 import SolutionsCarousel from "../../solutions-carousel";
 import useMediaQuery from "../../useMediaQuery";
+import Appear from "../../appear";
 
 const sliderItems = [
   {
@@ -74,14 +75,8 @@ export default function StartSection() {
             {t("Expertise, knowledge and experience at your service.")}
           </h1>
         </div>
-        <div className="mt-8 md:mt-6">
-          <Image
-            src={apolloHome}
-            alt="apollo"
-            width={isSM ? 200 : 322}
-            height={isSM ? 289 : 466}
-            priority
-          />
+        <div className="relative mt-8 md:mt-6 w-[200px] md:w-[322px] h-[289px] md:h-[466px]">
+          <Image src={apolloHome} alt="Apollo" layout="fill" priority />
         </div>
         <div className="mb-20 md:mb-30">
           <Slider hideFade>

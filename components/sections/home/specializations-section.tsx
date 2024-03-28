@@ -7,6 +7,7 @@ import specializationsecommerce from "../../../public/specializationsImages/spec
 import specializationslendtech from "../../../public/specializationsImages/specializations-lendtech.png";
 import specializationsdigitalization from "../../../public/specializationsImages/specializations-digitalization.png";
 import Section from "../../section";
+import Appear from "../../appear";
 
 interface SpecializationsDataType {
   title: string;
@@ -46,12 +47,11 @@ export default function SpecializationSection() {
 
   function SpecializationCard({ data }: { data: SpecializationsDataType }) {
     return (
-      <div className="flex flex-col">
+      <Appear className="flex flex-col">
         <div className="flex justify-start">
           <Image
             src={data.image}
             alt=""
-            priority
             style={{
               borderRadius: 35,
               objectFit: "cover",
@@ -64,7 +64,7 @@ export default function SpecializationSection() {
         <p className="font-inter font-light text-lg md:text-sm max-w-xs">
           {data.content}
         </p>
-      </div>
+      </Appear>
     );
   }
 
