@@ -14,6 +14,7 @@ import TechStack from "./sections/proyect-details/tech-stack";
 import { TechStackData } from "./sections/proyect-details/tech-stack";
 import ButtonLink from "./button-link";
 import { useTranslation } from "react-i18next";
+import Appear from "./appear";
 
 export interface ProyectDetailsData
   extends OutstandingFunctionalityData,
@@ -59,7 +60,9 @@ export default function ProyectDetailsTemplate({
           <div className="flex flex-col items-center lg:flex-row w-full">
             <div className="lg:order-2 lg:basis-1/2 flex justify-center">
               <div className={`relative ${heroImageClass}`}>
-                <Image priority src={heroImage} objectFit="contain" alt="" />
+                <Appear>
+                  <Image priority src={heroImage} objectFit="contain" alt="" />
+                </Appear>
               </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
