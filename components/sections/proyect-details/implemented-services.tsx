@@ -44,7 +44,7 @@ export default function ImplementedServices({
   return (
     <div className="flex flex-col items-center pt-44 pb-8 lg:pb-28 px-4 md:px-14 lg:px-32 w-full">
       <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-5xl text-center">
-        {t("¿What services do we implement in this development?")}
+        {t("¿What services did we implement in this development?")}
       </p>
       <p className="font-inter text-lg text-center my-4">
         {t(
