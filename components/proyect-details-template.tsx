@@ -91,6 +91,7 @@ export default function ProyectDetailsTemplate({
         />
         <div className="relative w-[100vw] h-[60vh] md:h-[100vh]">
           <Image
+            priority
             src={showcase}
             layout="fill"
             alt=""

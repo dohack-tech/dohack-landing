@@ -28,7 +28,7 @@ export default function ImplementedServices({
             className="flex items-center p-8 rounded-full self-start"
             style={{ backgroundColor: color }}
           >
-            <Image src={serviceIcon} width={41} height={41} alt="" />
+            <Image src={serviceIcon} width={41} height={41} alt="" priority />
           </div>
           <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-3xl mt-8">
             {serviceTitle}

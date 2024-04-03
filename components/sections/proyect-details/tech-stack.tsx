@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
+import Appear from "../../appear";
 
 interface StackData {
   title: string;
@@ -25,13 +26,15 @@ export default function TechStack({
     return (
       <div className="flex flex-col items-start mt-20">
         {icons.map((icon, index) => (
-          <Image
-            src={icon}
-            width={120}
-            height={120}
-            alt=""
-            key={`tech-icon-${index}`}
-          />
+          <Appear key={`tech-stack-logo-${index}`}>
+            <Image
+              src={icon}
+              width={120}
+              height={120}
+              alt=""
+              key={`tech-icon-${index}`}
+            />
+          </Appear>
         ))}
         <p className="font-firaSansCondensed text-2xl font-extrabold mt-4">
           {title}

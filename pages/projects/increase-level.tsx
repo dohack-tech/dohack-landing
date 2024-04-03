@@ -6,6 +6,7 @@ import hero from "../../public/projects/increase/increaseTitleImage.png";
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
 import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
+import Appear from "../../components/appear";
 
 export default function IncreaseProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
@@ -61,40 +62,42 @@ export default function IncreaseProjectDetails() {
       outstandingFunctionalityTitle="Third Party Integrations"
       outstandingFunctionalityContent="Successfully integrated Increase Level with a third-party platform in charge of processing service and tax payments, enabling streamlined operations, improved data exchange, and expanded functionality. Error capturing and intuitive feedback mechanisms ensuring users receive clear and actionable information when invalid data is requested."
       outstandingFunctionalityImage={
-        <div className="relative">
-          <Image
-            height={470}
-            width={749}
-            src="/projects/increase/outstandingFunctionalityImage.png"
-            alt=""
-            style={{ borderRadius: isMD ? 0 : 30 }}
-          />
-          <div className="flex justify-center items-center">
-            <div className="flex justify-center items-center p-4 bg-white/80 absolute -bottom-10 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
-              <div className="flex items-center justify-center">
-                <Image
-                  src="/projects/increase/increaseNotificationLogo.svg"
-                  width={71}
-                  height={71}
-                  alt=""
-                  style={{ borderRadius: 20 }}
-                />
-                <div className="pl-4">
-                  <div className="flex justify-between">
-                    <p className="font-inter text-sm font-semibold">
-                      Pagaste una factura de Luz 💡
+        <Appear>
+          <div className="relative">
+            <Image
+              height={470}
+              width={749}
+              src="/projects/increase/outstandingFunctionalityImage.png"
+              alt=""
+              style={{ borderRadius: isMD ? 0 : 30 }}
+            />
+            <div className="flex justify-center items-center">
+              <div className="flex justify-center items-center p-4 bg-white/80 absolute -bottom-10 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
+                <div className="flex items-center justify-center">
+                  <Image
+                    src="/projects/increase/increaseNotificationLogo.svg"
+                    width={71}
+                    height={71}
+                    alt=""
+                    style={{ borderRadius: 20 }}
+                  />
+                  <div className="pl-4">
+                    <div className="flex justify-between">
+                      <p className="font-inter text-sm font-semibold">
+                        Pagaste una factura de Luz 💡
+                      </p>
+                      <p className="font-inter text-xs text-gray-400">ahora</p>
+                    </div>
+                    <p className="font-inter text-xs">
+                      Se registró el pago de Edesur exitosamente. Por este cobro
+                      vas a recibir $500.00
                     </p>
-                    <p className="font-inter text-xs text-gray-400">ahora</p>
                   </div>
-                  <p className="font-inter text-xs">
-                    Se registró el pago de Edesur exitosamente. Por este cobro
-                    vas a recibir $500.00
-                  </p>
                 </div>
               </div>
             </div>
           </div>
-        </div>
+        </Appear>
       }
       backendStack={{
         icons: ["/techIcons/icRails.svg"],
