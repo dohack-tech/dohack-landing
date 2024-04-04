@@ -25,17 +25,22 @@ export default function TechStack({
   function Stack({ title, content, icons }: StackData) {
     return (
       <div className="flex flex-col items-start mt-20">
-        {icons.map((icon, index) => (
-          <Appear key={`tech-stack-logo-${index}`}>
-            <Image
-              src={icon}
-              width={120}
-              height={120}
-              alt=""
-              key={`tech-icon-${index}`}
-            />
-          </Appear>
-        ))}
+        <div className="flex">
+          {icons.map((icon, index) => (
+            <Appear
+              key={`tech-stack-logo-${index}`}
+              className={index > 0 && "-ml-6"}
+            >
+              <Image
+                src={icon}
+                width={120}
+                height={120}
+                alt=""
+                key={`tech-icon-${index}`}
+              />
+            </Appear>
+          ))}
+        </div>
         <p className="font-firaSansCondensed text-2xl font-extrabold mt-4">
           {title}
         </p>

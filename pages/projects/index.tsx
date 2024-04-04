@@ -51,6 +51,7 @@ export default function Projects() {
               description={t(
                 "The most mobile App fast and safe for trade crypto assets."
               )}
+              href="projects/ccoins"
             >
               <Image
                 {...imageProps}
