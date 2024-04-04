@@ -86,6 +86,7 @@ export default function Projects() {
                 description={t(
                   "Your business will stand out thanks to technology and the use of social networks"
                 )}
+                href="projects/eat-box"
               >
                 <Image
                   {...imageProps}
