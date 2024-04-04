@@ -142,6 +142,7 @@ export default function Projects() {
             description={t(
               "An App to collect your salary advance the moment you need it from your mobile."
             )}
+            href="/projects/maxikash"
           >
             <Image
               {...imageProps}
