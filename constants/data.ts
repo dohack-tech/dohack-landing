@@ -44,7 +44,7 @@ export interface SolutionsData {
 
 export const solutionWeOfferYouData: SolutionsData[] = [
   {
-    title: "App Mobile",
+    title: "Mobile App",
     content:
       "Our experienced team develops user-friendly and feature-rich mobile applications.",
     extraContent:
@@ -57,7 +57,7 @@ export const solutionWeOfferYouData: SolutionsData[] = [
     logo: icMobile,
   },
   {
-    title: "Web Platform",
+    title: "Web",
     content:
       "Unlock the full potential of your online presence with our web development expertise.",
     extraContent:
