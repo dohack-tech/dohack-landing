@@ -31,8 +31,8 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImage={<Image src={SkydropxHero} quality={100} alt="" />}
-      heroImageClass="w-[260px] h-[455px] lg:w-[350px] lg:h-[635px] mb-8 lg:mb-0"
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImage={SkydropxHero}
       outstandingFunctionalityTitle="Integrations with Amazon & Shopify"
       outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.\n\nWe also implemented Hooks for Real-time order updates, streamlining responses and automating processes for better performance and user experience.`}
       outstandingFunctionalityImage={

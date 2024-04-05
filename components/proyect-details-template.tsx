@@ -1,6 +1,6 @@
 import React, { HTMLProps } from "react";
 import Section from "./section";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import ImplementedServices, {
   ImplementedServicesData,
 } from "./sections/proyect-details/implemented-services";
@@ -14,6 +14,7 @@ import TechStack from "./sections/proyect-details/tech-stack";
 import { TechStackData } from "./sections/proyect-details/tech-stack";
 import ButtonLink from "./button-link";
 import { useTranslation } from "react-i18next";
+import Appear from "./appear";
 
 export interface ProyectDetailsData
   extends OutstandingFunctionalityData,
@@ -22,7 +23,7 @@ export interface ProyectDetailsData
   backgroundColor: string;
   projectTitle: string;
   projectContent: React.ReactNode;
-  heroImage: React.ReactNode;
+  heroImage: StaticImageData;
   heroImageClass?: HTMLProps<HTMLElement>["className"];
   showcase: string;
   implementedServices: ImplementedServicesData[];
@@ -58,7 +59,11 @@ export default function ProyectDetailsTemplate({
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
             <div className="lg:order-2 lg:basis-1/2 flex justify-center">
-              <div className={`relative ${heroImageClass}`}>{heroImage}</div>
+              <div className={`relative ${heroImageClass}`}>
+                <Appear>
+                  <Image priority src={heroImage} objectFit="contain" alt="" />
+                </Appear>
+              </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
               <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
@@ -86,6 +91,7 @@ export default function ProyectDetailsTemplate({
         />
         <div className="relative w-[100vw] h-[60vh] md:h-[100vh]">
           <Image
+            priority
             src={showcase}
             layout="fill"
             alt=""

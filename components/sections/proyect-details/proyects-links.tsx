@@ -16,7 +16,7 @@ export default function ProjectLinks({
 }: ProjectLinksData) {
   const { t } = useTranslation();
   return (
-    <div className="flex space-x-2 space-y-2 xl:space-y-0 items-start justify-between md:justify-evenly lg:justify-start mt-14 xl:mt-24">
+    <div className="flex space-x-2 space-y-2 xl:space-y-0 items-start justify-center lg:justify-start mt-14 xl:mt-24">
       {webLink && (
         <ButtonLink
           href={webLink}

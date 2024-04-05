@@ -28,7 +28,7 @@ export default function ImplementedServices({
             className="flex items-center p-8 rounded-full self-start"
             style={{ backgroundColor: color }}
           >
-            <Image src={serviceIcon} width={41} height={41} alt="" />
+            <Image src={serviceIcon} width={41} height={41} alt="" priority />
           </div>
           <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-3xl mt-8">
             {serviceTitle}
@@ -44,7 +44,7 @@ export default function ImplementedServices({
   return (
     <div className="flex flex-col items-center pt-44 pb-8 lg:pb-28 px-4 md:px-14 lg:px-32 w-full">
       <p className="font-firaSansCondensed font-extrabold text-4xl lg:text-5xl text-center">
-        {t("¿What services do we implement in this development?")}
+        {t("Which services were included in this development?")}
       </p>
       <p className="font-inter text-lg text-center my-4">
         {t(
