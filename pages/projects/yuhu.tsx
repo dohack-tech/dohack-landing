@@ -13,14 +13,11 @@ export default function YuhuProjectDetails() {
   return (
     <ProyectDetailsTemplate
       backgroundColor="#00CE80"
-      //TODO: Revisar el titulo
-      projectTitle="Yuhu"
+      projectTitle="YUHU is Empowering the
+Mexican workers"
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
-      //TODO: agregar Links
-      webLink="a"
-      playStoreLink="a"
-      appStoreLink="a"
+      webLink="https://yuhu.mx/"
       implementedServices={[
         {
           serviceIcon: "/icons/icDesign.svg",
@@ -35,10 +32,10 @@ export default function YuhuProjectDetails() {
             "We develop simple and cool UI interactions arraund our designs, for every product which needs a web channel for their users. ",
         },
         {
-          serviceIcon: "/icons/icMobileWhite.svg",
-          serviceTitle: "App",
+          serviceIcon: "/icons/icBuild.svg",
+          serviceTitle: "QA Testing",
           serviceContent:
-            "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
+            "Ensuring software quality through deep testing, bug detection, and performance enhancement for reliable, and competitive solutions.",
         },
         {
           serviceIcon: "/icons/icRocket.svg",
@@ -48,25 +45,22 @@ export default function YuhuProjectDetails() {
         },
       ]}
       showcase={"/projects/yuhu/yuhuShowcase.png"}
-      //TODO: Cambiar el contenido
       projectContent={
         <>
           <p className="mt-4">
             {
-              "Discover the next level for your business with Increase Level. Explore 30 training modules for a simple, guided transition to the digital world in key areas such as education, finance and mobile payments. Earn up to 50% commissions by offering services such as virtual recharges, public transport card recharges and payment of services and taxes."
+              "Yuhu helps companies provide more benefits to their employees, which help improve their financial well-being and happiness in the workplace. It does this through various credit products such as YuhuDils, YuhuGift, among others, providing access to capital to every family in an accessible, fast, and above all convenient way."
             }
           </p>
           <p className="mt-4">
             {
-              "Digitize your business from your cell phone, diversify your income and learn in a simple and secure way in the education, finance and mobile payment sectors. Maximize your growth opportunities today with Increase Level."
+              "With the YuhuDils product, employees of companies can access various household appliances and acquire them immediately, but pay for them in installments. It's a solution that can be likened to what is known as Buy Now Pay Later, but adapted to the needs and realities of the Latin American market."
             }
           </p>
         </>
       }
-      //TODO: Cambiar titulo y contenido
-      outstandingFunctionalityTitle="Título para destacar
-funcionalidad"
-      outstandingFunctionalityContent="Your salary advance so that you can receive payment at the moment you need it the most, with a small fee, from the comfort of your mobile device. Choose when and how you want to receive a salary advance in the smartest way, so you have access to your income when you truly need it, without long-term debts."
+      outstandingFunctionalityTitle="Innovating in micro-credit solutions"
+      outstandingFunctionalityContent="Through various products, Yuhu allows its users to access their salary in advance through the purchase of household appliances. The installments for the purchases are deducted directly from the worker's salary, so the user has a transparent experience, being able to access their salary for consumption even before it is credited."
       outstandingFunctionalityImage={
         <Appear>
           <div className="relative">
@@ -91,31 +85,17 @@ funcionalidad"
           </div>
         </Appear>
       }
-      //TODO: Revisar los contenidos
-      backendStack={{
-        icons: [
-          "/techIcons/icRails.svg",
-          "/techIcons/icNode.svg",
-          "/techIcons/icJavascript.svg",
-        ],
-        title: "Backend Tecnologies",
-        content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
-      }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Because their fast development, cross-platform compatibility, and a large community, React was the best choice of technology for this project.",
       }}
       infraestructureStack={{
-        icons: [
-          "/techIcons/icHeroku.svg",
-          "/techIcons/icAmazonWebServices.svg",
-        ],
+        icons: ["/techIcons/icHeroku.svg"],
         title: "Infraestructure",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Heroku provides seamless deployment, scalability, and a rich ecosystem, making it a competitive choice for hosting and managing web applications.",
       }}
     />
   );
