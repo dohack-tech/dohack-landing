@@ -12,14 +12,10 @@ export default function MaxikashProjectDetails() {
   return (
     <ProyectDetailsTemplate
       backgroundColor="#714EFF"
-      //TODO: Revisar el titulo
-      projectTitle="Maxikash"
+      projectTitle="Maxikash is making accesible your motorcicle "
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
-      //TODO: agregar Links
-      webLink="a"
-      playStoreLink="a"
-      appStoreLink="a"
+      webLink="https://www.maxikash.mx/"
       implementedServices={[
         {
           serviceIcon: "/icons/icDesign.svg",
@@ -28,10 +24,10 @@ export default function MaxikashProjectDetails() {
             "Our solutions are also user-centered and we carry visual design as part of our essence, developing world-class interfaces.",
         },
         {
-          serviceIcon: "/icons/icGlobalWhite.svg",
-          serviceTitle: "Web",
+          serviceIcon: "/icons/icRocket.svg",
+          serviceTitle: "Product Direction",
           serviceContent:
-            "We develop simple and cool UI interactions arraund our designs, for every product which needs a web channel for their users. ",
+            "We have seniors product managers, with high experience in develop teams direction. Aligning them to the company vision and strategy.",
         },
         {
           serviceIcon: "/icons/icMobileWhite.svg",
@@ -40,32 +36,29 @@ export default function MaxikashProjectDetails() {
             "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
         },
         {
-          serviceIcon: "/icons/icRocket.svg",
-          serviceTitle: "Product Direction",
+          serviceIcon: "/icons/icBuild.svg",
+          serviceTitle: "Development",
           serviceContent:
-            "We have seniors product managers, with high experience in develop teams direction. Aligning them to the company vision and strategy.",
+            "Our software development process involves agile development cycles, continuous integration, and rigorous testing to ensure high-quality deliverables.",
         },
       ]}
       showcase="/projects/maxikash/maxikashShowcase.png"
-      //TODO: Cambiar el contenido
       projectContent={
         <>
           <p className="mt-4">
             {
-              "Discover the next level for your business with Increase Level. Explore 30 training modules for a simple, guided transition to the digital world in key areas such as education, finance and mobile payments. Earn up to 50% commissions by offering services such as virtual recharges, public transport card recharges and payment of services and taxes."
+              "Maxikash is a digital Micro-Credit solution aimed at financing the dreams of Mexican motorcyclists. It offers a unique service in the market, leveraging technology and innovation to facilitate access to credit for the purchase of their first motorcycle through a quick and secure process that lasts just two minutes."
             }
           </p>
           <p className="mt-4">
             {
-              "Digitize your business from your cell phone, diversify your income and learn in a simple and secure way in the education, finance and mobile payment sectors. Maximize your growth opportunities today with Increase Level."
+              "Through the app we've developed, Maxikash provides transparency to its users regarding the entire credit process, showing them the details of their credit and establishing a close channel of communication with them. This delivers a unique experience in the Mexican micro-credit market."
             }
           </p>
         </>
       }
-      //TODO: Cambiar titulo y contenido
-      outstandingFunctionalityTitle="Título para destacar
-funcionalidad"
-      outstandingFunctionalityContent="Your salary advance so that you can receive payment at the moment you need it the most, with a small fee, from the comfort of your mobile device. Choose when and how you want to receive a salary advance in the smartest way, so you have access to your income when you truly need it, without long-term debts."
+      outstandingFunctionalityTitle="Micro-Credits accessible for all"
+      outstandingFunctionalityContent="Maxikash's solution enables people in Mexico to access their first motorcycle through a digital micro-credit solution, providing users with the option to pay installments that make accessing the product easier. This opens up job opportunities and creates access to various opportunities for these communities."
       outstandingFunctionalityImage={
         <Appear>
           <div className="relative">
@@ -113,13 +106,13 @@ funcionalidad"
         ],
         title: "Backend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract.",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project",
       }}
       infraestructureStack={{
         icons: [
@@ -128,7 +121,7 @@ funcionalidad"
         ],
         title: "Infraestructure",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Heroku for MVP testing and validating process due to its easy deploying and manageability mechanisms. Later on migrated API hosting to AWS ECS as requested by client.",
       }}
     />
   );
