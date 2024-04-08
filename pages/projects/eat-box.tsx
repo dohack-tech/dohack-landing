@@ -13,14 +13,14 @@ export default function EatBoxProjectDetails() {
   return (
     <ProyectDetailsTemplate
       backgroundColor="#2338D9"
-      //TODO: Revisar el titulo
       projectTitle="Eat Box"
+      whiteTitle
       heroImage={hero}
       heroImageClass="w-[160px] lg:w-[300px] mb-8 lg:ml-20"
       //TODO: agregar Links
-      webLink="a"
-      playStoreLink="a"
-      appStoreLink="a"
+      // webLink="a"
+      // playStoreLink="a"
+      // appStoreLink="a"
       implementedServices={[
         {
           serviceIcon: "/icons/icDesign.svg",
@@ -29,44 +29,46 @@ export default function EatBoxProjectDetails() {
             "Our solutions are also user-centered and we carry visual design as part of our essence, developing world-class interfaces.",
         },
         {
-          serviceIcon: "/icons/icGlobalWhite.svg",
-          serviceTitle: "Web",
-          serviceContent:
-            "We develop simple and cool UI interactions arraund our designs, for every product which needs a web channel for their users. ",
-        },
-        {
           serviceIcon: "/icons/icMobileWhite.svg",
           serviceTitle: "App",
           serviceContent:
             "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
         },
         {
+          serviceIcon: "/icons/icBuild.svg",
+          serviceTitle: "QA Testing",
+          serviceContent:
+            "Ensuring software quality through deep testing, bug detection, and performance enhancement for reliable, and competitive solutions.",
+        },
+        {
           serviceIcon: "/icons/icRocket.svg",
           serviceTitle: "Product Direction",
           serviceContent:
-            "We have seniors product managers, with high experience in develop teams direction. Aligning them to the company vision and strategy.",
+            "Directed product strategies to ensure they align with market needs and technological advancements, paving the way for groundbreaking software solutions.",
         },
       ]}
       showcase={"/projects/eatbox/eatboxShowcase.png"}
-      //TODO: Cambiar el contenido
       projectContent={
-        <>
+        <div className="text-white">
           <p className="mt-4">
             {
-              "Discover the next level for your business with Increase Level. Explore 30 training modules for a simple, guided transition to the digital world in key areas such as education, finance and mobile payments. Earn up to 50% commissions by offering services such as virtual recharges, public transport card recharges and payment of services and taxes."
+              "Introducing the Eatbox mobile app, your gateway to an exceptional culinary experience delivered straight to your doorstep. The team behind Eatbox has dedicated years to perfecting their craft, now bringing the same delightful flavors enjoyed at events directly to your home."
             }
           </p>
           <p className="mt-4">
             {
-              "Digitize your business from your cell phone, diversify your income and learn in a simple and secure way in the education, finance and mobile payment sectors. Maximize your growth opportunities today with Increase Level."
+              "Whether it's a festive gathering or a momentous occasion, they specialize in crafting unforgettable experiences. Their commitment to culinary excellence drives them to constantly explore new ingredients, cooking techniques, and innovative ideas to ensure each box is a unique culinary masterpiece."
             }
           </p>
-        </>
+          <p className="mt-4">
+            {
+              "Discover the app today and embark on an extraordinary gastronomic journey – a banquet in a box, ready to be savored!"
+            }
+          </p>
+        </div>
       }
-      //TODO: Cambiar titulo y contenido
-      outstandingFunctionalityTitle="Título para destacar
-funcionalidad"
-      outstandingFunctionalityContent="Your salary advance so that you can receive payment at the moment you need it the most, with a small fee, from the comfort of your mobile device. Choose when and how you want to receive a salary advance in the smartest way, so you have access to your income when you truly need it, without long-term debts."
+      outstandingFunctionalityTitle="Custom Integration"
+      outstandingFunctionalityContent="We excel in seamlessly integrating our solutions with clients' custom systems, ensuring a cohesive and integrated app experience. Through great planning and collaboration, we synchronize our technology with existing frameworks, enabling smooth data exchange and functionality alignment. "
       outstandingFunctionalityImage={
         <Appear>
           <div className="relative">
@@ -91,22 +93,17 @@ funcionalidad"
           </div>
         </Appear>
       }
-      //TODO: Revisar los contenidos
       backendStack={{
-        icons: [
-          "/techIcons/icRails.svg",
-          "/techIcons/icNode.svg",
-          "/techIcons/icJavascript.svg",
-        ],
+        icons: ["/techIcons/icRails.svg"],
         title: "Backend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "API built in Ruby on Rails. Time and cost effective framework great for MVP development, quick iterations and product scaling.",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project",
       }}
       infraestructureStack={{
         icons: [
@@ -115,7 +112,7 @@ funcionalidad"
         ],
         title: "Infraestructure",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Heroku provides seamless deployment, scalability, and a rich ecosystem, making it a competitive choice for hosting and managing web applications.",
       }}
     />
   );
