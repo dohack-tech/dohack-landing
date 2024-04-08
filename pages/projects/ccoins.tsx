@@ -11,6 +11,7 @@ export default function CcoinsProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/pzo"
       backgroundColor="#4F9600"
       projectTitle="CCoins"
       heroImage={hero}

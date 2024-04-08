@@ -12,6 +12,7 @@ export default function IncreaseProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/tiendapp"
       backgroundColor="#FB8014"
       projectTitle="Increase: Level"
       heroImage={hero}

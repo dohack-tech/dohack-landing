@@ -11,6 +11,7 @@ export default function MaxikashProjectDetails() {
   const isMD = useMediaQuery("(max-width: 768px)");
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/yuhu"
       backgroundColor="#714EFF"
       projectTitle="Maxikash is making accesible your motorcicle "
       heroImage={hero}
@@ -97,7 +98,6 @@ export default function MaxikashProjectDetails() {
           </div>
         </Appear>
       }
-      //TODO: Revisar los contenidos
       backendStack={{
         icons: [
           "/techIcons/icRails.svg",

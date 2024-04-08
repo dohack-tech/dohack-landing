@@ -11,6 +11,7 @@ export default function PzoProjectDetails() {
 
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/maxikash"
       backgroundColor="#DC5063"
       projectTitle="Fullfilment by Skydropx"
       webLink="https://www.skydropx.com/"

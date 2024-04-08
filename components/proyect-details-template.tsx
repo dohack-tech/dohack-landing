@@ -56,7 +56,7 @@ export default function ProyectDetailsTemplate({
     <Section fullWidth className="flex py-0" containerClassName="w-full py-0">
       <>
         <div
-          className="flex flex-col items-center pt-36 pb-8 lg:pb-44 w-full px-4 md:px-14 lg:px-32"
+          className="flex flex-col items-center pt-36 pb-8 xl:h-screen xl:justify-center w-full px-4 md:px-14 lg:px-32"
           style={{ backgroundColor }}
         >
           <div className="flex flex-col items-center lg:flex-row w-full">

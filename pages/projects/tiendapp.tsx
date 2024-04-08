@@ -11,6 +11,7 @@ export default function TiendappProjectDetails() {
 
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/skydropx"
       backgroundColor="#FFD700"
       projectTitle="Tiendapp converts any ecommerce into an app"
       //TODO: agregar links
@@ -38,7 +39,11 @@ export default function TiendappProjectDetails() {
       outstandingFunctionalityContent={`The platform offers significant improvements in engagement compared to web ecommerce. With the solution always accessible in users' pockets, you can send them notifications, launch engagement campaigns, and provide a better purchasing experience for your products or services.`}
       outstandingFunctionalityImage={
         <div>
-          <Image src={TiendappFunctionality} alt="" />
+          <Image
+            src={TiendappFunctionality}
+            alt=""
+            style={{ borderRadius: 30 }}
+          />
           <div className="flex justify-center items-center">
             <div className="-mt-8 z-20 flex justify-center items-center p-4 bg-white/80 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
               <div className="flex items-center justify-center">

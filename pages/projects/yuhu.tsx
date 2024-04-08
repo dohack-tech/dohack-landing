@@ -12,6 +12,7 @@ export default function YuhuProjectDetails() {
   const isSM = useMediaQuery("(max-width: 768px)");
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/ccoins"
       backgroundColor="#00CE80"
       projectTitle="YUHU is Empowering the
 Mexican workers"

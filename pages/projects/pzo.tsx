@@ -11,6 +11,7 @@ export default function PzoProjectDetails() {
 
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/increase-level"
       backgroundColor="#7B89F0"
       projectTitle="¡Con PZO siempre llegas!"
       showcase={
