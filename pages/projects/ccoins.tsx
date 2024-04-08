@@ -12,60 +12,54 @@ export default function CcoinsProjectDetails() {
   return (
     <ProyectDetailsTemplate
       backgroundColor="#4F9600"
-      //TODO: Revisar el titulo
       projectTitle="CCoins"
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
-      //TODO: agregar Links
-      webLink="a"
-      playStoreLink="a"
-      appStoreLink="a"
+      webLink="https://ccoins.io/es/"
       implementedServices={[
         {
           serviceIcon: "/icons/icDesign.svg",
           serviceTitle: "UX Design",
           serviceContent:
-            "Our solutions are also user-centered and we carry visual design as part of our essence, developing world-class interfaces.",
+            "Designing user interfaces that are intuitive and user experiences that flow seamlessly, prioritizing usability, accessibility, and user satisfaction.",
         },
         {
           serviceIcon: "/icons/icGlobalWhite.svg",
-          serviceTitle: "Web",
+          serviceTitle: "Developement",
           serviceContent:
-            "We develop simple and cool UI interactions arraund our designs, for every product which needs a web channel for their users. ",
+            "Tailoring software for mobile and web, meeting specific business needs with top-tier development standards.",
         },
         {
-          serviceIcon: "/icons/icMobileWhite.svg",
-          serviceTitle: "App",
+          serviceIcon: "/icons/icBuild.svg",
+          serviceTitle: "QA Testing",
           serviceContent:
-            "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
+            "Ensuring software quality through deep testing, bug detection, and performance enhancement for reliable, and competitive solutions.",
         },
         {
           serviceIcon: "/icons/icRocket.svg",
           serviceTitle: "Product Direction",
           serviceContent:
-            "We have seniors product managers, with high experience in develop teams direction. Aligning them to the company vision and strategy.",
+            "Directing product strategy and vision to synchronize with market demands and business objectives, delivering successful outcomes that exceeds expectations.",
         },
       ]}
       showcase="/projects/ccoins/ccoinsShowcase.png"
-      //TODO: Cambiar el contenido
       projectContent={
         <>
           <p className="mt-4">
             {
-              "Discover the next level for your business with Increase Level. Explore 30 training modules for a simple, guided transition to the digital world in key areas such as education, finance and mobile payments. Earn up to 50% commissions by offering services such as virtual recharges, public transport card recharges and payment of services and taxes."
+              "Your Gateway to the Future of Finance! With a focus on security, simplicity, and innovation, CCoins offers users a seamless experience in navigating the world of cryptocurrency. Its state-of-the-art encryption ensures your investments are safe, while its user-friendly interface makes trading effortless for everyone, from beginners to experts."
             }
           </p>
           <p className="mt-4">
             {
-              "Digitize your business from your cell phone, diversify your income and learn in a simple and secure way in the education, finance and mobile payment sectors. Maximize your growth opportunities today with Increase Level."
+              "With cutting-edge features and a commitment to pushing the boundaries of what's possible in the crypto sphere, CCoins is the platform of choice for those looking to unlock the full potential of digital currency. Don't miss out on the opportunity to be part of something truly revolutionary. Join CCoins today and embark on a journey into the future of finance. Welcome to CCoins, where the future is now."
             }
           </p>
         </>
       }
-      //TODO: Cambiar titulo y contenido
-      outstandingFunctionalityTitle="Título para destacar
-funcionalidad"
-      outstandingFunctionalityContent="Your salary advance so that you can receive payment at the moment you need it the most, with a small fee, from the comfort of your mobile device. Choose when and how you want to receive a salary advance in the smartest way, so you have access to your income when you truly need it, without long-term debts."
+      outstandingFunctionalityTitle="Top-notch Services
+integrations"
+      outstandingFunctionalityContent="Our team adeptly integrated top-notch technologies and services to fortify the security of the crypto platform while prioritizing user experience. This meticulous integration guarantees robust protection against potential threats and vulnerabilities, ensuring seamless user interactions and maintaining trust within the crypto community."
       outstandingFunctionalityImage={
         <Appear>
           <div className="relative">
@@ -104,7 +98,6 @@ funcionalidad"
           </div>
         </Appear>
       }
-      //TODO: Revisar los contenidos
       backendStack={{
         icons: [
           "/techIcons/icRails.svg",
@@ -113,22 +106,19 @@ funcionalidad"
         ],
         title: "Backend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "The platform is build over an architecture of micro-services implemented with Ruby on Rails and NodeJS",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project",
       }}
       infraestructureStack={{
-        icons: [
-          "/techIcons/icHeroku.svg",
-          "/techIcons/icAmazonWebServices.svg",
-        ],
+        icons: ["/techIcons/icHeroku.svg"],
         title: "Infraestructure",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract. ",
+          "Heroku provides seamless deployment, scalability, and a rich ecosystem, making it a competitive choice for hosting and managing web applications.",
       }}
     />
   );
