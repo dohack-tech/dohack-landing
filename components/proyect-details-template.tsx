@@ -28,6 +28,7 @@ export interface ProyectDetailsData
   showcase: string;
   implementedServices: ImplementedServicesData[];
   nextProject?: string;
+  whiteTitle?: boolean;
 }
 
 export default function ProyectDetailsTemplate({
@@ -48,6 +49,7 @@ export default function ProyectDetailsTemplate({
   playStoreLink,
   appStoreLink,
   implementedServices,
+  whiteTitle,
 }: ProyectDetailsData) {
   const { t } = useTranslation();
   return (
@@ -66,7 +68,11 @@ export default function ProyectDetailsTemplate({
               </div>
             </div>
             <div className="lg:order-1 lg:basis-1/2">
-              <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
+              <p
+                className={`font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start ${
+                  whiteTitle && "text-white"
+                }`}
+              >
                 {projectTitle}
               </p>
               <div className="font-inter text-lg mt-4 text-center lg:text-start">
