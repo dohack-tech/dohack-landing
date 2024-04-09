@@ -25,13 +25,13 @@ export default function NavLinks({
         className={`mt-8 md:mt-0 flex flex-wrap flex-row md:space-x-1 lg:space-x-4 ${className} `}
         {...props}
       >
-        {/* <NavLink light={light} href="/about-us">
-          <text className="font-inter font-normal text-sm">
+        <NavLink light={light} href="/digital-studios">
+          <text className="font-inter font-normal text-xs">
             {t("Digital Studios")}
           </text>
         </NavLink>
 
-        <NavLink light={light} href="/about-us">
+        {/* <NavLink light={light} href="/about-us">
           <text className="font-inter font-normal text-sm">
             {t("Projects")}
           </text>
