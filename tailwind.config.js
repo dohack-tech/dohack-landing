@@ -11,6 +11,7 @@ module.exports = {
         "purple-dohack": "#7A73FF",
         "green-dohack": "#7CDD5F",
         "green-dark": "#1E4F1E",
+        "green-darker": "#052205",
         brown: "#320707",
         pink: "#FAA9CB",
         pink_02: "#FFD7EF",
