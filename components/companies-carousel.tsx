@@ -1,7 +1,9 @@
 import Image from "next/image";
 import React, { useRef } from "react";
-import { useTranslation } from "react-i18next";
 import { Swiper, SwiperSlide } from "swiper/react";
+
+import icArrowLeft from "../public/icons/icArrowLeft.svg";
+import icArrowRight from "../public/icons/icArrowRight.svg";
 
 import { companies } from "../constants/data";
 import "swiper/css";
@@ -10,8 +12,6 @@ import CompaniesCard from "./companies-card";
 import { EffectCreative } from "swiper/modules";
 
 export default function CompaniesCarousel() {
-  const { t } = useTranslation("companiesCarousel");
-
   const swiperRef = useRef<any>();
 
   return (
@@ -50,28 +50,18 @@ export default function CompaniesCarousel() {
         ))}
       </Swiper>
       <div className="flex flex-col mr-20 w-full h-full items-center justify-center mb-10 mx-4 lg:mb-0 pr-[12%]">
-        <div className="mt-6">
+        <div className="mt-4">
           <button
             onClick={() => swiperRef.current.slidePrev()}
             className="inline-grid p-2 rounded-full bg-gray_02 mr-4 hover:bg-gray_03"
           >
-            <Image
-              src={"/icons/icArrowLeft.svg"}
-              alt="prevButton"
-              width={35}
-              height={35}
-            />
+            <Image src={icArrowLeft} alt="prevButton" width={35} height={35} />
           </button>
           <button
             onClick={() => swiperRef.current.slideNext()}
             className="inline-grid p-2 rounded-full bg-gray_02 hover:bg-gray_03"
           >
-            <Image
-              src={"/icons/icArrowRight.svg"}
-              alt="nextButton"
-              width={35}
-              height={35}
-            />
+            <Image src={icArrowRight} alt="nextButton" width={35} height={35} />
           </button>
         </div>
       </div>

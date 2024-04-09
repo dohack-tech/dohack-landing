@@ -35,6 +35,7 @@ export default function SolutionsCarousel() {
                 <Image
                   src={"/icons/icArrowLeft.svg"}
                   alt="prevButton"
+                  priority
                   width={35}
                   height={35}
                 />
@@ -46,6 +47,7 @@ export default function SolutionsCarousel() {
                 <Image
                   src={"/icons/icArrowRight.svg"}
                   alt="nextButton"
+                  priority
                   width={35}
                   height={35}
                 />

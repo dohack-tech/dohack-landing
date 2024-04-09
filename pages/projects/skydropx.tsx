@@ -1,0 +1,100 @@
+import React from "react";
+import Image from "next/image";
+import ProyectDetailsTemplate from "../../components/proyect-details-template";
+import useMediaQuery from "../../components/useMediaQuery";
+import Layout from "../../components/layout";
+import SkydropxLogo from "../../public/projects/skydropx/skydropxLogo.png";
+import SkydropxHero from "../../public/projects/skydropx/skydropxHero.png";
+import SkydropxFunctionality from "../../public/projects/skydropx/skydropxFunctionality.png";
+export default function PzoProjectDetails() {
+  const isMD = useMediaQuery("(max-width: 768px)");
+
+  return (
+    <ProyectDetailsTemplate
+      backgroundColor="#DC5063"
+      projectTitle="Fullfilment by Skydropx"
+      webLink="https://www.skydropx.com/"
+      showcase="/projects/skydropx/skydropxNotebook.png"
+      projectContent={
+        <>
+          <p className="mt-4">
+            Alleviating the burdens of storage, picking, packing, and shipping
+            for businesses. Skydropx handles logistics from end to end, offering
+            a seamless shipping experience without increasing operational costs.
+          </p>
+          <p className="mt-4">
+            Our collaboration with Skydropx centered on enhancing their
+            technological stack, with a focus on backend development and the
+            integration of new marketplaces. We also undertook the redesign of
+            their back office system, streamlining operations and making it more
+            user-friendly for internal stakeholders.
+          </p>
+        </>
+      }
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImage={SkydropxHero}
+      outstandingFunctionalityTitle="Integrations with Amazon & Shopify"
+      outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.\n\nWe also implemented Hooks for Real-time order updates, streamlining responses and automating processes for better performance and user experience.`}
+      outstandingFunctionalityImage={
+        <div>
+          <Image src={SkydropxFunctionality} alt="" />
+          <div className="flex justify-center items-center">
+            <div className="-mt-8 z-20 flex justify-center items-center p-4 bg-white/80 rounded-3xl shadow-xl mx-1 md:mx-14 lg:mx-16">
+              <div className="flex items-center justify-center">
+                <Image
+                  src={SkydropxLogo}
+                  alt="Skydropx"
+                  style={{ borderRadius: 20 }}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+      implementedServices={[
+        {
+          serviceIcon: "/icons/icDesign.svg",
+          serviceTitle: "Marketplace Integrations",
+          serviceContent:
+            "Seamless connections between Fullfilment and major platforms like Amazon, MercadoLibre, and Shopify, optimizing order tracking and information aggregation.",
+        },
+        {
+          serviceIcon: "/icons/icGlobalWhite.svg",
+          serviceTitle: "Web Development",
+          serviceContent:
+            "Developed comprehensive backoffice administrator web interfaces for efficient order tracking and management, enhancing operational efficiency and employee productivity.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icMobileWhite.svg",
+          serviceTitle: "Backend Development",
+          serviceContent:
+            "Engineered robust systems in Ruby on Rails, communicating company's products for seamless operations and data management.",
+        },
+        ,
+        {
+          serviceIcon: "/icons/icRocket.svg",
+          serviceTitle: "Product Direction",
+          serviceContent:
+            "Guided product strategies, ensuring alignment with market demands and technological trends for innovative software solutions.",
+        },
+      ]}
+      backendStack={{
+        title: "Backend Tecnologies",
+        content:
+          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding",
+        icons: ["/techIcons/icRails.svg"],
+      }}
+      infraestructureStack={{
+        title: "Infraestructure",
+        content:
+          "We enojy Heroku because of its Cloud platform for deploying, managing, and scaling applications effortlessly, offering seamless integration with various programming languages and frameworks.",
+        icons: ["/techIcons/icHeroku.svg"],
+      }}
+    />
+  );
+}
+
+PzoProjectDetails.getLayout = function getLayout(page: React.ReactNode) {
+  return <Layout>{page}</Layout>;
+};

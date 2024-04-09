@@ -4,6 +4,8 @@ import ButtonLink from "./button-link";
 import SocialMediaButton from "./social-media-button";
 import useMediaQuery from "./useMediaQuery";
 
+import apolloVector from "../public/apolloVector.svg";
+
 const socialMediaItems = [
   {
     linkHref: "https://www.instagram.com/dohack.tech/",
@@ -72,20 +74,17 @@ export default function Footer() {
         href="/lets-work-together"
         className={`bg-white hover:bg-green-dark hover:text-white py-3 text-xs ${className}`}
       >
-        {t("Contact Us")}​
+        {t("Contact Us")}
       </ButtonLink>
     );
   }
 
   return (
-    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-32 mb-4 md:mb-10 mx-4 md:mx-14 lg:mx-32 rounded-[50px]">
-      <div className="flex flex-col md:flex-row items-start md:items-end mb-12 md:mb-20 h-full">
-        <Image
-          alt="Apollo"
-          src="/apolloVector.svg"
-          width={isSM ? 186 : 298}
-          height={isSM ? 270 : 400}
-        />
+    <footer className="bg-green-dohack text-black flex-1 flex-col p-6 md:px-20 md:pt-28 mb-4 md:mb-10 mx-4 md:mx-14 lg:mx-32 rounded-[50px]">
+      <div className="flex flex-col md:flex-row items-start md:items-end mb-12 h-full">
+        <div className="relative mt-8 md:mt-6 w-[186px] md:w-[298px] h-[270px] md:h-[301px]">
+          <Image alt="Apollo" src={apolloVector} layout="fill" />
+        </div>
         <div className="flex flex-col w-full md:ml-4">
           <div className="font-firaSansCondensed font-extrabold  mt-4">
             <p className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl">
