@@ -78,9 +78,9 @@ export default function FintechStudios() {
         </div>
         <ButtonLink
           href="/projects"
-          className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-300 self-start"
+          className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-200 self-start"
         >
-          <p className="p-3">View Projects</p>
+          <p className="px-2 py-1">View Projects</p>
         </ButtonLink>
       </div>
       <div className="hidden xl:block xl:ml-32">
