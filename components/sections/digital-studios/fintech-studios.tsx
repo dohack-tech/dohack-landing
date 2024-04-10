@@ -5,6 +5,7 @@ import Section from "../../section";
 import SectionImage from "../../../public/digitalStudios/fintechStudioSectionImage.png";
 import Appear from "../../appear";
 import ButtonLink from "../../button-link";
+import { Element } from "react-scroll";
 
 const LIST_DATA = [
   {
@@ -53,44 +54,46 @@ export default function FintechStudios() {
   }
 
   return (
-    <Section
-      fullWidth
-      className="bg-green-dark"
-      containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen mx-4 md:mx-14 lg:mx-32"
-    >
-      <div className="flex flex-col justify-between w-full">
-        <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
-          Fintech studios
-        </p>
-        <p className="font-inter text-sm xl:text-lg mb-4">
-          We cover knowledge from a broad vision of the fintech industry. From
-          interchange networks, to the internal complexity of operations between
-          issuers, acquirers and brand networks.
-        </p>
-        <div className="xl:hidden">
-          <Image src={SectionImage} alt="fintechStudioImage" />
-        </div>
+    <Element name="fintech-studios">
+      <Section
+        fullWidth
+        className="bg-green-dark"
+        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen mx-4 md:mx-14 lg:mx-32"
+      >
+        <div className="flex flex-col justify-between w-full">
+          <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
+            Fintech studios
+          </p>
+          <p className="font-inter text-sm xl:text-lg mb-4">
+            We cover knowledge from a broad vision of the fintech industry. From
+            interchange networks, to the internal complexity of operations
+            between issuers, acquirers and brand networks.
+          </p>
+          <div className="xl:hidden">
+            <Image src={SectionImage} alt="fintechStudioImage" />
+          </div>
 
-        <div className="mt-4">
-          {LIST_DATA.map((item, index) => (
-            <ListItem {...item} key={`fintech-studio-list-item-${index}`} />
-          ))}
+          <div className="mt-4">
+            {LIST_DATA.map((item, index) => (
+              <ListItem {...item} key={`fintech-studio-list-item-${index}`} />
+            ))}
+          </div>
+          <ButtonLink
+            href="/projects"
+            className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-200 self-start"
+          >
+            <p className="px-2 py-1">View Projects</p>
+          </ButtonLink>
         </div>
-        <ButtonLink
-          href="/projects"
-          className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-200 self-start"
-        >
-          <p className="px-2 py-1">View Projects</p>
-        </ButtonLink>
-      </div>
-      <div className="hidden xl:block xl:ml-32">
-        <Image
-          src={SectionImage}
-          alt="fintechStudioImage"
-          width={810}
-          height={910}
-        />
-      </div>
-    </Section>
+        <div className="hidden xl:block xl:ml-32">
+          <Image
+            src={SectionImage}
+            alt="fintechStudioImage"
+            width={810}
+            height={910}
+          />
+        </div>
+      </Section>
+    </Element>
   );
 }

@@ -2,7 +2,7 @@ import React from "react";
 import Section from "../../section";
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
-import ButtonLink from "../../button-link";
+import * as Scroll from "react-scroll";
 
 import SectionImage from "../../../public/digitalStudios/bakingProductsImage.png";
 import Appear from "../../appear";
@@ -15,9 +15,10 @@ export default function BakingYourProducts() {
     title: string;
     content: string;
     iconBgColor: string;
+    href: string;
   }
 
-  function Card({ imageSrc, title, content, iconBgColor }: CardData) {
+  function Card({ imageSrc, title, content, iconBgColor, href }: CardData) {
     return (
       <div className="flex flex-col items-start justify-between bg-white px-8 py-14 rounded-3xl xl:basis-1/3 z-10">
         <div className="flex flex-col">
@@ -37,9 +38,11 @@ export default function BakingYourProducts() {
           </p>
           <p className="font-inter text-lg">{content}</p>
         </div>
-        <ButtonLink href="" className="bg-black mt-6">
-          <p className="text-white p-2">{t("View more")}</p>
-        </ButtonLink>
+        <Scroll.Link to={href} spy={true} smooth={true} duration={800}>
+          <div className="inline-block font-inter font-medium text-xs rounded-full px-6 py-3 bg-black cursor-pointer hover:bg-green-dark mt-6 transition-all duration-300">
+            <p className="text-white p-2">{t("View more")}</p>
+          </div>
+        </Scroll.Link>
       </div>
     );
   }
@@ -51,6 +54,7 @@ export default function BakingYourProducts() {
       content:
         "We cover knowledge from a broad vision of the fintech industry. From interchange networks, starting with the relationship of cardholders transacting with merchants, to the internal complexity of operations between issuers, acquirers and brand networks.",
       iconBgColor: "#1E4F1E",
+      href: "fintech-studios",
     },
     {
       title: "Ecommerce",
@@ -58,6 +62,7 @@ export default function BakingYourProducts() {
       content:
         "We focus on the user experience from the moment they come into contact with the products, subsequent purchase and receipt of their order. We carry out integrations with Marketplaces, logistics solutions and payment acquirers.",
       iconBgColor: "#7A73FF",
+      href: "ecommerce-studios",
     },
     {
       title: "Startups",
@@ -65,6 +70,7 @@ export default function BakingYourProducts() {
       content:
         "We have strong experience and expertise that helps founders create exceptional, premium digital products. We understand the main problems of validating an MVP, scaling from the conception of a product idea to a Go-To-Market strategy.",
       iconBgColor: "#FE5E5E",
+      href: "startup-studios",
     },
   ];
 
