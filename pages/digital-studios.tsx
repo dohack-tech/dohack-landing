@@ -3,13 +3,17 @@ import Layout from "../components/layout";
 import BakingYourProducts from "../components/sections/digital-studios/baking-your-products";
 import FintechStudios from "../components/sections/digital-studios/fintech-studios";
 import EcommerceStudios from "../components/sections/digital-studios/ecommerce-studios";
+import StartupStudios from "../components/sections/digital-studios/startups-studios";
 
 export default function DigitalStudios() {
   return (
     <>
       <BakingYourProducts />
-      <FintechStudios />
+      <div className="-mt-16">
+        <FintechStudios />
+      </div>
       <EcommerceStudios />
+      <StartupStudios />
     </>
   );
 }
