@@ -86,7 +86,7 @@ export default function BakingYourProducts() {
         ))}
       </div>
       <Appear className="lg:mx-40 xl:mx-48 2xl:mx-64 lg:-mt-16 mt-10 z-0">
-        <Image src={SectionImage} alt="" />
+        <Image src={SectionImage} alt="" priority />
       </Appear>
     </Section>
   );
