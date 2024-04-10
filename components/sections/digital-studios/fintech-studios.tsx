@@ -62,7 +62,7 @@ export default function FintechStudios() {
         <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
           Fintech studios
         </p>
-        <p className="font-inter text-sm xl:text-xl mb-4">
+        <p className="font-inter text-sm xl:text-lg mb-4">
           We cover knowledge from a broad vision of the fintech industry. From
           interchange networks, to the internal complexity of operations between
           issuers, acquirers and brand networks.
