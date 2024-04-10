@@ -16,7 +16,11 @@ import tiendapp from "../../public/portfolio/tiendapp.png";
 import yuhu from "../../public/portfolio/yuhu.png";
 import useMediaQuery from "../../components/useMediaQuery";
 
-export default function Projects() {
+export default function Projects({
+  isFullComponent = true,
+}: {
+  isFullComponent?: boolean;
+}) {
   const { t } = useTranslation("projects");
   const isSM = useMediaQuery("(max-width: 640px)");
 
@@ -170,40 +174,42 @@ export default function Projects() {
             />
           </ProjectContainer>
         </div>
-        <div className="flex flex-col md:flex-row">
-          <ProjectContainer
-            name="Increase Card"
-            className="md:w-2/3"
-            boxClassName="bg-[#0070BA] border-[#0070BA] h-[60vh] md:h-[370px]"
-            description={t(
-              "All-in-one platform for your payments. Improvement of payments and management of each merchant."
-            )}
-          >
-            <Image
-              {...imageProps}
-              alt="Increase Card screenshots"
-              src={increaseCard}
-              objectPosition={isSM ? "right top" : "left top"}
-              objectFit="cover"
-              layout="fill"
-            />
-          </ProjectContainer>
-          <div className="flex flex-col md:w-1/3 pl-10 pt-10">
-            <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
-              {t("Let's\nWork\nTogether!")}
-            </h3>
-            <p className="text-base pr-4">
-              {t(
-                "Connect with our global team,regarding an upcoming project or transformation need."
+        {isFullComponent && (
+          <div className="flex flex-col md:flex-row">
+            <ProjectContainer
+              name="Increase Card"
+              className="md:w-2/3"
+              boxClassName="bg-[#0070BA] border-[#0070BA] h-[60vh] md:h-[370px]"
+              description={t(
+                "All-in-one platform for your payments. Improvement of payments and management of each merchant."
               )}
-            </p>
-            <Link href="/lets-work-together">
-              <a className="mt-auto ml-auto py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
-                {t("Contact us")}
-              </a>
-            </Link>
+            >
+              <Image
+                {...imageProps}
+                alt="Increase Card screenshots"
+                src={increaseCard}
+                objectPosition={isSM ? "right top" : "left top"}
+                objectFit="cover"
+                layout="fill"
+              />
+            </ProjectContainer>
+            <div className="flex flex-col md:w-1/3 pl-10 pt-10">
+              <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
+                {t("Let's\nWork\nTogether!")}
+              </h3>
+              <p className="text-base pr-4">
+                {t(
+                  "Connect with our global team,regarding an upcoming project or transformation need."
+                )}
+              </p>
+              <Link href="/lets-work-together">
+                <a className="mt-auto ml-auto py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
+                  {t("Contact us")}
+                </a>
+              </Link>
+            </div>
           </div>
-        </div>
+        )}
       </Section>
     </>
   );

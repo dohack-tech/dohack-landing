@@ -4,6 +4,7 @@ import BakingYourProducts from "../components/sections/digital-studios/baking-yo
 import FintechStudios from "../components/sections/digital-studios/fintech-studios";
 import EcommerceStudios from "../components/sections/digital-studios/ecommerce-studios";
 import StartupStudios from "../components/sections/digital-studios/startups-studios";
+import Projects from "./projects";
 
 export default function DigitalStudios() {
   return (
@@ -14,6 +15,9 @@ export default function DigitalStudios() {
       </div>
       <EcommerceStudios />
       <StartupStudios />
+      <div className="mb-32">
+        <Projects isFullComponent={false} />
+      </div>
     </>
   );
 }
