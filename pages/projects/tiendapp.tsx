@@ -1,21 +1,17 @@
 import React from "react";
 import Image from "next/image";
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
-import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
 import TiendappLogo from "../../public/projects/tiendapp/tiendappLogo.png";
 import TiendappHero from "../../public/projects/tiendapp/tiendappTitleImage.png";
 import TiendappFunctionality from "../../public/projects/tiendapp/tiendappFunctionality.png";
 export default function TiendappProjectDetails() {
-  const isMD = useMediaQuery("(max-width: 768px)");
-
   return (
     <ProyectDetailsTemplate
       nextProject="/projects/skydropx"
       backgroundColor="#FFD700"
       projectTitle="Tiendapp converts any ecommerce into an app"
-      //TODO: agregar links
-      //webLink="https://www.skydropx.com/"
+      appStoreLink="https://apps.apple.com/ar/app/eatbox/id6451046733"
       showcase="/projects/tiendapp/tiendappShowcase.png"
       projectContent={
         <>

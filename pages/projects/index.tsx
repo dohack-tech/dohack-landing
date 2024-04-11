@@ -49,7 +49,7 @@ export default function Projects() {
               boxClassName="bg-[#2B4005] border-[#2B4005] h-[60vh] md:h-[370px]"
               name="Ccoins"
               description={t(
-                "The most mobile App fast and safe for trade crypto assets."
+                "The fastest and safest mobile app for trading crypto assets. Join the safest P2P cryptocurrency network in the market. Ccoins is more than just a Bitcoin trading platform. It's fast, easy, and secure."
               )}
               href="projects/ccoins"
             >
@@ -67,7 +67,7 @@ export default function Projects() {
                 name="Increase Level"
                 boxClassName="bg-[#FB8014] border-[#FB8014] h-[60vh] md:h-[650px]"
                 description={t(
-                  "Your business will stand out thanks to technology and the use of social networks"
+                  "Your business will stand out thanks to  technology tools and financial  education."
                 )}
                 href="projects/increase-level"
               >
@@ -84,7 +84,7 @@ export default function Projects() {
                 name="Tiendapp"
                 boxClassName="bg-[#000000] border-[#000000] h-[60vh] md:h-[650px]"
                 description={t(
-                  "Your business will stand out thanks to technology and the use of social networks"
+                  "Increase your store's sales with a powerful mobile app for product distribution."
                 )}
                 href="projects/tiendapp"
               >
@@ -103,7 +103,7 @@ export default function Projects() {
               name="PZO"
               boxClassName="bg-[#6878EE] border-[#6878EE] h-[60vh] md:h-[540px]"
               description={t(
-                "An App to collect your salary advance the moment you need it from your mobile."
+                "An app to receive your salary advance when you need it, directly from your mobile device."
               )}
               href="projects/pzo"
             >
@@ -121,7 +121,7 @@ export default function Projects() {
               boxClassName="bg-[#E31B0C] border-[#E31B0C] h-[60vh] md:h-[442px]"
               href="/projects/skydropx"
               description={t(
-                "Redesigning e-commerce distribution Systems Made by us."
+                "Revolutionizing e-commerce distribution systems and enhancing fulfillment capabilities"
               )}
             >
               <Image
@@ -137,11 +137,11 @@ export default function Projects() {
         </div>
         <div className="flex flex-1 flex-col md:flex-row">
           <ProjectContainer
-            name="Motos México"
+            name="Maxikash"
             className="md:w-1/3"
             boxClassName="bg-[#714EFF] border-[#714EFF] h-[60vh] md:h-[370px]"
             description={t(
-              "An App to collect your salary advance the moment you need it from your mobile."
+              "Realize the dream of accessing your first motorcycle with Maxikash's microcredit solution."
             )}
             href="/projects/maxikash"
           >
@@ -160,7 +160,7 @@ export default function Projects() {
             className="md:w-2/3"
             boxClassName="bg-[#0B773B] border-[#0B773B] h-[60vh] md:h-[370px]"
             description={t(
-              "Your business will stand out thanks to technology and the use of social networks"
+              "Empower your employees with the latest solution for microcredits for appliances and corporate benefits. Enhance loyalty and provide financial options for your employees with this solution."
             )}
             href="projects/yuhu"
           >

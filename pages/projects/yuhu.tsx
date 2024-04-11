@@ -14,8 +14,7 @@ export default function YuhuProjectDetails() {
     <ProyectDetailsTemplate
       nextProject="/projects/ccoins"
       backgroundColor="#00CE80"
-      projectTitle="YUHU is Empowering the
-Mexican workers"
+      projectTitle="YUHU is Empowering the Mexican workers"
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
       webLink="https://yuhu.mx/"

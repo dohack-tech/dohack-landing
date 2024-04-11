@@ -13,7 +13,7 @@ export default function CcoinsProjectDetails() {
     <ProyectDetailsTemplate
       nextProject="/projects/pzo"
       backgroundColor="#4F9600"
-      projectTitle="CCoins"
+      projectTitle="CCoins Is All-in-One Cryptocurrency Market"
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
       webLink="https://ccoins.io/es/"

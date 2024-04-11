@@ -14,7 +14,7 @@ export default function IncreaseProjectDetails() {
     <ProyectDetailsTemplate
       nextProject="/projects/tiendapp"
       backgroundColor="#FB8014"
-      projectTitle="Increase: Level"
+      projectTitle="Increase Level makes fintech accessible for remote communities."
       heroImage={hero}
       heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
       webLink="https://increase.app/"

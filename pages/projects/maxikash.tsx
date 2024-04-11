@@ -99,14 +99,10 @@ export default function MaxikashProjectDetails() {
         </Appear>
       }
       backendStack={{
-        icons: [
-          "/techIcons/icRails.svg",
-          "/techIcons/icNode.svg",
-          "/techIcons/icJavascript.svg",
-        ],
+        icons: ["/techIcons/icJava.svg", ,],
         title: "Backend Tecnologies",
         content:
-          "Automate your processes, transactions and agreements while improving security and reducing costs with a smart contract.",
+          "Due to its platform independence, robust libraries like Spring and Hibernate, and strong security features, Java was the perfect technology for the project.",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],

@@ -1,19 +1,16 @@
 import React from "react";
 import Image from "next/image";
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
-import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
 import SkydropxLogo from "../../public/projects/skydropx/skydropxLogo.png";
 import SkydropxHero from "../../public/projects/skydropx/skydropxHero.png";
 import SkydropxFunctionality from "../../public/projects/skydropx/skydropxFunctionality.png";
 export default function PzoProjectDetails() {
-  const isMD = useMediaQuery("(max-width: 768px)");
-
   return (
     <ProyectDetailsTemplate
       nextProject="/projects/maxikash"
       backgroundColor="#DC5063"
-      projectTitle="Fullfilment by Skydropx"
+      projectTitle="Skydropx enhances the fulfillment management "
       webLink="https://www.skydropx.com/"
       showcase="/projects/skydropx/skydropxNotebook.png"
       projectContent={
