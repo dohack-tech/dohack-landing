@@ -56,15 +56,14 @@ export default function FintechStudios() {
   return (
     <Element name="fintech-studios">
       <Section
-        fullWidth
         className="bg-green-dark"
-        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen mx-4 md:mx-14 lg:mx-32"
+        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
-          <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
+          <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
             Fintech studios
           </p>
-          <p className="font-inter text-sm xl:text-lg mb-4">
+          <p className="font-inter text-base mb-4">
             We cover knowledge from a broad vision of the fintech industry. From
             interchange networks, to the internal complexity of operations
             between issuers, acquirers and brand networks.
@@ -80,12 +79,12 @@ export default function FintechStudios() {
           </div>
           <ButtonLink
             href="/projects"
-            className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-200 self-start"
+            className="bg-black transition-all hover:bg-green-dohack hover:text-black hover:scale-110 duration-200 self-start"
           >
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32">
+        <div className="hidden xl:block xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"

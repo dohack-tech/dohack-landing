@@ -56,15 +56,14 @@ export default function StartupStudios() {
   return (
     <Element name="startup-studios">
       <Section
-        fullWidth
         className="bg-green-dark"
-        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen mx-4 md:mx-14 lg:mx-32"
+        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
-          <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
+          <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
             Startups Studios
           </p>
-          <p className="font-inter text-sm xl:text-lg mb-4">
+          <p className="font-inter text-base mb-4">
             {
               "Are you looking for a reliable partner to help you bring your startup idea to life? With strong experience and knowledge helping founders create outstanding, top-rated digital products, we'd be happy to accompany you on your journey. Scaling from the conception of a product idea to a Go-To-Market strategy."
             }
@@ -84,12 +83,12 @@ export default function StartupStudios() {
           </div>
           <ButtonLink
             href="/projects"
-            className="bg-black transition-all hover:bg-green-dohack hover:text-black duration-200 self-start"
+            className="bg-black transition-all hover:bg-green-dohack hover:text-black hover:scale-110 duration-200 self-start"
           >
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32">
+        <div className="hidden xl:block xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"

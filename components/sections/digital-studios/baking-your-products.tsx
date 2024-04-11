@@ -39,7 +39,7 @@ export default function BakingYourProducts() {
           <p className="font-inter text-lg">{content}</p>
         </div>
         <Scroll.Link to={href} spy={true} smooth={true} duration={800}>
-          <div className="inline-block font-inter font-medium text-xs rounded-full px-6 py-3 bg-black cursor-pointer hover:bg-green-dark mt-6 transition-all duration-300">
+          <div className="inline-block font-inter font-medium text-xs rounded-full px-6 py-3 bg-black cursor-pointer hover:bg-green-dark hover:scale-110 mt-6 transition-all duration-300">
             <p className="text-white p-2">{t("View more")}</p>
           </div>
         </Scroll.Link>

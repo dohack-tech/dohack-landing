@@ -64,15 +64,14 @@ export default function EcommerceStudios() {
   return (
     <Element name="ecommerce-studios">
       <Section
-        fullWidth
         className="bg-gray_01"
-        containerClassName="xl:flex-row h-full py-32 lg:py-52 2x:h-screen mx-4 md:mx-14 lg:mx-32"
+        containerClassName="xl:flex-row h-full py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
-          <p className="font-firaSansCondensed font-extrabold text-4xl mb-4">
+          <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
             Ecommerce Studios
           </p>
-          <p className="font-inter text-lg mb-4">
+          <p className="font-inter text-base mb-4">
             Focused on the user experience from the moment they come into
             contact with the products until they receive their order. Unifying
             sales channels on a single platform, allowing the conversion of
@@ -102,12 +101,12 @@ export default function EcommerceStudios() {
           </div>
           <ButtonLink
             href="/projects"
-            className="bg-black transition-all text-white hover:bg-green-dohack hover:text-black duration-200 self-start"
+            className="bg-black transition-all text-white hover:bg-green-dohack hover:text-black hover:scale-110 duration-200 self-start"
           >
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32">
+        <div className="hidden xl:block xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"
