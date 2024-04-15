@@ -49,7 +49,7 @@ export default function Projects() {
               boxClassName="bg-[#2B4005] border-[#2B4005] h-[60vh] md:h-[370px]"
               name="Ccoins"
               description={t(
-                "The fastest and safest mobile app for trading crypto assets. Join the safest P2P cryptocurrency network in the market. Ccoins is more than just a Bitcoin trading platform. It's fast, easy, and secure."
+                "The most mobile App fast and safe for trade crypto assets."
               )}
               href="projects/ccoins"
             >
@@ -192,7 +192,7 @@ export default function Projects() {
               layout="fill"
             />
           </ProjectContainer>
-          <div className="flex flex-col md:w-1/3 pl-10 pt-10">
+          <div className="flex flex-col md:w-1/3 md:pl-10 pt-10">
             <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
               {t("Let's\nWork\nTogether!")}
             </h3>
@@ -202,7 +202,7 @@ export default function Projects() {
               )}
             </p>
             <Link href="/lets-work-together">
-              <a className="mt-auto ml-auto py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
+              <a className="mt-auto ml-auto mb-10 md:mb-0 py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
                 {t("Contact us")}
               </a>
             </Link>
