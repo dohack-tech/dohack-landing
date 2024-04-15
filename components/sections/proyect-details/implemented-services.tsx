@@ -48,7 +48,7 @@ export default function ImplementedServices({
       </p>
       <p className="font-inter text-lg text-center my-4">
         {t(
-          "you support different companies necessities trough our knowledge in different areas of digital product development"
+          "We support different companies necessities trough our knowledge in different areas of digital product development"
         )}
       </p>
       <div className="grid grid-cols-1 md:grid-cols-2  xl:grid-cols-4 gap-4 mt-8">

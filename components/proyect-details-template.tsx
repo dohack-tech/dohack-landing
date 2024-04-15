@@ -69,7 +69,7 @@ export default function ProyectDetailsTemplate({
             </div>
             <div className="lg:order-1 lg:basis-1/2">
               <p
-                className={`font-firaSansCondensed font-extrabold text-6xl text-center lg:text-start ${
+                className={`font-firaSansCondensed font-extrabold text-5xl 2xl:text-6xl text-center lg:text-start ${
                   whiteTitle && "text-white"
                 }`}
               >

@@ -85,13 +85,13 @@ export default function IncreaseProjectDetails() {
                   <div className="pl-4">
                     <div className="flex justify-between">
                       <p className="font-inter text-sm font-semibold">
-                        Pagaste una factura de Luz 💡
+                        You paid an electricity bill.💡
                       </p>
-                      <p className="font-inter text-xs text-gray-400">ahora</p>
+                      <p className="font-inter text-xs text-gray-400">now</p>
                     </div>
                     <p className="font-inter text-xs">
-                      Se registró el pago de Edesur exitosamente. Por este cobro
-                      vas a recibir $500.00
+                      The payment to Edesur was successfully registered. You
+                      will receive $500.00
                     </p>
                   </div>
                 </div>
@@ -104,13 +104,22 @@ export default function IncreaseProjectDetails() {
         icons: ["/techIcons/icRails.svg"],
         title: "Backend Tecnologies",
         content:
-          "API built in Ruby on Rails. Time and cost effective framework great for MVP development, quick iterations and product scaling. ",
+          "API built in Ruby on Rails. Time and cost effective framework great for MVP development, quick iterations and product scaling.",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
           "React Native was the chosen language for developing mobile apps as it allows Engineers to code both Android and iOS apps using the same code.",
+      }}
+      infraestructureStack={{
+        icons: [
+          "/techIcons/icHeroku.svg",
+          "/techIcons/icAmazonWebServices.svg",
+        ],
+        title: "Infraestructure",
+        content:
+          "Heroku for MVP testing and validating process due to its easy deploying and manageability mechanisms. Later on migrated API hosting to AWS EC2 as requested by client.",
       }}
     />
   );

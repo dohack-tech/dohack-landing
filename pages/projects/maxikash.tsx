@@ -13,9 +13,9 @@ export default function MaxikashProjectDetails() {
     <ProyectDetailsTemplate
       nextProject="/projects/yuhu"
       backgroundColor="#714EFF"
-      projectTitle="Maxikash is making accesible your motorcicle "
+      projectTitle="Maxikash Is Making Accesible Your Motorcicle "
       heroImage={hero}
-      heroImageClass="w-[260px] lg:w-[450px] mb-8 lg:ml-20"
+      heroImageClass="w-[220px] lg:w-[290px] mb-8 lg:ml-20"
       webLink="https://www.maxikash.mx/"
       implementedServices={[
         {
@@ -108,7 +108,7 @@ export default function MaxikashProjectDetails() {
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project",
+          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project.",
       }}
       infraestructureStack={{
         icons: [

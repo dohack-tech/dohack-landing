@@ -16,20 +16,18 @@ export default function TiendappProjectDetails() {
       projectContent={
         <>
           <p className="mt-4">
-            Alleviating the burdens of storage, picking, packing, and shipping
-            for businesses. Skydropx handles logistics from end to end, offering
-            a seamless shipping experience without increasing operational costs.
+            Tiendapp offers any ecommerce the opportunity to have its own app,
+            providing a fully customized application in a short time. Benefits
+            include owning an app without requiring a technical team.
           </p>
           <p className="mt-4">
-            Our collaboration with Skydropx centered on enhancing their
-            technological stack, with a focus on backend development and the
-            integration of new marketplaces. We also undertook the redesign of
-            their back office system, streamlining operations and making it more
-            user-friendly for internal stakeholders.
+            {
+              "E-commerce mobile apps have a 300% higher conversion rate than web e-commerce platforms, improving the brand's perception among users. With Tiendapp, e-commerces can enhance their sales through digital channels, achieving higher conversion rates and increased user engagement."
+            }
           </p>
         </>
       }
-      heroImageClass="w-[260px] lg:w-[400px] mb-8 lg:mb-0"
+      heroImageClass="w-[280px] lg:w-[550px] mb-8 lg:mb-0"
       heroImage={TiendappHero}
       outstandingFunctionalityTitle="Tiendapp rockets engagement"
       outstandingFunctionalityContent={`The platform offers significant improvements in engagement compared to web ecommerce. With the solution always accessible in users' pockets, you can send them notifications, launch engagement campaigns, and provide a better purchasing experience for your products or services.`}
@@ -64,7 +62,7 @@ export default function TiendappProjectDetails() {
           serviceIcon: "/icons/icMobile.svg",
           serviceTitle: "App",
           serviceContent:
-            "Developed comprehensive backoffice administrator web interfaces for efficient order tracking and management, enhancing operational efficiency and employee productivity.",
+            "We design beautifull apps, with strong home pages and simple onboardings. We manage all diferents states from develop to launch.",
         },
         ,
         {

@@ -69,11 +69,11 @@ export default function PzoProjectDetails() {
                     <p className="font-inter text-sm font-semibold">
                       !Cayeron tus PZOS! 💰
                     </p>
-                    <p className="font-inter text-xs text-gray-400">ahora</p>
+                    <p className="font-inter text-xs text-gray-400">now</p>
                   </div>
                   <p className="font-inter text-xs">
-                    Tu adelanto fué aprobado y esta disponible en tu cuenta
-                    asociada a PZO. 🤑
+                    Your advance has been approved and is available in your
+                    account associated with PZO🤑
                   </p>
                 </div>
               </div>
@@ -112,13 +112,13 @@ export default function PzoProjectDetails() {
       backendStack={{
         title: "Backend Tecnologies",
         content:
-          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding",
+          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding.",
         icons: ["/techIcons/icRails.svg"],
       }}
       frontendStack={{
         title: "Frontend Tecnologies",
         content:
-          "We use React Native, Cross-platform framework for building mobile applications using JavaScript, enabling rapid development with native performance and capabilities",
+          "We use React Native, Cross-platform framework for building mobile applications using JavaScript, enabling rapid development with native performance and capabilities.",
         icons: ["/techIcons/icReact.svg"],
       }}
       infraestructureStack={{

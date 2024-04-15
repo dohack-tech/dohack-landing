@@ -53,7 +53,7 @@ export default function CcoinsProjectDetails() {
           </p>
           <p className="mt-4">
             {
-              "With cutting-edge features and a commitment to pushing the boundaries of what's possible in the crypto sphere, CCoins is the platform of choice for those looking to unlock the full potential of digital currency. Don't miss out on the opportunity to be part of something truly revolutionary. Join CCoins today and embark on a journey into the future of finance. Welcome to CCoins, where the future is now."
+              "With cutting-edge features and a commitment to pushing the boundaries of what's possible in the crypto sphere, CCoins is the platform of choice for those looking to unlock the full potential of digital currency."
             }
           </p>
         </>
@@ -84,13 +84,13 @@ integrations"
                   <div className="pl-4">
                     <div className="flex justify-between">
                       <p className="font-inter text-sm font-semibold">
-                        !Bienvenido a Ccoins! 📈​
+                        Welcome to CCoins! 📈​
                       </p>
-                      <p className="font-inter text-xs text-gray-400">ahora</p>
+                      <p className="font-inter text-xs text-gray-400">now</p>
                     </div>
                     <p className="font-inter text-xs">
-                      Ya podés comenzar a realizar operaciones de compra y venta
-                      con las criptomonedas más populares. ​💰​​
+                      You can now start performing buying and selling operations
+                      with the most popular cryptocurrencies. 💰
                     </p>
                   </div>
                 </div>
@@ -107,13 +107,13 @@ integrations"
         ],
         title: "Backend Tecnologies",
         content:
-          "The platform is build over an architecture of micro-services implemented with Ruby on Rails and NodeJS",
+          "The platform is build over an architecture of micro-services implemented with Ruby on Rails and NodeJS.",
       }}
       frontendStack={{
         icons: ["/techIcons/icReact.svg"],
         title: "Frontend Tecnologies",
         content:
-          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project",
+          "Because their fast development, cross-platform compatibility, and a large community, React and React Native were the best choice of technologies for this project.",
       }}
       infraestructureStack={{
         icons: ["/techIcons/icHeroku.svg"],

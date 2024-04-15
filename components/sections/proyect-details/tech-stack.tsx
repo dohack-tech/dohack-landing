@@ -55,7 +55,7 @@ export default function TechStack({
         {t("Tech Stack Use For This Project")}
       </p>
 
-      <div className="flex flex-col lg:flex-row lg:justify-between lg:space-x-2  xl:space-x-14 mt-4">
+      <div className="flex flex-col lg:flex-row  lg:space-x-2  xl:space-x-14 mt-4">
         {backendStack && <Stack {...backendStack} />}
         {frontendStack && <Stack {...frontendStack} />}
         {infraestructureStack && <Stack {...infraestructureStack} />}
