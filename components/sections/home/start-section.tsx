@@ -36,14 +36,34 @@ const sliderItems = [
     height: 37,
   },
   {
+    src: "/clientIcons/yuhu.svg",
+    width: 82,
+    height: 69,
+  },
+  {
     src: "/clientIcons/sube.svg",
     width: 84,
     height: 34,
   },
   {
+    src: "/clientIcons/yuhuDils.svg",
+    width: 82,
+    height: 69,
+  },
+  {
     src: "/clientIcons/pzo.svg",
     width: 67,
     height: 53,
+  },
+  {
+    src: "/clientIcons/eatbox.svg",
+    width: 161,
+    height: 35,
+  },
+  {
+    src: "/clientIcons/maxikash.svg",
+    width: 156,
+    height: 32,
   },
 ];
 
