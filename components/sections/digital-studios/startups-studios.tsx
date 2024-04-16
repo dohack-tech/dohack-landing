@@ -57,7 +57,7 @@ export default function StartupStudios() {
     <Element name="startup-studios">
       <Section
         className="bg-green-dark"
-        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
+        containerClassName="lg:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
           <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
@@ -68,14 +68,6 @@ export default function StartupStudios() {
               "Are you looking for a reliable partner to help you bring your startup idea to life? With strong experience and knowledge helping founders create outstanding, top-rated digital products, we'd be happy to accompany you on your journey. Scaling from the conception of a product idea to a Go-To-Market strategy."
             }
           </p>
-          <div className="xl:hidden">
-            <Image
-              src={SectionImage}
-              alt="fintechStudioImage"
-              style={{ borderRadius: 30 }}
-            />
-          </div>
-
           <div className="mt-4">
             {LIST_DATA.map((item, index) => (
               <ListItem {...item} key={`fintech-studio-list-item-${index}`} />
@@ -88,7 +80,7 @@ export default function StartupStudios() {
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32 self-center">
+        <div className="hidden lg:block lg:ml-12 xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"

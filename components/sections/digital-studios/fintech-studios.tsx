@@ -57,7 +57,7 @@ export default function FintechStudios() {
     <Element name="fintech-studios">
       <Section
         className="bg-green-dark"
-        containerClassName="xl:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
+        containerClassName="lg:flex-row h-full text-white py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
           <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
@@ -68,10 +68,6 @@ export default function FintechStudios() {
             interchange networks, to the internal complexity of operations
             between issuers, acquirers and brand networks.
           </p>
-          <div className="xl:hidden">
-            <Image src={SectionImage} alt="fintechStudioImage" />
-          </div>
-
           <div className="mt-4">
             {LIST_DATA.map((item, index) => (
               <ListItem {...item} key={`fintech-studio-list-item-${index}`} />
@@ -84,7 +80,7 @@ export default function FintechStudios() {
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32 self-center">
+        <div className="hidden lg:block lg:ml-12 xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"

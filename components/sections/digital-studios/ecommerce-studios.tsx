@@ -65,7 +65,7 @@ export default function EcommerceStudios() {
     <Element name="ecommerce-studios">
       <Section
         className="bg-gray_01"
-        containerClassName="xl:flex-row h-full py-32 lg:py-52 2x:h-screen"
+        containerClassName="lg:flex-row h-full py-32 lg:py-52 2x:h-screen"
       >
         <div className="flex flex-col justify-between w-full">
           <p className="font-firaSansCondensed font-extrabold text-6xl mb-4">
@@ -86,14 +86,6 @@ export default function EcommerceStudios() {
               </Appear>
             ))}
           </div>
-          <div className="xl:hidden">
-            <Image
-              src={SectionImage}
-              alt="ecommerceStudiosImage"
-              style={{ borderRadius: 30 }}
-            />
-          </div>
-
           <div className="mt-4">
             {LIST_DATA.map((item, index) => (
               <ListItem {...item} key={`fintech-studio-list-item-${index}`} />
@@ -106,7 +98,7 @@ export default function EcommerceStudios() {
             <p className="px-2 py-1">View Projects</p>
           </ButtonLink>
         </div>
-        <div className="hidden xl:block xl:ml-32 self-center">
+        <div className="hidden lg:block lg:ml-12 xl:ml-32 self-center">
           <Image
             src={SectionImage}
             alt="fintechStudioImage"
