@@ -19,14 +19,14 @@ export default function Slider({
     >
       <div
         className={`logo-slider-container ${
-          containerClassName || "min-w-[300%] md:min-w-[200%] lg:min-w-full"
+          containerClassName || "min-w-[300%] md:min-w-[200%] lg:min-w-[150%]"
         }`}
       >
         {children}
       </div>
       <div
         className={`logo-slider-container ${
-          containerClassName || "min-w-[300%] md:min-w-[200%] lg:min-w-full"
+          containerClassName || "min-w-[300%] md:min-w-[200%] lg:min-w-[150%]"
         }`}
       >
         {children}
