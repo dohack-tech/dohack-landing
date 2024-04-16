@@ -36,10 +36,10 @@ export default function Projects({
         className="pt-32 md:pt-52 bg-gray_01"
         containerClassName="items-center overflow-hidden"
       >
-        <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl text-center mb-10 capitalize max-w-2xl">
+        <h1 className="font-firaSansCondensed font-extrabold text-5xl md:text-6xl lg:text-8xl text-center mb-10 capitalize max-w-2xl">
           {t("Take a look at our work")}
         </h1>
-        <p className="text-lg text-center md:mb-10 max-w-lg">
+        <p className="text-lg text-center font-inter md:mb-10 max-w-lg">
           {t("The best way to tell what we do is through our projects.")}
         </p>
       </Section>
@@ -55,6 +55,7 @@ export default function Projects({
               description={t(
                 "The most mobile App fast and safe for trade crypto assets."
               )}
+              href="projects/ccoins"
             >
               <Image
                 {...imageProps}
@@ -70,7 +71,7 @@ export default function Projects({
                 name="Increase Level"
                 boxClassName="bg-[#FB8014] border-[#FB8014] h-[60vh] md:h-[650px]"
                 description={t(
-                  "Your business will stand out thanks to technology and the use of social networks"
+                  "Your business will stand out thanks to  technology tools and financial  education."
                 )}
                 href="projects/increase-level"
               >
@@ -87,8 +88,9 @@ export default function Projects({
                 name="Tiendapp"
                 boxClassName="bg-[#000000] border-[#000000] h-[60vh] md:h-[650px]"
                 description={t(
-                  "Your business will stand out thanks to technology and the use of social networks"
+                  "Increase your store's sales with a powerful mobile app for product distribution."
                 )}
+                href="projects/tiendapp"
               >
                 <Image
                   {...imageProps}
@@ -105,7 +107,7 @@ export default function Projects({
               name="PZO"
               boxClassName="bg-[#6878EE] border-[#6878EE] h-[60vh] md:h-[540px]"
               description={t(
-                "An App to collect your salary advance the moment you need it from your mobile."
+                "An app to receive your salary advance when you need it, directly from your mobile device."
               )}
               href="projects/pzo"
             >
@@ -123,7 +125,7 @@ export default function Projects({
               boxClassName="bg-[#E31B0C] border-[#E31B0C] h-[60vh] md:h-[442px]"
               href="/projects/skydropx"
               description={t(
-                "Redesigning e-commerce distribution Systems Made by us."
+                "Revolutionizing e-commerce distribution systems and enhancing fulfillment capabilities"
               )}
             >
               <Image
@@ -139,12 +141,13 @@ export default function Projects({
         </div>
         <div className="flex flex-1 flex-col md:flex-row">
           <ProjectContainer
-            name="Motos México"
+            name="Maxikash"
             className="md:w-1/3"
             boxClassName="bg-[#714EFF] border-[#714EFF] h-[60vh] md:h-[370px]"
             description={t(
-              "An App to collect your salary advance the moment you need it from your mobile."
+              "Realize the dream of accessing your first motorcycle with Maxikash's microcredit solution."
             )}
+            href="/projects/maxikash"
           >
             <Image
               {...imageProps}
@@ -161,8 +164,9 @@ export default function Projects({
             className="md:w-2/3"
             boxClassName="bg-[#0B773B] border-[#0B773B] h-[60vh] md:h-[370px]"
             description={t(
-              "Your business will stand out thanks to technology and the use of social networks"
+              "Empower your employees with the latest solution for microcredits for appliances and corporate benefits. Enhance loyalty and provide financial options for your employees with this solution."
             )}
+            href="projects/yuhu"
           >
             <Image
               {...imageProps}
@@ -174,42 +178,40 @@ export default function Projects({
             />
           </ProjectContainer>
         </div>
-        {isFullComponent && (
-          <div className="flex flex-col md:flex-row">
-            <ProjectContainer
-              name="Increase Card"
-              className="md:w-2/3"
-              boxClassName="bg-[#0070BA] border-[#0070BA] h-[60vh] md:h-[370px]"
-              description={t(
-                "All-in-one platform for your payments. Improvement of payments and management of each merchant."
+        <div className="flex flex-col md:flex-row">
+          <ProjectContainer
+            name="Increase Card"
+            className="md:w-2/3"
+            boxClassName="bg-[#0070BA] border-[#0070BA] h-[60vh] md:h-[370px]"
+            description={t(
+              "All-in-one platform for your payments. Improvement of payments and management of each merchant."
+            )}
+          >
+            <Image
+              {...imageProps}
+              alt="Increase Card screenshots"
+              src={increaseCard}
+              objectPosition={isSM ? "right top" : "left top"}
+              objectFit="cover"
+              layout="fill"
+            />
+          </ProjectContainer>
+          <div className="flex flex-col md:w-1/3 md:pl-10 pt-10">
+            <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
+              {t("Let's\nWork\nTogether!")}
+            </h3>
+            <p className="text-base pr-4">
+              {t(
+                "Connect with our global team,regarding an upcoming project or transformation need."
               )}
-            >
-              <Image
-                {...imageProps}
-                alt="Increase Card screenshots"
-                src={increaseCard}
-                objectPosition={isSM ? "right top" : "left top"}
-                objectFit="cover"
-                layout="fill"
-              />
-            </ProjectContainer>
-            <div className="flex flex-col md:w-1/3 pl-10 pt-10">
-              <h3 className="font-firaSansCondensed text-7xl font-semibold whitespace-pre mb-2">
-                {t("Let's\nWork\nTogether!")}
-              </h3>
-              <p className="text-base pr-4">
-                {t(
-                  "Connect with our global team,regarding an upcoming project or transformation need."
-                )}
-              </p>
-              <Link href="/lets-work-together">
-                <a className="mt-auto ml-auto py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
-                  {t("Contact us")}
-                </a>
-              </Link>
-            </div>
+            </p>
+            <Link href="/lets-work-together">
+              <a className="mt-auto ml-auto mb-10 md:mb-0 py-3 px-4 rounded-full font-inter font-medium text-xs bg-green-dohack text-black w-24 hover:scale-110 hover:bg-[#113811] hover:text-white transition-all">
+                {t("Contact us")}
+              </a>
+            </Link>
           </div>
-        )}
+        </div>
       </Section>
     </>
   );
