@@ -16,7 +16,11 @@ import tiendapp from "../../public/portfolio/tiendapp.png";
 import yuhu from "../../public/portfolio/yuhu.png";
 import useMediaQuery from "../../components/useMediaQuery";
 
-export default function Projects() {
+export default function Projects({
+  isFullComponent = true,
+}: {
+  isFullComponent?: boolean;
+}) {
   const { t } = useTranslation("projects");
   const isSM = useMediaQuery("(max-width: 640px)");
 
