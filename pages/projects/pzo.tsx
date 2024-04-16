@@ -11,6 +11,7 @@ export default function PzoProjectDetails() {
 
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/increase-level"
       backgroundColor="#7B89F0"
       projectTitle="¡Con PZO siempre llegas!"
       showcase={
@@ -37,7 +38,7 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0 mx-0 lg:mx-10 xl:mx-28"
       heroImage={hero}
       webLink="https://www.pzo.do/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.pzo.pzo&hl=es_AR&gl=US&pli=1"
@@ -61,18 +62,18 @@ export default function PzoProjectDetails() {
                   width={71}
                   height={71}
                   alt=""
-                  style={{ borderRadius: 20 }}
+                  // style={{ borderRadius: 20 }}
                 />
                 <div className="pl-4">
                   <div className="flex justify-between">
                     <p className="font-inter text-sm font-semibold">
                       !Cayeron tus PZOS! 💰
                     </p>
-                    <p className="font-inter text-xs text-gray-400">ahora</p>
+                    <p className="font-inter text-xs text-gray-400">now</p>
                   </div>
                   <p className="font-inter text-xs">
-                    Tu adelanto fué aprobado y esta disponible en tu cuenta
-                    asociada a PZO. 🤑
+                    Your advance has been approved and is available in your
+                    account associated with PZO🤑
                   </p>
                 </div>
               </div>
@@ -111,13 +112,13 @@ export default function PzoProjectDetails() {
       backendStack={{
         title: "Backend Tecnologies",
         content:
-          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding",
+          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding.",
         icons: ["/techIcons/icRails.svg"],
       }}
       frontendStack={{
         title: "Frontend Tecnologies",
         content:
-          "We use React Native, Cross-platform framework for building mobile applications using JavaScript, enabling rapid development with native performance and capabilities",
+          "We use React Native, Cross-platform framework for building mobile applications using JavaScript, enabling rapid development with native performance and capabilities.",
         icons: ["/techIcons/icReact.svg"],
       }}
       infraestructureStack={{

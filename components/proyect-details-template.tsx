@@ -28,6 +28,7 @@ export interface ProyectDetailsData
   showcase: string;
   implementedServices: ImplementedServicesData[];
   nextProject?: string;
+  whiteTitle?: boolean;
 }
 
 export default function ProyectDetailsTemplate({
@@ -48,25 +49,30 @@ export default function ProyectDetailsTemplate({
   playStoreLink,
   appStoreLink,
   implementedServices,
+  whiteTitle,
 }: ProyectDetailsData) {
   const { t } = useTranslation();
   return (
     <Section fullWidth className="flex py-0" containerClassName="w-full py-0">
       <>
         <div
-          className="flex flex-col items-center pt-36 pb-8 lg:pb-44 w-full px-4 md:px-14 lg:px-32"
+          className="flex flex-col items-center pt-36 pb-8 xl:h-screen xl:justify-center w-full px-4 md:px-14 lg:px-32"
           style={{ backgroundColor }}
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
-            <div className="lg:order-2 lg:basis-1/2 flex justify-center">
+            <div className="lg:order-2 flex justify-center">
               <div className={`relative ${heroImageClass}`}>
                 <Appear>
                   <Image priority src={heroImage} objectFit="contain" alt="" />
                 </Appear>
               </div>
             </div>
-            <div className="lg:order-1 lg:basis-1/2">
-              <p className="font-firaSansCondensed font-extrabold text-4xl text-center lg:text-start">
+            <div className="lg:order-1">
+              <p
+                className={`font-firaSansCondensed font-extrabold text-4xl md:text-5xl xl:text-6xl text-center lg:text-start ${
+                  whiteTitle && "text-white"
+                }`}
+              >
                 {projectTitle}
               </p>
               <div className="font-inter text-lg mt-4 text-center lg:text-start">
@@ -89,7 +95,7 @@ export default function ProyectDetailsTemplate({
           outstandingFunctionalityContent={outstandingFunctionalityContent}
           outstandingFunctionalityImage={outstandingFunctionalityImage}
         />
-        <div className="relative w-[100vw] h-[60vh] md:h-[100vh]">
+        <div className="relative w-[100vw] h-[90vh] md:h-[100vh]">
           <Image
             priority
             src={showcase}

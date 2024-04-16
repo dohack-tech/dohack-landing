@@ -1,6 +1,9 @@
 import React from "react";
 import Image from "next/image";
+import { Swiper, SwiperSlide } from "swiper/react";
 import { useTranslation } from "react-i18next";
+
+import "swiper/css";
 
 export interface ImplementedServicesData {
   serviceIcon: string;
@@ -22,7 +25,7 @@ export default function ImplementedServices({
     serviceContent,
   }: ImplementedServicesData) {
     return (
-      <div className="flex flex-grow">
+      <div className="flex flex-grow h-[100%]">
         <div className="rounded-[50px] bg-white flex flex-col p-10 w-full">
           <div
             className="flex items-center p-8 rounded-full self-start"
@@ -48,13 +51,22 @@ export default function ImplementedServices({
       </p>
       <p className="font-inter text-lg text-center my-4">
         {t(
-          "you support different companies necessities trough our knowledge in different areas of digital product development"
+          "We support different companies necessities trough our knowledge in different areas of digital product development"
         )}
       </p>
-      <div className="grid grid-cols-1 md:grid-cols-2  xl:grid-cols-4 gap-4 mt-8">
+      <div className="hidden md:grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mt-8">
         {services.map((props, index) => (
           <Card {...props} key={`services-implemented-${index}`} />
         ))}
+      </div>
+      <div className="flex flex-glow md:hidden w-[100vw] mt-10">
+        <Swiper slidesPerView={1.3} centeredSlides loop spaceBetween={20}>
+          {services.map((props, index) => (
+            <SwiperSlide key={`services-implemented-mobile-${index}`}>
+              <Card {...props} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </div>
     </div>
   );

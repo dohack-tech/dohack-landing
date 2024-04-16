@@ -1,18 +1,16 @@
 import React from "react";
 import Image from "next/image";
 import ProyectDetailsTemplate from "../../components/proyect-details-template";
-import useMediaQuery from "../../components/useMediaQuery";
 import Layout from "../../components/layout";
 import SkydropxLogo from "../../public/projects/skydropx/skydropxLogo.png";
 import SkydropxHero from "../../public/projects/skydropx/skydropxHero.png";
 import SkydropxFunctionality from "../../public/projects/skydropx/skydropxFunctionality.png";
 export default function PzoProjectDetails() {
-  const isMD = useMediaQuery("(max-width: 768px)");
-
   return (
     <ProyectDetailsTemplate
+      nextProject="/projects/maxikash"
       backgroundColor="#DC5063"
-      projectTitle="Fullfilment by Skydropx"
+      projectTitle="Skydropx enhances the fulfillment management "
       webLink="https://www.skydropx.com/"
       showcase="/projects/skydropx/skydropxNotebook.png"
       projectContent={
@@ -31,10 +29,10 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0 mx-0 lg:mx-10 xl:mx-28"
       heroImage={SkydropxHero}
       outstandingFunctionalityTitle="Integrations with Amazon & Shopify"
-      outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels.\n\nWe also implemented Hooks for Real-time order updates, streamlining responses and automating processes for better performance and user experience.`}
+      outstandingFunctionalityContent={`By centralizing order information from diverse marketplaces into a single platform, businesses can significantly enhance their operational workflows. This transformation of data not only improves the management of orders but also provides a comprehensive view of sales performance across multiple channels. We also implemented Hooks for real-time order updates, streamlining responses and automating processes for better performance and user experience.`}
       outstandingFunctionalityImage={
         <div>
           <Image src={SkydropxFunctionality} alt="" />
@@ -60,7 +58,7 @@ export default function PzoProjectDetails() {
         },
         {
           serviceIcon: "/icons/icGlobalWhite.svg",
-          serviceTitle: "Web Development",
+          serviceTitle: "Web",
           serviceContent:
             "Developed comprehensive backoffice administrator web interfaces for efficient order tracking and management, enhancing operational efficiency and employee productivity.",
         },
@@ -82,7 +80,7 @@ export default function PzoProjectDetails() {
       backendStack={{
         title: "Backend Tecnologies",
         content:
-          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding",
+          "Streamline processes, transactions, and security with Ruby on Rails. We enojoy it for Its productivity, developer-friendly syntax, and the vibrant community surrounding.",
         icons: ["/techIcons/icRails.svg"],
       }}
       infraestructureStack={{
