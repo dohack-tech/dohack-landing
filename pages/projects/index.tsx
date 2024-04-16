@@ -141,13 +141,13 @@ export default function Projects({
         </div>
         <div className="flex flex-1 flex-col md:flex-row">
           <ProjectContainer
-            name="Maxikash"
+            name="Motos México"
             className="md:w-1/3"
             boxClassName="bg-[#714EFF] border-[#714EFF] h-[60vh] md:h-[370px]"
             description={t(
               "Realize the dream of accessing your first motorcycle with Maxikash's microcredit solution."
             )}
-            href="/projects/maxikash"
+            // href="/projects/maxikash"
           >
             <Image
               {...imageProps}
@@ -166,7 +166,7 @@ export default function Projects({
             description={t(
               "Empower your employees with the latest solution for microcredits for appliances and corporate benefits. Enhance loyalty and provide financial options for your employees with this solution."
             )}
-            href="projects/yuhu"
+            // href="projects/yuhu"
           >
             <Image
               {...imageProps}
