@@ -60,16 +60,16 @@ export default function ProyectDetailsTemplate({
           style={{ backgroundColor }}
         >
           <div className="flex flex-col items-center lg:flex-row w-full">
-            <div className="lg:order-2 lg:basis-1/2 flex justify-center">
+            <div className="lg:order-2 flex justify-center">
               <div className={`relative ${heroImageClass}`}>
                 <Appear>
                   <Image priority src={heroImage} objectFit="contain" alt="" />
                 </Appear>
               </div>
             </div>
-            <div className="lg:order-1 lg:basis-1/2">
+            <div className="lg:order-1">
               <p
-                className={`font-firaSansCondensed font-extrabold text-5xl 2xl:text-6xl text-center lg:text-start ${
+                className={`font-firaSansCondensed font-extrabold text-6xl 2xl:text-6xl text-center lg:text-start ${
                   whiteTitle && "text-white"
                 }`}
               >

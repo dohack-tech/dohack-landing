@@ -38,7 +38,7 @@ export default function PzoProjectDetails() {
           </p>
         </>
       }
-      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0"
+      heroImageClass="w-[260px] lg:w-[350px] mb-8 lg:mb-0 mx-0 lg:mx-10 xl:mx-28"
       heroImage={hero}
       webLink="https://www.pzo.do/"
       playStoreLink="https://play.google.com/store/apps/details?id=com.pzo.pzo&hl=es_AR&gl=US&pli=1"
@@ -62,7 +62,7 @@ export default function PzoProjectDetails() {
                   width={71}
                   height={71}
                   alt=""
-                  style={{ borderRadius: 20 }}
+                  // style={{ borderRadius: 20 }}
                 />
                 <div className="pl-4">
                   <div className="flex justify-between">

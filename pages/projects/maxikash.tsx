@@ -15,7 +15,7 @@ export default function MaxikashProjectDetails() {
       backgroundColor="#714EFF"
       projectTitle="Maxikash Is Making Accesible Your Motorcicle "
       heroImage={hero}
-      heroImageClass="w-[220px] lg:w-[290px] mb-8 lg:ml-20"
+      heroImageClass="w-[220px] lg:w-[290px] mb-8 lg:ml-20 mx-0 lg:mx-10 xl:mx-28"
       webLink="https://www.maxikash.mx/"
       implementedServices={[
         {
