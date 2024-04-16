@@ -32,10 +32,10 @@ export default function Projects() {
         className="pt-32 md:pt-52 bg-gray_01"
         containerClassName="items-center overflow-hidden"
       >
-        <h1 className="font-firaSansCondensed font-extrabold text-6xl md:text-7xl lg:text-8xl text-center mb-10 capitalize max-w-2xl">
+        <h1 className="font-firaSansCondensed font-extrabold text-5xl md:text-6xl lg:text-8xl text-center mb-10 capitalize max-w-2xl">
           {t("Take a look at our work")}
         </h1>
-        <p className="text-lg text-center md:mb-10 max-w-lg">
+        <p className="text-lg text-center font-inter md:mb-10 max-w-lg">
           {t("The best way to tell what we do is through our projects.")}
         </p>
       </Section>
