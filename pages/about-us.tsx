@@ -41,35 +41,35 @@ import HiringSlider from "../components/sections/about-us/hiring-slider";
 const crewComments = [
   {
     photo: avatarLucas,
-    name: "Lucas Chiariza",
+    name: "Lucas\nChiariza",
     role: "Product Leader",
     message:
       "When you work at do hack you are mainly motivated by the challenges your are trying to achieve, but more important by people you have around who motivated you to jump to your next level.",
   },
   {
     photo: avatarBautista,
-    name: "Bautista Blacker",
+    name: "Bautista\nBlacker",
     role: "Technical Leader",
     message:
       "In DoHack you will find the perfect combination between friendship and professionalism. Every project its taken seriously, every step on the way is tried to be done perfectly, but above all, not forgetting to enjoy the ride.",
   },
   {
     photo: avatarVictor,
-    name: "Victor Cedeño",
+    name: "Victor\nCedeño",
     role: "Technical Leader",
     message:
       "When you work at DoHack, you will find the perfect group to improve your skills, an open group with an incredible human quality and the technical potential to take us to the next level.",
   },
   {
     photo: avatarMartin,
-    name: "Martin Craviotto",
+    name: "Martin\nCraviotto",
     role: "Technical Leader",
     message:
       "As a DoHacker I see in first person how a great culture is built. Being able to work with such talented people from around the world, sharing different cultures, is being reflected in our ability to build great products for the best companies in the industry.",
   },
   {
     photo: avatarOriana,
-    name: "Oriana Gumiel",
+    name: "Oriana\nGumiel",
     role: "Product",
     message:
       "I found the perfect combination: culture, excellent professionals, personal growth and high quality products. We are using the latest techs and we are always learning.",
@@ -280,9 +280,9 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <div className="w-full flex flex-col gap-x-[30px] md:flex-row md:items-end">
-          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px]">
-            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-5xl md:text-[60px] md:text-right">
+        <div className="w-full flex flex-col gap-x-[30px] md:flex-row md:items-end justify-end">
+          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px] items-end">
+            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-3xl md:text-right">
               {t("What's the\ncrew saying\nabout working at")}
             </h2>
 
@@ -290,16 +290,16 @@ export default function AboutUs({
               src="/dohackLogoBlack.svg"
               alt="dohack"
               objectFit="contain"
-              width={413}
-              height={83}
+              width={245}
+              height={50}
             />
           </div>
           <Image
             src="/apolloStatuePoseRounded.png"
             alt="dohack"
             objectFit="contain"
-            width={650}
-            height={350}
+            width={390}
+            height={210}
           />
         </div>
       </Section>
