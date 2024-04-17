@@ -36,6 +36,7 @@ import BenefitBox from "../components/benefit-box";
 import JobPositionItem from "../components/job-position-item";
 import WindowContainer from "../components/window-container";
 import { JobPosition } from "../constants/types";
+import HiringSlider from "../components/sections/about-us/hiring-slider";
 
 const crewComments = [
   {
@@ -302,85 +303,7 @@ export default function AboutUs({
           />
         </div>
       </Section>
-      <Section
-        className="pt-20 md:pt-28"
-        after={
-          <Slider className="pb-10 md:pb-12">
-            <div>
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div>
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div>
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div>
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div>
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div className="hidden md:block">
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div className="hidden md:block">
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div className="hidden md:block">
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-            <div className="hidden md:block">
-              <Image
-                alt={t("")}
-                src="/hiring-red.svg"
-                width={250}
-                height={44}
-              />
-            </div>
-          </Slider>
-        }
-      >
+      <Section className="pt-20 md:pt-28" after={<HiringSlider />}>
         <h2 className="font-[700] font-firaSansCondensed text-5xl md:text-[148px] pb-10">
           {t("Why join us?")}
         </h2>
