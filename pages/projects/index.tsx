@@ -141,13 +141,13 @@ export default function Projects({
         </div>
         <div className="flex flex-1 flex-col md:flex-row">
           <ProjectContainer
-            name="Motos México"
+            name="Maxikash"
             className="md:w-1/3"
             boxClassName="bg-[#714EFF] border-[#714EFF] h-[60vh] md:h-[370px]"
             description={t(
               "Realize the dream of accessing your first motorcycle with Maxikash's microcredit solution."
             )}
-            // href="/projects/maxikash"
+            href="/projects/maxikash"
           >
             <Image
               {...imageProps}
