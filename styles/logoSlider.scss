@@ -26,10 +26,10 @@
     top: 0;
     background: linear-gradient(
       to right,
-      white,
-      rgba(white, 0) 80px,
-      rgba(white, 0) calc(100% - 80px),
-      white
+      #f8f6f4,
+      rgba(#f8f6f4, 0) 80px,
+      rgba(#f8f6f4, 0) calc(100% - 80px),
+      #f8f6f4
     );
   }
 }

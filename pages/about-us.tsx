@@ -5,13 +5,6 @@ import { useTranslation } from "react-i18next";
 import Appear from "../components/appear";
 import Layout from "../components/layout";
 import Section from "../components/section";
-import team1 from "../public/team-1.png";
-import team2 from "../public/team-2.png";
-import team3 from "../public/team-3.png";
-import teamBg1 from "../public/team-bg-1.png";
-import teamBg2 from "../public/team-bg-2.png";
-import teamBg3 from "../public/team-bg-3.png";
-import teamBg4 from "../public/team-bg-4.png";
 
 import lucas from "../public/lucas.png";
 import bautista from "../public/bautista.png";
@@ -37,6 +30,7 @@ import JobPositionItem from "../components/job-position-item";
 import WindowContainer from "../components/window-container";
 import { JobPosition } from "../constants/types";
 import HiringSlider from "../components/sections/about-us/hiring-slider";
+import Collage from "../components/sections/about-us/collage";
 
 const crewComments = [
   {
@@ -199,71 +193,7 @@ export default function AboutUs({
           )}
         </div>
       </Section>
-      <Section className="font-[700] font-firaSansCondensed relative z-10">
-        <div className="flex flex-row">
-          <div className="flex flex-col">
-            <div className="flex flex-row">
-              <div className="flex flex-col">
-                <div className="p-1 flex flex-1 flex-col justify-between">
-                  <p className="text-[50px] md:text-[93px] leading-[90%]">
-                    {t("We are")}
-                  </p>
-                  <p className="text-[40px] md:text-[60px] leading-[90%]">
-                    {t("convinced")}
-                  </p>
-                </div>
-                <div className="p-1 m-auto">
-                  <Image src={team2} alt="" width={270} height={250} />
-                </div>
-              </div>
-              <div className="flex flex-col">
-                <div className="p-1 m-auto">
-                  <Image src={team1} alt="" width={270} height={87} />
-                </div>
-                <div className="p-1 flex flex-1 flex-col items-start justify-around">
-                  <p className="w-full text-[60px] md:text-[140px] leading-[90%] text-center">
-                    {t("that")}
-                  </p>
-                  <p className="w-full text-[60px] md:text-[110px] leading-[90%] text-center">
-                    {t("there")}
-                  </p>
-                  <p className="w-full text-[60px] md:text-[95px] leading-[90%] text-center">
-                    {t("are no")}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="flex flex-row">
-              <div className="p-1 flex flex-1 flex-col justify-center">
-                <p className="text-green-dohack text-[60px] md:text-[60px] leading-[90%]">
-                  {t("results")}
-                </p>
-                <p className="text-[40px] md:text-[60px] leading-[90%]">
-                  {t("without")}
-                </p>
-              </div>
-              <div className="flex-1 p-1 pr-3 m-auto z-0">
-                <Image src={team3} alt="" width={265} height={126} />
-              </div>
-            </div>
-            <p className="text-green-dohack text-[60px] md:text-[105px] md:-mt-5 z-10 leading-[90%]">
-              {t("passion")}
-            </p>
-          </div>
-          <div className="hidden m-auto md:flex md:flex-col md:flex-1 relative space-y-[18px]">
-            <Image src={teamBg1} alt="" width={766} height={197} />
-            <div className="flex flex-row space-x-[18px]">
-              <Image src={teamBg2} alt="" width={285} height={494} />
-              <div className="flex flex-col">
-                <div className="mb-[16px]">
-                  <Image src={teamBg3} alt="" width={462} height={139} />
-                </div>
-                <Image src={teamBg4} alt="" width={462} height={338} />
-              </div>
-            </div>
-          </div>
-        </div>
-      </Section>
+      <Collage />
       <Section
         className="py-20 md:py-28 md:pt-[240px]"
         after={
@@ -280,9 +210,9 @@ export default function AboutUs({
           </Slider>
         }
       >
-        <div className="w-full flex flex-col gap-x-[30px] md:flex-row md:items-end justify-end">
-          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px] items-end">
-            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-3xl md:text-right">
+        <div className="w-full flex flex-col gap-x-[30px] justify-center items-center md:items-end md:justify-end md:flex-row">
+          <div className="mb-5 md:mb-0 flex flex-col w-[257px] sm:w-[357px] md:w-[527px] items-center md:items-end">
+            <h2 className="mb-[15px] md:leading-[90%] font-firaSansCondensed font-[700] whitespace-pre-line text-3xl text-center md:text-right">
               {t("What's the\ncrew saying\nabout working at")}
             </h2>
 
@@ -294,13 +224,14 @@ export default function AboutUs({
               height={50}
             />
           </div>
-          <Image
-            src="/apolloStatuePoseRounded.png"
-            alt="dohack"
-            objectFit="contain"
-            width={390}
-            height={210}
-          />
+          <div className="hidden md:block md:relative w-[290px] h-[110px] md:w-[390px] md:h-[210px]">
+            <Image
+              src="/apolloStatuePoseRounded.png"
+              alt="dohack"
+              objectFit="contain"
+              layout="fill"
+            />
+          </div>
         </div>
       </Section>
       <Section className="pt-20 md:pt-28" after={<HiringSlider />}>
