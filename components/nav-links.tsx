@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import NavLink from "./nav-link";
-import ScrollLink from "./scroll-link";
 import { ComponentProps } from "react";
 
 const ENABLE_LINKS = true;
@@ -41,15 +40,6 @@ export default function NavLinks({
             {t("About Us")}
           </text>
         </NavLink>
-        <ScrollLink
-          onClick={onClick}
-          light={light}
-          href="open-positions"
-          path="/about-us"
-          offset={-100}
-        >
-          <text className="font-inter font-normal text-xs">{t("Careers")}</text>
-        </ScrollLink>
         {children}
       </ul>
     )
