@@ -14,7 +14,7 @@
     "axios": "^0.27.2",
     "express-rate-limit": "^6.5.1",
     "express-slow-down": "^1.4.0",
-    "form-data": "^4.0.0",
+    "form-data": "^4.0.6",
     "formidable": "^2.0.1",
     "framer-motion": "^6.4.3",
     "hamburger-react": "^2.5.0",
